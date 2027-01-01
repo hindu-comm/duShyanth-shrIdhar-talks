@@ -1,5 +1,5 @@
 +++
-title = "Veda Vaibhavam | Tamil Upanyasam | வேத வைபவம் | Sri Dushyanth Sridhar"
+title = "Veda Vaibhavam | Tamil Upanyasam | वेद वैबवम् | Sri Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

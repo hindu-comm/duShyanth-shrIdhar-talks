@@ -1,5 +1,5 @@
 +++
-title = "திரௌபதி ஏன் சூரிய பகவானைப் பிரார்த்தித்தார்? | Virata Parva Part 18 | Mahabharatam | Tamil Upanyasam"
+title = "तिरौबदि एऩ् सूरिय भगवाऩैप् पिरार्त्तित्तार्? | Virata Parva Part 18 | Mahabharatam | Tamil Upanyasam"
 unicode_script = "devanagari"
 +++
 

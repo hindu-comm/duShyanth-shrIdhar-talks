@@ -1,5 +1,5 @@
 +++
-title = "பாஞ்சாலியை அவமதித்த சபை! | Virata Parva Part 3 | Mahabharatam | Tamil Upanyasam | Dushyanth Sridhar"
+title = "पाञ्जालियै अवमदित्त सबै! | Virata Parva Part 3 | Mahabharatam | Tamil Upanyasam | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

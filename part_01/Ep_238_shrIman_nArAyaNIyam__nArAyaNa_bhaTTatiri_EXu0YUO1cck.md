@@ -1,5 +1,6 @@
 +++
 title = "Ep 238 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 98 Shloka 1 - 5 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=EXu0YUO1cck)
@@ -48,4 +49,4 @@ Caption track: `en` (auto)
 
 [[13:17]] [music] [music] [music] [singing] [singing] [music] [singing] [music] [music and singing] [music] [singing]
 
-[[14:13]] ನಾರಾಯಣ
+[[14:13]] नारायण

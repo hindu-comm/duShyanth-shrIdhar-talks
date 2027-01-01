@@ -1,5 +1,6 @@
 +++
 title = "Ramayanam (Vol 2) release ft Gauranga Dasa Prabhu, Madhoo Shah & Ananda Shankar Jayant"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=xBmsjRJHP5s)

@@ -1,5 +1,5 @@
 +++
-title = "வீட்டில் எது நிரம்பி இருக்க வேண்டும்? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 16"
+title = "वीट्टिल् ऎदु निरम्बि इरुक्क वेण्डुम्? यक्षऩ् केट्ट केळ्वि! | Mahabharatham | Yaksha Prashnam 16"
 unicode_script = "devanagari"
 +++
 

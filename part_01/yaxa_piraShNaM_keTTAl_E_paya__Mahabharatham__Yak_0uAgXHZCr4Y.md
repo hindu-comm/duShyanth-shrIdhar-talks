@@ -1,5 +1,5 @@
 +++
-title = "யக்ஷ பிரஷ்ணம் கேட்டால் என்ன பயன்? | Mahabharatham | Yaksha Prashnam 32 | Tamil | Dushyanth Sridhar"
+title = "यक्ष पिरष्णम् केट्टाल् ऎऩ्ऩ पयऩ्? | Mahabharatham | Yaksha Prashnam 32 | Tamil | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

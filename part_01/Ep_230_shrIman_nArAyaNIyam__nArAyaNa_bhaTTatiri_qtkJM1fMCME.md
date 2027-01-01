@@ -1,5 +1,6 @@
 +++
 title = "Ep 230 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 94 Shloka 1 - 5 | Eng | Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=qtkJM1fMCME)
@@ -62,6 +63,6 @@ Caption track: `en` (auto)
 
 [[16:11]] [music] [singing]
 
-[[16:16]] நாராயண நாராயண நாராயண [music] நாராயண [singing] நாராயண நாராயண.
+[[16:16]] नारायण नारायण नारायण [music] नारायण [singing] नारायण नारायण।
 
 [[16:25]] [music]

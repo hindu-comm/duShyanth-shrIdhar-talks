@@ -1,5 +1,6 @@
 +++
-title = "பாற்கடலில் இருந்து அவதரித்த மகாலக்ஷ்மி! | ஸ்ரீமன் நாராயணியம் Part 4 | Sri Dushyanth Sridhar"
+title = "पाऱ्कडलिल् इरुन्दु अवतरित्त मगालक्ष्मि! | श्रीमऩ् नारायणियम् Part 4 | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=OVFjeM5q-9k)

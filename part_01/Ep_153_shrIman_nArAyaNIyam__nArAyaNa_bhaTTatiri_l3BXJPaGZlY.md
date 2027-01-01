@@ -1,5 +1,6 @@
 +++
 title = "Ep 153 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 51 Shloka 1 - 5 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=l3BXJPaGZlY)

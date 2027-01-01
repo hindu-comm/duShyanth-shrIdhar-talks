@@ -1,5 +1,5 @@
 +++
-title = "தர்மர் அர்ஜுனனைப் பற்றி சொன்ன பெருமைகள் என்ன?| Virata Parva Part10 | Mahabharatam| Dushyanth Sridhar"
+title = "धर्मर् अर्जुऩऩैप् पऱ्ऱि सॊऩ्ऩ पॆरुमैगळ् ऎऩ्ऩ?| Virata Parva Part10 | Mahabharatam| Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

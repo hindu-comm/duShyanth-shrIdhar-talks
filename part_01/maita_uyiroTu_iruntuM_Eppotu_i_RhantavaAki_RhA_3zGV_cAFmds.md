@@ -1,5 +1,5 @@
 +++
-title = "மனிதன் உயிரோடு இருந்தும் எப்போது இறந்தவனாகிறான்? | Mahabharatham | Yaksha Prashnam 22 | Tamil"
+title = "मऩिदऩ् उयिरोडु इरुन्दुम् ऎप्पोदु इऱन्दवऩागिऱाऩ्? | Mahabharatham | Yaksha Prashnam 22 | Tamil"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "கண்ணன் இருக்கும் இடத்தில் வெற்றி நிச்சயம்! | Virata Parva Part 14 | Mahabharatam | Dushyanth Sridhar"
+title = "कण्णऩ् इरुक्कुम् इडत्तिल् वॆऱ्ऱि निच्चयम्! | Virata Parva Part 14 | Mahabharatam | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

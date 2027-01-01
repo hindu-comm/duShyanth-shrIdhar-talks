@@ -1,5 +1,5 @@
 +++
-title = "பாண்டவர்கள் தங்கள் ஆயுதங்களை எங்கே மறைத்து வைத்தார்கள்? | Virata Parva Part 12 | Mahabharatam"
+title = "पाण्डवर्गळ् तङ्गळ् आयुदङ्गळै ऎङ्गे मऱैत्तु वैत्तार्गळ्? | Virata Parva Part 12 | Mahabharatam"
 unicode_script = "devanagari"
 +++
 

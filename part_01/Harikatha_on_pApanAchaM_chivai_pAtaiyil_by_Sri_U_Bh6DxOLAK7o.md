@@ -1,5 +1,5 @@
 +++
-title = "Harikatha on பாபநாசம் சிவனின் பாதையில் by Sri U Ve Dushyanth Sridhar & Kum Sakthi Muralidharan"
+title = "Harikatha on पाबनासम् सिवऩिऩ् पादैयिल् by Sri U Ve Dushyanth Sridhar & Kum Sakthi Muralidharan"
 unicode_script = "devanagari"
 +++
 

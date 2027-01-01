@@ -1,5 +1,5 @@
 +++
-title = "ஆய கலைகள் அறுபத்து நான்கு | Part 01 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar"
+title = "आय कलैगळ् अऱुबत्तु नाऩ्गु | Part 01 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

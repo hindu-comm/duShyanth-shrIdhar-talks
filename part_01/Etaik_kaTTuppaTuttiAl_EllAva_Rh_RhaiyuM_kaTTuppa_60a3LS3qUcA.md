@@ -1,5 +1,5 @@
 +++
-title = "எதைக் கட்டுப்படுத்தினால் எல்லாவற்றையும் கட்டுப்படுத்தலாம்? | Mahabharatham | Yaksha Prashnam 23"
+title = "ऎदैक् कट्टुप्पडुत्तिऩाल् ऎल्लावऱ्ऱैयुम् कट्टुप्पडुत्तलाम्? | Mahabharatham | Yaksha Prashnam 23"
 unicode_script = "devanagari"
 +++
 

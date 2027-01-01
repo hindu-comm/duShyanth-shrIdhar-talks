@@ -1,5 +1,5 @@
 +++
-title = "எதைக் கட்டுப்படுத்தினால் கவலை இருக்காது? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 19"
+title = "ऎदैक् कट्टुप्पडुत्तिऩाल् कवलै इरुक्कादु? यक्षऩ् केट्ट केळ्वि! | Mahabharatham | Yaksha Prashnam 19"
 unicode_script = "devanagari"
 +++
 

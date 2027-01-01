@@ -1,5 +1,6 @@
 +++
 title = "Ep 133 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 41 Shloka 6 - 10 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=e3pCNnieGY0)

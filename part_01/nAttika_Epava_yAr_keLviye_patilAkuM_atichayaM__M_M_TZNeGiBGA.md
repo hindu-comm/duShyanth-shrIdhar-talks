@@ -1,5 +1,5 @@
 +++
-title = "நாத்திகன் என்பவன் யார்? கேள்வியே பதிலாகும் அதிசயம்! | Mahabharatham | Yaksha Prashnam 28 | Tamil"
+title = "नात्तिगऩ् ऎऩ्बवऩ् यार्? केळ्विये पदिलागुम् अदिसयम्! | Mahabharatham | Yaksha Prashnam 28 | Tamil"
 unicode_script = "devanagari"
 +++
 

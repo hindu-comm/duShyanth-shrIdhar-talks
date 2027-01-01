@@ -1,5 +1,5 @@
 +++
-title = "வைகுண்டத்திற்கு வழிகாட்டுவது எது? யக்ஷன் கேட்ட ஆழமான கேள்விகள்! | Mahabharatham | Yaksha Prashnam 13"
+title = "वैगुण्डत्तिऱ्कु वऴिगाट्टुवदु ऎदु? यक्षऩ् केट्ट आऴमाऩ केळ्विगळ्! | Mahabharatham | Yaksha Prashnam 13"
 unicode_script = "devanagari"
 +++
 

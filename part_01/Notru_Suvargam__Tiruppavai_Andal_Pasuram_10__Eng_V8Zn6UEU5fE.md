@@ -1,5 +1,6 @@
 +++
 title = "Notru Suvargam | Tiruppavai Andal Pasuram 10 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=V8Zn6UEU5fE)
@@ -36,17 +37,17 @@ Caption track: `en` (auto)
 
 [[6:38]] [screaming]
 
-[[7:09]] notru chuvarkkum puguhindra ammanai notru chuvarkkum puguhindra [singing] ammanai matramum [singing] tararo vasal thiravadar [singing] matramum [singing] tararo vasal thiravadar [singing] natraduzhai [music] mudi narayanan nammar natraduzhai mudi நாராயணன் நம்மா போற்றப்பரிதனும் புண்ணியனாள் பண்டொருநாள் போற்றப்பரிதனும் புண்ணிய나ள் பண்டொருநாள் கூற்றத்தில் வாய் வீழ்ந்த [singing] கும்பகர்ணனும் கூற்றத்தில்
+[[7:09]] notru chuvarkkum puguhindra ammanai notru chuvarkkum puguhindra [singing] ammanai matramum [singing] tararo vasal thiravadar [singing] matramum [singing] tararo vasal thiravadar [singing] natraduzhai [music] mudi narayanan nammar natraduzhai mudi नारायणऩ् नम्मा पोऱ्ऱप्परिदऩुम् पुण्णियऩाळ् पण्डॊरुनाळ् पोऱ्ऱप्परिदऩुम् पुण्णिय나ळ् पण्डॊरुनाळ् कूऱ्ऱत्तिल् वाय् वीऴ्न्द [singing] कुम्बगर्णऩुम् कूऱ्ऱत्तिल्
 
-[[8:50]] வாய் வீழ்ந்த கும்பகர்ணனும் போற்றும் உனக்கே பெருந்துயர்தந்தானோ [singing] போற்றும் உனக்கே பெருந்துயர்தந்தானோ [singing] ஆற்றலன் [singing] தன்னுடயார் அருங்கலமே
+[[8:50]] वाय् वीऴ्न्द कुम्बगर्णऩुम् पोऱ्ऱुम् उऩक्के पॆरुन्दुयर्दन्दाऩो [singing] पोऱ्ऱुम् उऩक्के पॆरुन्दुयर्दन्दाऩो [singing] आऱ्ऱलऩ् [singing] तऩ्ऩुडयार् अरुङ्गलमे
 
 [[9:32]] [singing]
 
-[[9:32]] ஆற்றலன் தன்னுடயார் [singing] அருங்கலமே
+[[9:32]] आऱ्ऱलऩ् तऩ्ऩुडयार् [singing] अरुङ्गलमे
 
 [[9:52]] [music]
 
-[[9:54]] தேற்றமாய் வந்து திறவேனோரியம்பாவாய் [singing] தேற்றமாய் வந்து திறவேனோரியம்பாவாய்
+[[9:54]] तेऱ्ऱमाय् वन्दु तिऱवेऩोरियम्बावाय् [singing] तेऱ्ऱमाय् वन्दु तिऱवेऩोरियम्बावाय्
 
 [[10:16]] [laughter]
 
@@ -90,11 +91,11 @@ Caption track: `en` (auto)
 
 [[12:45]] I need not light a candle to show the sun. This book is the sun himself.
 
-[[12:50]] Ramayanana is நமக்கு பல விஷயங்களை அள்ளித் தருகிறது. நாம் அதிலிருந்து கற்றுக்கொள்ள வேண்டிய பாடங்கள் ஏராளம் ஏராளம் ஏராளம் தாராளம் தாராளம் தாராளம்.
+[[12:50]] Ramayanana is नमक्कु पल विषयङ्गळै अळ्ळित् तरुगिऱदु। नाम् अदिलिरुन्दु कऱ्ऱुक्कॊळ्ळ वेण्डिय पाडङ्गळ् एराळम् एराळम् एराळम् ताराळम् ताराळम् ताराळम्।
 
-[[13:00]] அவர் வந்து மாஸ்டர் ஆப் ராமாயணா.
+[[13:00]] अवर् वन्दु मास्टर् आप् रामायणा।
 
-[[13:02]] என்ன ஞானம், எப்படி பெத்தாங்களோ, எப்படி பண்ணாங்களோ என்னவோ போன ஜென்மத்தோட கண்டினியூட்டி மிஸ் ஆனது அப்படியே மிச்சதுக்காக கொடுத்திருக்காங்க. இது வந்து இந்த ஜென்மத்துல படிச்சு வந்து கட்டாயமா சாத்தியம் இல்ல.
+[[13:02]] ऎऩ्ऩ ञाऩम्, ऎप्पडि पॆत्ताङ्गळो, ऎप्पडि पण्णाङ्गळो ऎऩ्ऩवो पोऩ जॆऩ्मत्तोड कण्डिऩियूट्टि मिस् आऩदु अप्पडिये मिच्चदुक्काग कॊडुत्तिरुक्काङ्ग। इदु वन्दु इन्द जॆऩ्मत्तुल पडिच्चु वन्दु कट्टायमा साध्यम् इल्ल।
 
 [[13:12]] You have had the energy, the wisdom, the skill to recreate Ramayan in a way that, you know, that future generations can read it.
 

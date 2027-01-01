@@ -1,5 +1,6 @@
 +++
 title = "Ongi Ulagalandha | Tiruppavai Andal Pasuram 3 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=Dx0ltNWgPPU)
@@ -16,9 +17,9 @@ Caption track: `en` (auto)
 
 [[2:00]] So he the one who measured the worlds. The one who measures, who is he? Andal gives him a name, Uttaman, the best one, the purest one. Why is he the best one? Because Shastram tells that there are three tattvams, achit, chit, Ishwara, sentient, insentient and the one who controls who is Paramatma Ishwara. [[2:24]] So if one is different from acetanam, he is purusha. If he is different from baddhatma, the bonded atmas, he is utpurusha.
 
-[[2:37]] If he is different from the muktatmas, he is uttara purusha. If he is different from nitya suris, who are the permanent residence of Sri Vaikuntham, he is uttama purusha. Uttama purusha is पुरुषोत्तम. The shortened form is uttama. So Andal tells ഓങ്ങി ഉലഗളന്ത ഉത്തമൻ പേർ പാടി. We may not be even able to see him. He has pervaded that space. All we can do is sing the praises of his name. ഓങ്ങി ഉലഗളന്ത ഉത്തമൻ പേർ പാടി ഞങ്ങൾ நம் பாவைக்கு சாற்று நீராടിനാൽ.
+[[2:37]] If he is different from the muktatmas, he is uttara purusha. If he is different from nitya suris, who are the permanent residence of Sri Vaikuntham, he is uttama purusha. Uttama purusha is पुरुषोत्तम. The shortened form is uttama. So Andal tells ओङ्ङि उलगळन्त उत्तमन् पेर् पाटि. We may not be even able to see him. He has pervaded that space. All we can do is sing the praises of his name. ओङ्ङि उलगळन्त उत्तमन् पेर् पाटि ञङ्ङळ् नम् पावैक्कु साऱ्ऱु नीराटिनाल्.
 
-[[3:14]] So what are we doing? நம் பாவைக்கு for this particular vow, சாற்று நீராടിനാൽ if we take bath by thinking of our fathers, Vedic fathers who have recited Aghamarshana Suktam, சாற்று நீராടിനാൽ தீங்கின்றி நாடெல்லாம் திங்கள் மும்மாரி பெய்து. So as she continues, she tells what will happen if we observe the vow?
+[[3:14]] So what are we doing? नम् पावैक्कु for this particular vow, साऱ्ऱु नीराटिनाल् if we take bath by thinking of our fathers, Vedic fathers who have recited Aghamarshana Suktam, साऱ्ऱु नीराटिनाल् तीङ्गिऩ्ऱि नाडॆल्लाम् तिङ्गळ् मुम्मारि पॆय्दु। So as she continues, she tells what will happen if we observe the vow?
 
 [[3:39]] It is only not for our benefit, but for the benefit of the country. How does a country prosper? Only if there is very rich flora and fauna. For the flora and fauna and the foliage to survive, what does it need? It needs water. Where will earth get water from? It will get from the clouds. What is the process? It is precipitation. What is it? Rainfall.
 
@@ -40,16 +41,16 @@ Caption track: `en` (auto)
 
 [[8:05]] a
 
-[[8:17]] மூகி உலகளந்த உத்தமன் பேர் பாடி
+[[8:17]] मूगि उलगळन्द उत्तमऩ् पेर् पाडि
 
 [[8:23]] [singing]
 
-[[8:23]] மூகி உலகளந்த உத்தமன் பேர் பாடி நாங்கள் நம் பாவைக்கு சாற்றி நீராடினால் நாங்கள் நம் பாவைக்கு சாற்றி நீராடினால் [singing] தீங்கின்றி நாடெல்லாம் திங்கள் மும்மாரி பெய்து தீங்கின்றி நாடெல்லாம் திங்கள் மும்மாரி பெய்து ஓங்கப் பெரும் [music] செந்நெல் ஊடு கயலுகள
+[[8:23]] मूगि उलगळन्द उत्तमऩ् पेर् पाडि नाङ्गळ् नम् पावैक्कु साऱ्ऱि नीराडिऩाल् नाङ्गळ् नम् पावैक्कु साऱ्ऱि नीराडिऩाल् [singing] तीङ्गिऩ्ऱि नाडॆल्लाम् तिङ्गळ् मुम्मारि पॆय्दु तीङ्गिऩ्ऱि नाडॆल्लाम् तिङ्गळ् मुम्मारि पॆय्दु ओङ्गप् पॆरुम् [music] सॆन्नॆल् ऊडु कयलुगळ
 
-[[9:02]] ஓங்கப் பெரும் செந்நெல் [singing] ஊடு கயலுகள பூங்குவளைப் போதில் பொறிவண்டு கண்படுப்ப பூங்குவளைப் போதில் பொறிவண்டு கண்படுப்ப தேங்காதே புக்கிருந்து சீர்த்த முலைப்பற்றி
+[[9:02]] ओङ्गप् पॆरुम् सॆन्नॆल् [singing] ऊडु कयलुगळ पूङ्गुवळैप् पोदिल् पॊऱिवण्डु कण्बडुप्प पूङ्गुवळैप् पोदिल् पॊऱिवण्डु कण्बडुप्प तेङ्गादे पुक्किरुन्दु सीर्त्त मुलैप्पऱ्ऱि
 
 [[9:27]] [music]
 
-[[9:27]] தேங்காதே புக்கிருந்து சீர்த்த முலைப்பற்றி வாங்கக் குடம் நிறைக்கும் வள்ளல் பெரும் பசுக்கள் வாங்கக் குடம் நிறைக்கும் வள்ளல் பெரும் பசுக்கள் நீங்காத செல்வம் [singing] நிறைந்தேலோர் எம்பாவாய் நீங்காத செல்வம் [singing] நிறைந்தேலோர் எம்பாவாய்
+[[9:27]] तेङ्गादे पुक्किरुन्दु सीर्त्त मुलैप्पऱ्ऱि वाङ्गक् कुडम् निऱैक्कुम् वळ्ळल् पॆरुम् पसुक्कळ् वाङ्गक् कुडम् निऱैक्कुम् वळ्ळल् पॆरुम् पसुक्कळ् नीङ्गाद सॆल्वम् [singing] निऱैन्देलोर् ऎम्बावाय् नीङ्गाद सॆल्वम् [singing] निऱैन्देलोर् ऎम्बावाय्
 
 [[10:07]] Ah. Ah.

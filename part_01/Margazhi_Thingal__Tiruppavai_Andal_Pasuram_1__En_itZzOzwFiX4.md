@@ -1,5 +1,6 @@
 +++
 title = "Margazhi Thingal | Tiruppavai Andal Pasuram 1 | English | Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=itZzOzwFiX4)
@@ -8,9 +9,9 @@ Caption track: `en` (auto)
 
 ## Transcript
 
-[[0:05]] మార్గళిత్ తింగళు మదినిరైంద నన్నాళాల్ నీరాడ ప్పోదువీర్ పోదుమినో నేరిళావీర్ సీర్మల్గు ఆయ్ప్పాడిచ్చెల్వச் சிறுமீർగాళ్ కూర్వేల్ కొడున్దొళిలన్ నందగోపన్ కుమరన్ ఏరార్ంద కన్ని యశోదై ఇళంసింగం కార్మేని సెంగణ్ కదిర్మదియం పోల్ ముగత్తాన్ నారాయణనే నమక్కే పరెతరువాన్ పారోర్
+[[0:05]] मार्गळित् तिंगळु मदिनिरैंद नन्नाळाल् नीराड प्पोदुवीर् पोदुमिनो नेरिळावीर् सीर्मल्गु आय्प्पाडिच्चॆल्वच् चिऱुमीर्गाळ् कूर्वेल् कॊडुन्दॊळिलन् नंदगोपन् कुमरन् एरार्ंद कन्नि यशोदै इळंसिंगं कार्मेनि सॆंगण् कदिर्मदियं पोल् मुगत्तान् नारायणने नमक्के परॆतरुवान् पारोर्
 
-[[0:29]] పుగళప్పడిందెలోర్ ఎంపావాయ్.
+[[0:29]] पुगळप्पडिंदॆलोर् ऎंपावाय्.
 
 [[0:33]] In these set of 30 pasurams, the commentators, the vyakhyatas have immensely experienced, internalized and produced their wonderful Bhakti laden experiences in the form of commentaries. All the acharyas opine that of the 30 pasurams, the first five is the introduction. [[0:59]] Pasuram 6 to pasuram 15 is where she sings a suprabhatam, a tiruppalli ezuchi to her fellow bhagavatas.
 
@@ -46,11 +47,11 @@ Caption track: `en` (auto)
 
 [[8:08]] [singing]
 
-[[8:27]] மார்கழித் திங்கள் மதிநிறைந்த [singing] நன்னாளால் மார்கழித் திங்கள் [singing] மதிநிறைந்த நன்னாளால் [singing] நீராடப் போதுவீர் போதுமினோ [singing] நேரிழையீர் நீராடப் [singing] போதுவீர் போதுமினோ நேரிழையீர் சீர்மல்கும் ஆய்ப்பாடிச் செல்வச் சிறுமீர்ஹா சீர்மல்கும் [singing] ஆய்ப்பாடிச்
+[[8:27]] मार्गऴित् तिङ्गळ् मदिनिऱैन्द [singing] नऩ्ऩाळाल् मार्गऴित् तिङ्गळ् [singing] मदिनिऱैन्द नऩ्ऩाळाल् [singing] नीराडप् पोदुवीर् पोदुमिऩो [singing] नेरिऴैयीर् नीराडप् [singing] पोदुवीर् पोदुमिऩो नेरिऴैयीर् सीर्मल्गुम् आय्प्पाडिच् चॆल्वच् चिऱुमीर्हा सीर्मल्गुम् [singing] आय्प्पाडिच्
 
-[[9:19]] செல்வச் சிறுமீர்ஹா கூர்வேல் கொடுந்தொழிலன் [singing] நந்தகோபன் குமரன் கூர்வேல் கொடுந்தொழிலன் நந்தகோபன் குமரன் ஏரார்ந்த [singing] கண்ணி [music] யசோதை இளஞ்சிங்கம் ஏரார்ந்த கண்ணி [music] யசோதை இளஞ்சிங்கம் [singing] கார்மேனிச் செங்கண் [singing] கதிர்மதியம் போல்முகத்தான்
+[[9:19]] सॆल्वच् चिऱुमीर्हा कूर्वेल् कॊडुन्दॊऴिलऩ् [singing] नन्दगोबऩ् कुमरऩ् कूर्वेल् कॊडुन्दॊऴिलऩ् नन्दगोबऩ् कुमरऩ् एरार्न्द [singing] कण्णि [music] यसोदै इळञ्जिङ्गम् एरार्न्द कण्णि [music] यसोदै इळञ्जिङ्गम् [singing] कार्मेऩिच् चॆङ्गण् [singing] गतिर्मदियम् पोल्मुगत्ताऩ्
 
-[[10:11]] [singing] நாரை sangan kadhir madhiyam oh muhatan [singing] narayana ane namake paritharuva [singing] narayana ane namake paritharuva aah aah paroor pugazh padindheloru embavai paroor pugazh padindheloru embavai
+[[10:11]] [singing] नारै sangan kadhir madhiyam oh muhatan [singing] narayana ane namake paritharuva [singing] narayana ane namake paritharuva aah aah paroor pugazh padindheloru embavai paroor pugazh padindheloru embavai
 
 [[11:09]] [singing]
 

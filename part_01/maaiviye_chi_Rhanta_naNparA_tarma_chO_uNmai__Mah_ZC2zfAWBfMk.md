@@ -1,5 +1,5 @@
 +++
-title = "மனைவியே சிறந்த நண்பரா? தர்மன் சொன்ன உண்மை! | Mahabharatham | Yaksha Prashnam 11 | Tamil"
+title = "मऩैविये सिऱन्द नण्बरा? धर्मऩ् सॊऩ्ऩ उण्मै! | Mahabharatham | Yaksha Prashnam 11 | Tamil"
 unicode_script = "devanagari"
 +++
 

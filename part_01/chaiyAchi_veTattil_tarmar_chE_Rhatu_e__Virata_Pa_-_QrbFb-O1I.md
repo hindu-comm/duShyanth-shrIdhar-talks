@@ -1,5 +1,5 @@
 +++
-title = "சன்னியாசி வேடத்தில் தர்மர் சென்றது ஏன்? | Virata Parva Part 9 | Mahabharatam | Dushyanth Sridhar"
+title = "सऩ्ऩियासि वेडत्तिल् धर्मर् सॆऩ्ऱदु एऩ्? | Virata Parva Part 9 | Mahabharatam | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

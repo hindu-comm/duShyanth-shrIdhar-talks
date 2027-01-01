@@ -1,5 +1,5 @@
 +++
-title = "கற்ற அந்தணனுக்கு ஏன் தானம் செய்ய வேண்டும்? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 20"
+title = "कऱ्ऱ अन्दणऩुक्कु एऩ् ताऩम् सॆय्य वेण्डुम्? यक्षऩ् केट्ट केळ्वि! | Mahabharatham | Yaksha Prashnam 20"
 unicode_script = "devanagari"
 +++
 

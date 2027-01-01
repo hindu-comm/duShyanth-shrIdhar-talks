@@ -1,5 +1,5 @@
 +++
-title = "மனிதனுக்கு ஆத்மா எது? தர்மர் சொன்ன ஆச்சரியமான பதில்! | Mahabharatham | Yaksha Prashnam 15 | Tamil"
+title = "मऩिदऩुक्कु आत्मा ऎदु? धर्मर् सॊऩ्ऩ आश्चर्यमाऩ पदिल्! | Mahabharatham | Yaksha Prashnam 15 | Tamil"
 unicode_script = "devanagari"
 +++
 

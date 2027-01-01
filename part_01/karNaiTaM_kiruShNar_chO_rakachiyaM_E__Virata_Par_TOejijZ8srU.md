@@ -1,5 +1,5 @@
 +++
-title = "கர்ணனிடம் கிருஷ்ணர் சொன்ன ரகசியம் என்ன? | Virata Parva Part 17 | Mahabharatam | Tamil Upanyasam"
+title = "कर्णऩिडम् कृष्णर् सॊऩ्ऩ रहस्यम् ऎऩ्ऩ? | Virata Parva Part 17 | Mahabharatam | Tamil Upanyasam"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,6 @@
 +++
 title = "Katru Karavai | Tiruppavai Andal Pasuram 11 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=R3No-fFeiKs)
@@ -8,15 +9,15 @@ Caption track: `en` (auto)
 
 ## Transcript
 
-[[0:01]] கற்றுக் கறவை கணங்கள் பல கறந்து செற்றார் திறலழியச் சென்று செருச் செய்யும் குத்தம னில்லாத கோவலர் தம் பொற்கொடியே புற்றர வல்குல் புனமயிலே போதராய் சுற்றத்துத் தோழிமார் எல்லாரும் வந்து நின்முற்றம் புகுந்து முகில்வண்ணன் பேர் பாடச் சிற்றாதே பேசாதே செல்வப் பெண்டாட்டி நீ
+[[0:01]] कऱ्ऱुक् कऱवै कणङ्गळ् पल कऱन्दु सॆऱ्ऱार् तिऱलऴियच् चॆऩ्ऱु सॆरुच् चॆय्युम् कुत्तम ऩिल्लाद कोवलर् तम् पॊऱ्कॊडिये पुऱ्ऱर वल्गुल् पुऩमयिले पोदराय् सुऱ्ऱत्तुत् तोऴिमार् ऎल्लारुम् वन्दु निऩ्मुऱ्ऱम् पुगुन्दु मुगिल्वण्णऩ् पेर् पाडच् चिऱ्ऱादे पेसादे सॆल्वप् पॆण्डाट्टि नी
 
-[[0:20]] எற்றுக்கு உறங்கும் பொருளேலோர் எம்பாவாய்.
+[[0:20]] ऎऱ्ऱुक्कु उऱङ्गुम् पॊरुळेलोर् ऎम्बावाय्।
 
-[[0:23]] This verse or pasuram Andal tries to address her friend whom she's trying to wake up as the daughter of a very very rich man. So she has got various people from various genres being her friends and joining her. So here she begins. [[0:50]] கற்றுக் கறவை கணங்கள் பல கறந்து So she talks about the variety of natural breeds of cattle that this person has.
+[[0:23]] This verse or pasuram Andal tries to address her friend whom she's trying to wake up as the daughter of a very very rich man. So she has got various people from various genres being her friends and joining her. So here she begins. [[0:50]] कऱ्ऱुक् कऱवै कणङ्गळ् पल कऱन्दु So she talks about the variety of natural breeds of cattle that this person has.
 
-[[1:01]] கற்றுக் கறவை கணங்கள் பல
+[[1:01]] कऱ्ऱुक् कऱवै कणङ्गळ् पल
 
-[[1:05]] So this is very akin to the Lord's qualities which have been bucketed. Asankheya कल्याण गुण गणाम् tells Bhagavad Ramanuja. He tells that the qualities of the Lord have been bucketed into various groups. Guna ganam. Guna is a quality attribute. Gana is that particular community. [[1:31]] So likewise கற்றுக் கறவை கணங்கள் பல கறந்து by letting the calves have their share of milk and then consuming that milk pala karandhu setrar thiralazhiya sendru seru cheyyum. But look at the man, the rich man has had loads of cows grouped into various categories and he of course
+[[1:05]] So this is very akin to the Lord's qualities which have been bucketed. Asankheya कल्याण गुण गणाम् tells Bhagavad Ramanuja. He tells that the qualities of the Lord have been bucketed into various groups. Guna ganam. Guna is a quality attribute. Gana is that particular community. [[1:31]] So likewise कऱ्ऱुक् कऱवै कणङ्गळ् पल कऱन्दु by letting the calves have their share of milk and then consuming that milk pala karandhu setrar thiralazhiya sendru seru cheyyum. But look at the man, the rich man has had loads of cows grouped into various categories and he of course
 
 [[1:55]] is being very humane by letting the calves consume the milk then takes the milk. On one side, this shows his magnanimity, his generosity, his humane behavior, and on the other side, setrar thiralazhiya sendru saricheyyum. If someone is an impediment to his progress, if someone is being an anti-social element, setrar thiralazhiya sendru to that person this man goes.
 
@@ -34,19 +35,19 @@ Caption track: `en` (auto)
 
 [[5:29]] male snake entered and in a second it got torn into pieces and it was splattered all over through the crevice. So the male snake died because it didn't do dharmam. So this land was so holy that even if a person wants to commit adharmam, it will bring an end to him. So Kasyapa was so happy that he could take away the land from Parashurama though it would have been obtained in the not in the righteous way because the land was so holy. That became Dharmakshetram. So when the snake got into that crevice, its huge hood gets condensed and it manages to get into the hole.
 
-[[6:05]] you may be broad in your chest, but you may be very thin in your hip. So as you come and embrace me, you're going to close yourself like the hood of a snake. புற்று அரவு அல்குல் புனமயிலே போதராய். Why is the peacock comparison coming? Because it is believed in Sri Vaishnava Sampradaya that uh the Lord, who is Vishnu, Narayana, is like the peacock who opens his plumage, his beautiful set of feathers to showcase that and dance before Mahalakshmi, who is the peahen.
+[[6:05]] you may be broad in your chest, but you may be very thin in your hip. So as you come and embrace me, you're going to close yourself like the hood of a snake. पुऱ्ऱु अरवु अल्गुल् पुऩमयिले पोदराय्। Why is the peacock comparison coming? Because it is believed in Sri Vaishnava Sampradaya that uh the Lord, who is Vishnu, Narayana, is like the peacock who opens his plumage, his beautiful set of feathers to showcase that and dance before Mahalakshmi, who is the peahen.
 
-[[6:38]] So here is that comparison being made to the peacock family. புனமயிலே போதராய் சுற்றத்து தோழிமார் எல்லாரும் வந்து Look at the friends from all the neighborhood have come. நின்முற்றம் புகுந்து முகில்வண்ணன் பேர் பாட. They have come to sing praises of Mugilvannan peerpada. சிற்றாதே பேசாதே செல்வப் பெண்டாட்டி. You are not showing any sign of movement. Maybe you're very rich, you've been sophisticated, you're brought up in a posh atmosphere.
+[[6:38]] So here is that comparison being made to the peacock family. पुऩमयिले पोदराय् सुऱ्ऱत्तु तोऴिमार् ऎल्लारुम् वन्दु Look at the friends from all the neighborhood have come. निऩ्मुऱ्ऱम् पुगुन्दु मुगिल्वण्णऩ् पेर् पाड। They have come to sing praises of Mugilvannan peerpada. सिऱ्ऱादे पेसादे सॆल्वप् पॆण्डाट्टि। You are not showing any sign of movement. Maybe you're very rich, you've been sophisticated, you're brought up in a posh atmosphere.
 
-[[7:09]] But get out of it. Join us. சிற்றாதே பேசாதே செல்வப் பெண்டாட்டி நீ எற்றுக்கும் உறங்கும் பொருளேலோர் எம்பாவாய். Despite me telling you all these reasons, for what reason are you still sleeping? Come over, join us, and let us all sing the praises of the Lord as we go as a Bhagavata goshti, calls Andal in this 11th pasuram.
+[[7:09]] But get out of it. Join us. सिऱ्ऱादे पेसादे सॆल्वप् पॆण्डाट्टि नी ऎऱ्ऱुक्कुम् उऱङ्गुम् पॊरुळेलोर् ऎम्बावाय्। Despite me telling you all these reasons, for what reason are you still sleeping? Come over, join us, and let us all sing the praises of the Lord as we go as a Bhagavata goshti, calls Andal in this 11th pasuram.
 
-[[8:08]] கற்று கரவை கணங்கள் பல கறந்து கற்று [music and singing] கரவை கணங்கள் பல கறந்து செற்றார் திரlழிய சென்று செறி செய்யுளும் செற்றார் [singing] திரlழிய சென்று [music] செறி செய்யுளும் குற்றமுள் லாத கோவலத்தம் பொற்கொடியே குற்றமுள் லாத கோவலத்தம் பொற்கொடியே குற்றர வுள்புன [music]
+[[8:08]] कऱ्ऱु करवै कणङ्गळ् पल कऱन्दु कऱ्ऱु [music and singing] करवै कणङ्गळ् पल कऱन्दु सॆऱ्ऱार् तिरlऴिय सॆऩ्ऱु सॆऱि सॆय्युळुम् सॆऱ्ऱार् [singing] तिरlऴिय सॆऩ्ऱु [music] सॆऱि सॆय्युळुम् कुऱ्ऱमुळ् लाद कोवलत्तम् पॊऱ्कॊडिये कुऱ्ऱमुळ् लाद कोवलत्तम् पॊऱ्कॊडिये कुऱ्ऱर वुळ्बुऩ [music]
 
-[[9:16]] மயிlலே போதரா [singing] குற்றர வுள்புன மயிlலே போதரா சுற்றத்துத் தோழிமார் எல்லாரும் வந்து [singing]
+[[9:16]] मयिlले पोदरा [singing] कुऱ्ऱर वुळ्बुऩ मयिlले पोदरा सुऱ्ऱत्तुत् तोऴिमार् ऎल्लारुम् वन्दु [singing]
 
 [[9:43]] [music]
 
-[[9:43]] சுற்றத்துத் தோழிமார் எல்லாரும் [singing] வந்து நின்முற்றம் புகுந்து [singing] முகில்வண்ணன் பேர் பாட நின்முற்றம் புகுந்து [singing] முகில்வண்ணன் பேர் पे पादा चित्रा दे पेसा दे शेल्वा पेल्टा डी नी चित्रा दे पेसा दे शेल्वा पेल्टा डी नी एत्र कुरंगुम पोरु ले लो येम्बा
+[[9:43]] सुऱ्ऱत्तुत् तोऴिमार् ऎल्लारुम् [singing] वन्दु निऩ्मुऱ्ऱम् पुगुन्दु [singing] मुगिल्वण्णऩ् पेर् पाड निऩ्मुऱ्ऱम् पुगुन्दु [singing] मुगिल्वण्णऩ् पेर् पे पादा चित्रा दे पेसा दे शेल्वा पेल्टा डी नी चित्रा दे पेसा दे शेल्वा पेल्टा डी नी एत्र कुरंगुम पोरु ले लो येम्बा
 
 [[10:45]] वा
 

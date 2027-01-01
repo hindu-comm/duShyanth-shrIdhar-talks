@@ -1,5 +1,5 @@
 +++
-title = "அர்ஜுனன் ஏன் நடனம் கற்றுக்கொடுக்கச் சென்றான்? | Virata Parva Part 8| Mahabharatam| Dushyanth Sridhar"
+title = "अर्जुऩऩ् एऩ् नडऩम् कऱ्ऱुक्कॊडुक्कच् चॆऩ्ऱाऩ्? | Virata Parva Part 8| Mahabharatam| Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

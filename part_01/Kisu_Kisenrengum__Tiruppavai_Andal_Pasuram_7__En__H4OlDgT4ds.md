@@ -1,5 +1,6 @@
 +++
 title = "Kisu Kisenrengum | Tiruppavai Andal Pasuram 7 | English | Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=_H4OlDgT4ds)
@@ -30,9 +31,9 @@ Caption track: `en` (auto)
 
 [[5:01]] thadalar naranan
 
-[[5:25]] naran kesi kesavan kesi kesavan pesina pechcharavan kettileyo pei pennae [singing] பேசிடும் பேச்சரவம் கேட்டிலையோ [singing] பேய் பெண்ணு காசும் பிறப்பும் கலகலப்பக் [music] கேட்டு காசும் பிறப்பும் கலகலப்பக் கேட்டு [laughter] வாச நறுங்குழல் [music] ஆய்சியர் மதினாள் வாச நறுங்குழல் ஆய்சியர் மதினாள் ஓசை படுத்த தயிரரவம்
+[[5:25]] naran kesi kesavan kesi kesavan pesina pechcharavan kettileyo pei pennae [singing] पेसिडुम् पेच्चरवम् केट्टिलैयो [singing] पेय् पॆण्णु कासुम् पिऱप्पुम् कलगलप्पक् [music] केट्टु कासुम् पिऱप्पुम् कलगलप्पक् केट्टु [laughter] वास नऱुङ्गुऴल् [music] आय्सियर् मदिऩाळ् वास नऱुङ्गुऴल् आय्सियर् मदिऩाळ् ओसै पडुत्त तयिररवम्
 
-[[7:05]] கேட்டிலையோ ஓசை படுத்த தயிரரவம் [singing] கேட்டிலையோ நாயகப் பெண் பிள்ளாய் நாராயண [singing] மூர்த்தி நாயகப் பெண் பிள்ளாய் நாராயண மூர்த்தி [singing] கேசவனை பாடவும் நீ [music] கேட்டகிடத்தியோ கேசவனை பாடவும் நீ கேட்டகிடத்தியோ
+[[7:05]] केट्टिलैयो ओसै पडुत्त तयिररवम् [singing] केट्टिलैयो नायगप् पॆण् पिळ्ळाय् नारायण [singing] मूर्त्ति नायगप् पॆण् पिळ्ळाय् नारायण मूर्त्ति [singing] केसवऩै पाडवुम् नी [music] केट्टगिडत्तियो केसवऩै पाडवुम् नी केट्टगिडत्तियो
 
 [[8:12]] Tesha muday tirvelu kyaba tesha muday tirvelu kyaba [singing]
 

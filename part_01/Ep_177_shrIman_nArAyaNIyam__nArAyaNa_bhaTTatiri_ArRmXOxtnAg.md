@@ -1,5 +1,6 @@
 +++
 title = "Ep 177 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 64 Shloka 1 - 10 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=ArRmXOxtnAg)

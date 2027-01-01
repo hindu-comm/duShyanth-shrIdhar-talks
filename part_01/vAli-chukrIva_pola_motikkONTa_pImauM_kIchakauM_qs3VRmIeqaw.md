@@ -1,5 +1,5 @@
 +++
-title = "வாலி–சுக்ரீவன் போல மோதிக்கொண்ட பீமனும் கீசகனும்! | Virata Parva Part 21 | Mahabharatam | Tamil"
+title = "वालि–सुक्रीवऩ् पोल मोदिक्कॊण्ड पीमऩुम् कीसगऩुम्! | Virata Parva Part 21 | Mahabharatam | Tamil"
 unicode_script = "devanagari"
 +++
 

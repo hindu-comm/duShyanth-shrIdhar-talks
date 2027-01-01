@@ -1,5 +1,5 @@
 +++
-title = "பாரத தேசத்திற்கும் வீட்டிற்கும் நன்மை தரும் விராட பர்வம்! | Virata Parva Part 15 | Mahabharatam"
+title = "पारद तेसत्तिऱ्कुम् वीट्टिऱ्कुम् नऩ्मै तरुम् विराड पर्वम्! | Virata Parva Part 15 | Mahabharatam"
 unicode_script = "devanagari"
 +++
 

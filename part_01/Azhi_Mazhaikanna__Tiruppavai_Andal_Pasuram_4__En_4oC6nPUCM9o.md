@@ -1,5 +1,6 @@
 +++
 title = "Azhi Mazhaikanna | Tiruppavai Andal Pasuram 4 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=4oC6nPUCM9o)
@@ -8,9 +9,9 @@ Caption track: `en` (auto)
 
 ## Transcript
 
-[[0:03]] ஆழிமழைக் கண்ணா! ஒன்னு நீ கைகரவேல் ஆழியுள் புக்கு முகந்து கொடாய் ஏறி ஊழி முதல்வன் உருவம் போல் மெய் கறுத்துப் பாழியன் தோளுடைய பற்பநாபன் கையில் ஆழி போல் மின்னி வலம்புரி போல் நின்று அதிர்ந்து தாழாதே சார்ங்கம் உதைத்த சர மழை போல் வாழ உலகினில் பெய்திடாய் நாங்களும்
+[[0:03]] आऴिमऴैक् कण्णा! ऒऩ्ऩु नी कैगरवेल् आऴियुळ् पुक्कु मुगन्दु कॊडाय् एऱि ऊऴि मुदल्वऩ् उरुवम् पोल् मॆय् कऱुत्तुप् पाऴियऩ् तोळुडैय पऱ्पनाबऩ् कैयिल् आऴि पोल् मिऩ्ऩि वलम्बुरि पोल् निऩ्ऱु अदिर्न्दु ताऴादे सार्ङ्गम् उदैत्त सर मऴै पोल् वाऴ उलगिऩिल् पॆय्दिडाय् नाङ्गळुम्
 
-[[0:28]] மார்கழி நீராட மகிழ்ந்தேலோர் எம்பாவாய்.
+[[0:28]] मार्गऴि नीराड मगिऴ्न्देलोर् ऎम्बावाय्।
 
 [[0:31]] In the fourth pasuram, Andal continues where she had left in pasuram three. While describing the prosperity of Aippadi, she ended up talking about the crops, the swarm of bees that hover around the flowers, the overfilling pots with the milk from the cows, as well as the rains that come. [[0:55]] Now she gets into the detail as to how rains should come. She now is reminded of Bhishmaacharya.
 
@@ -24,13 +25,13 @@ Caption track: `en` (auto)
 
 [[3:26]] So rain bearing clouds are dark in nature because they have water in them. The Lord is equated to the clouds. He is called Kaalamegham or Neelamegham because he is also like a cloud as dark as a rain bearing cloud because the cloud has rainwater in it, whereas he has got mercy in it. Krishna megha janitaam janitaapaharam tells Vedanta Desika. So here AazhiyuL pukku muharnthu kodaaineri oozhi mudhalvan.
 
-[[3:54]] You are the oozhi mudhalvan. Uruvam pol you are of the same hue as the Lord. Kaalindi kaanthi haari kalayathu vapushah kaalimaa kaitabhare he tells Vedanta Desika. So here the clouds are as dark as the Lord. பாழியன் தோளுடைய பற்பனாபன் கையில் ஆழிபோல் So in parpanaba in Tamil it is parpanaba whereas in Sanskrit it is Padmanabha.
+[[3:54]] You are the oozhi mudhalvan. Uruvam pol you are of the same hue as the Lord. Kaalindi kaanthi haari kalayathu vapushah kaalimaa kaitabhare he tells Vedanta Desika. So here the clouds are as dark as the Lord. पाऴियऩ् तोळुडैय पऱ्पऩाबऩ् कैयिल् आऴिबोल् So in parpanaba in Tamil it is parpanaba whereas in Sanskrit it is Padmanabha.
 
 [[4:23]] So what does Padmanabha the Lord have? He has got shankham, he has got chakram. How does the chakram look? It looks like the sun glistening with radiance. Likewise when there are rains, you can see the lightning that comes as a shot of light. On the other hand, how does Panchajanyam do? Panchajanyam is white hued like the moon and the sound that is emanated from the shankham is that of the thunder.
 
-[[4:58]] So shankham related is sound which is thunder relate related to the rainfall. Chakram which is related to light, which is related to lightning, which is related to rainfall. Now he tells பாழியன் தோளுடைய பற்பனாபன் கையில் ஆழிபோல் மின்னி வலம்புரி போல் நின்று அதிர்ந்து வலம்புரி इस the shankham. வலம்புரி போல் நின்று அதிர்ந்து So the thunderstorms are like that.
+[[4:58]] So shankham related is sound which is thunder relate related to the rainfall. Chakram which is related to light, which is related to lightning, which is related to rainfall. Now he tells पाऴियऩ् तोळुडैय पऱ्पऩाबऩ् कैयिल् आऴिबोल् मिऩ्ऩि वलम्बुरि पोल् निऩ्ऱु अदिर्न्दु वलम्बुरि इस the shankham. वलम्बुरि पोल् निऩ्ऱु अदिर्न्दु So the thunderstorms are like that.
 
-[[5:25]] தாழாதே சார்ங்கம் உதைத்த சரமழை போல் Now ultimately when the raindrops start falling, they will fall at that pace at which the arrows from the Sharngam, which is the bow of the Lord is emanated. So Sharngam pole வாழ உலகினில் பெய்திடாய் Even then the rainfall should let us live happily. We should be able to enjoy nature. வாழ உலகினில் பெய்திடாய் நாங்களும் மார்கழி நீராட மகிழ்ந்தேலோ ரெம்பாவாய் We should all be celebrating
+[[5:25]] ताऴादे सार्ङ्गम् उदैत्त सरमऴै पोल् Now ultimately when the raindrops start falling, they will fall at that pace at which the arrows from the Sharngam, which is the bow of the Lord is emanated. So Sharngam pole वाऴ उलगिऩिल् पॆय्दिडाय् Even then the rainfall should let us live happily. We should be able to enjoy nature. वाऴ उलगिऩिल् पॆय्दिडाय् नाङ्गळुम् मार्गऴि नीराड मगिऴ्न्देलो रॆम्बावाय् We should all be celebrating
 
 [[5:55]] this Margazhi maasam with it. In this particular pasuram, many Acharyas have opined that this pasuram also talks about the role of a guru because from the ocean which is filled with water and salt is like that of the lord who has got great auspicious attributes as well as swatantram which is nirankusha swatantram. Nobody can question me. That is like the salt.
 
@@ -42,11 +43,11 @@ Caption track: `en` (auto)
 
 [[7:31]] [singing] [singing]
 
-[[7:54]] ஆழி மழை கண்ணா ஒன்று நீ கை கரவேல் ஆழி மழை [singing] கண்ணா ஒன்று நீ கை கரவேல் [singing] ஆழியுள் ஊருக்கு முகந்து கொடாதேரி ஆழியுள் ஊருக்கு முகந்து கொடாதேரி பொழி முதல்வன் உருவம் போல் மெய்கரத்து பொழி முதல்வன் உருவம் போல் மெய்கரத்து பாழியன் தோளுடை பத்மநாபன் [singing]
+[[7:54]] आऴि मऴै कण्णा ऒऩ्ऱु नी कै करवेल् आऴि मऴै [singing] कण्णा ऒऩ्ऱु नी कै करवेल् [singing] आऴियुळ् ऊरुक्कु मुगन्दु कॊडादेरि आऴियुळ् ऊरुक्कु मुगन्दु कॊडादेरि पॊऴि मुदल्वऩ् उरुवम् पोल् मॆय्गरत्तु पॊऴि मुदल्वऩ् उरुवम् पोल् मॆय्गरत्तु पाऴियऩ् तोळुडै पत्मनाबऩ् [singing]
 
-[[9:01]] கையில் பாழியன் தோளுடை பத்மநாபன் [singing] கையில் ஆழி போல் மின்னி வலம் புரி போல் நின்றேர்ந்து ஆழி போல் [singing] மின்னி வலம் புரி போல் நின்றேர்ந்து தாழதே சார்ங்கம் உதைத்த சரமழை [singing] போல் தாழதே சார்ங்கம் [singing] உதைத்த சரமழை போல் மழை உலகினில் பெய்திடாய் நாகங்கள்
+[[9:01]] कैयिल् पाऴियऩ् तोळुडै पत्मनाबऩ् [singing] कैयिल् आऴि पोल् मिऩ्ऩि वलम् पुरि पोल् निऩ्ऱेर्न्दु आऴि पोल् [singing] मिऩ्ऩि वलम् पुरि पोल् निऩ्ऱेर्न्दु ताऴदे सार्ङ्गम् उदैत्त सरमऴै [singing] पोल् ताऴदे सार्ङ्गम् [singing] उदैत्त सरमऴै पोल् मऴै उलगिऩिल् पॆय्दिडाय् नागङ्गळ्
 
-[[10:05]] வாழ உலகினில் பெய்திடாய்
+[[10:05]] वाऴ उलगिऩिल् पॆय्दिडाय्
 
 [[10:18]] [singing]
 

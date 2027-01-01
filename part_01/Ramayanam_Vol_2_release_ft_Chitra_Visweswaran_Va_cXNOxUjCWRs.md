@@ -1,5 +1,6 @@
 +++
 title = "Ramayanam (Vol 2) release ft Chitra Visweswaran, Vasudevachariar, Preetha Reddy & KSrikanth (Cheeka)"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=cXNOxUjCWRs)
@@ -42,11 +43,11 @@ Caption track: `en` (auto)
 
 [[9:21]] Thank you ma'am for that beautiful interpretation. is a scholar of Vedanta and Nyaya Shastra. As a Dean and Professor at Sri Shankara University of Sanskrit at Thiruvananthapuram, he made significant contribution to Vedic studies. I would now request Swami to offer his brief comments on the book.
 
-[[11:43]] டாக்டர் பிரீதா ரெட்டி இஸ் தி எக்ஸிகியூட்டிவ் வைஸ் சேர் பர்சன் ஆப் அப்பல்லோ ஹாஸ்பிடல். பார்ச்சூன் ஏசியா நேம் ஹர் அமங் தி 100 மோஸ்ட் பவர்ஃபுல் விமன் இன் ஏசியா.
+[[11:43]] टाक्टर् पिरीदा रॆट्टि इस् ति ऎक्सिगियूट्टिव् वैस् सेर् पर्सऩ् आप् अप्पल्लो हास्पिडल्। पार्च्चूऩ् एसिया नेम् हर् अमङ् ति 100 मोस्ट् पवर्ह्बुल् विमऩ् इऩ् एसिया।
 
-[[11:53]] ஐ வுட் நவ் ரெக்வஸ்ட் டாக்டர் பிரீதா ரெட்டி டு ஆஃபர் ஹர் ப்ரீஃப் கமெண்ட்ஸ் ஆன் தி புக்.
+[[11:53]] ऐ वुट् नव् रॆक्वस्ट् टाक्टर् पिरीदा रॆट्टि टु आह्बर् हर् प्रीह्प् कमॆण्ड्स् आऩ् ति पुक्।
 
-[[11:58]] ஆல் தி டிக்னிட்டரிஸ், நாலேஜபிள் டிக்னிட்டரிஸ் on the dais and off the dais. It's truly a privilege to be there this evening with all of you. And I think this is a a occasion for all of us in Bharatavarsha. Having said that, I really want to say that what Dushyant ji has done is brought back the timeless wisdom of Ramayana closer to another generation.
+[[11:58]] आल् ति टिक्ऩिट्टरिस्, नालेजपिळ् टिक्ऩिट्टरिस् on the dais and off the dais. It's truly a privilege to be there this evening with all of you. And I think this is a a occasion for all of us in Bharatavarsha. Having said that, I really want to say that what Dushyant ji has done is brought back the timeless wisdom of Ramayana closer to another generation.
 
 [[12:28]] Some people are just born great and Saraswati just blesses them and there's a there's an amsham of the god in all of us. You know, whichever god you see, but I think Saraswati actually gave Dushyant ji an extra bit of amsham, extra blessing. [applause] Dushyant ji, thank you for making a difference in all our lives. He sometimes eight languages which he quotes from unbelievable a super computing mind because you know he'll just draw this visual picture and all of us look at ChatGPT and Claude and Grok, but if you listen to him, it's all in one. So he's got this super computing mind.
 

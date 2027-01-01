@@ -1,5 +1,6 @@
 +++
 title = "Ep 227 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 92 Shloka 6 - 10 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=zzUB1YbEL2o)
@@ -58,6 +59,6 @@ Caption track: `en` (auto)
 
 [[16:12]] [music]
 
-[[16:15]] ನಾರಾಯಣ
+[[16:15]] नारायण
 
 [[16:20]] [music]

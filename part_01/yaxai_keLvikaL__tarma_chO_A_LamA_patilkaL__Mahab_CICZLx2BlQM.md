@@ -1,5 +1,5 @@
 +++
-title = "யக்ஷனின் கேள்விகள்... தர்மன் சொன்ன ஆழமான பதில்கள்! | Mahabharatham | Yaksha Prashnam 21"
+title = "यक्षऩिऩ् केळ्विगळ्॥। धर्मऩ् सॊऩ्ऩ आऴमाऩ पदिल्गळ्! | Mahabharatham | Yaksha Prashnam 21"
 unicode_script = "devanagari"
 +++
 

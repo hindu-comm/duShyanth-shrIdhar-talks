@@ -1,5 +1,6 @@
 +++
 title = "Yelle Ilamkiliye | Tiruppavai Andal Pasuram 15 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=jw731qk7hzU)
@@ -16,11 +17,11 @@ Caption track: `en` (auto)
 
 [[1:44]] innum uṟaṅkutiyō? Are you still sleeping? She asks. To that the girl replies, silleṉṟu aḻaiyēlmin. Don't come and irritate me the morning by using these words like kiliye, iḷaṅkiḷiyē. I am sleeping. silleṉṟu aḻaiyēlmin. Now the moment her the girl inside tells that she realizes that she shouldn't have hurt Andal and the other devotees.
 
-[[2:09]] நங்கைமீர் போதருகின்றேன் my dear friends who are blemishless and flawless well I'm coming. வல்லே உன் கட்டுரைகள் பண்டே உன் வாயரிதும். Now Andal tells we know what kind of debate or discussion you can do. You are unparalleled in speaking. Nobody can even match you. வல்லே உன் கட்டுரைகள் பண்டே உன் வாயரிதும்.
+[[2:09]] नङ्गैमीर् पोदरुगिऩ्ऱेऩ् my dear friends who are blemishless and flawless well I'm coming. वल्ले उऩ् कट्टुरैगळ् पण्डे उऩ् वायरिदुम्। Now Andal tells we know what kind of debate or discussion you can do. You are unparalleled in speaking. Nobody can even match you. वल्ले उऩ् कट्टुरैगळ् पण्डे उऩ् वायरिदुम्।
 
-[[2:38]] Now the girl inside tells வல்லீர்கள் நீங்களே. Do you say that I am the one who can cleverly know how to speak? You are the best ones in speaking. Don't blame on me. வல்லீர்கள் நீங்களே. Now Andal starts feeling if this is the way that I'm going to bring devotees into my fold, there's only going to be debate and fight.
+[[2:38]] Now the girl inside tells वल्लीर्गळ् नीङ्गळे। Do you say that I am the one who can cleverly know how to speak? You are the best ones in speaking. Don't blame on me. वल्लीर्गळ् नीङ्गळे। Now Andal starts feeling if this is the way that I'm going to bring devotees into my fold, there's only going to be debate and fight.
 
-[[2:59]] Finally it has to stop somewhere. நானேதான் ஆயிடுக. நானேதான் ஆயிடுக means well Andal tells let's not debate whose mistake it is. It is my mistake only. Now this statement has a unique significance from Ramayana. It is called Bharata vakyam. [[3:21]] Because in Srimad Ramayana we come across this particular portion where Rama and Lakshmana along with Sita are on an exile in the forests.
+[[2:59]] Finally it has to stop somewhere. नाऩेदाऩ् आयिडुग। नाऩेदाऩ् आयिडुग means well Andal tells let's not debate whose mistake it is. It is my mistake only. Now this statement has a unique significance from Ramayana. It is called Bharata vakyam. [[3:21]] Because in Srimad Ramayana we come across this particular portion where Rama and Lakshmana along with Sita are on an exile in the forests.
 
 [[3:35]] Bharata and Shatrughna who come from Kekaya desha understand that it is Bharata's mother Kaikeyi who was the root cause. Bharata swoons and later develops some courage to bring Rama back. Shatrughna on the other hand to show the right place for Manthara, the hunchbacked woman who was a maidservant to Kaikeyi pulls her as she was adorned in jewelry when others were bereaving the absence of Dasharatha.
 
@@ -48,13 +49,13 @@ Caption track: `en` (auto)
 
 [[9:05]] [crying]
 
-[[9:22]] Elle ilangiliye innam [singing] urangudiyo elle ilangiliye innam [singing] urangudiyo sillendrazhaimin nangaimir podharmin sillendrazhaimin [music] nangaimir podharmin vallai un katturaigal [music and singing] pandaiyum vayiradum vallai un katturaigal pandaiyum [music] வாயறிதும் வள்ளீர்களேகள நானேதான் ஆயிடுக வள்ளீர்களேகள நானேதான் ஆயிடுக வள்ளை நீ போதாய் உனக்கென்ன வேறுடை வள்ளை நீ போதாய் உனக்கென்ன வேறுடை எல்லாரும்
+[[9:22]] Elle ilangiliye innam [singing] urangudiyo elle ilangiliye innam [singing] urangudiyo sillendrazhaimin nangaimir podharmin sillendrazhaimin [music] nangaimir podharmin vallai un katturaigal [music and singing] pandaiyum vayiradum vallai un katturaigal pandaiyum [music] वायऱिदुम् वळ्ळीर्गळेगळ नाऩेदाऩ् आयिडुग वळ्ळीर्गळेगळ नाऩेदाऩ् आयिडुग वळ्ळै नी पोदाय् उऩक्कॆऩ्ऩ वेऱुडै वळ्ळै नी पोदाय् उऩक्कॆऩ्ऩ वेऱुडै ऎल्लारुम्
 
-[[10:52]] போதாரோ போதார் போதென்னிக்கொள் எல்லாரும் போதாரோ போதார் போதென்னிக்கொள் வல்லானை [singing] கொல்றானே மாற்றாரை மாற்றழிக்க வல்லானை மாயனை
+[[10:52]] पोदारो पोदार् पोदॆऩ्ऩिक्कॊळ् ऎल्लारुम् पोदारो पोदार् पोदॆऩ्ऩिक्कॊळ् वल्लाऩै [singing] कॊल्ऱाऩे माऱ्ऱारै माऱ्ऱऴिक्क वल्लाऩै मायऩै
 
 [[11:20]] [singing]
 
-[[11:20]] பாழேலோரெம்பாவாய் வல்லானை கொல்றானே மாற்றாரை மாற்றழிக்க [singing] வல்லானை மாயனை பாழேலோரெம்பாவாய் ஆ
+[[11:20]] पाऴेलोरॆम्बावाय् वल्लाऩै कॊल्ऱाऩे माऱ्ऱारै माऱ्ऱऴिक्क [singing] वल्लाऩै मायऩै पाऴेलोरॆम्बावाय् आ
 
 [[11:45]] [singing] [music]
 
@@ -96,11 +97,11 @@ Caption track: `en` (auto)
 
 [[14:14]] Ramayanam gives us many things.
 
-[[14:17]] அதிலிருந்து கற்றுக்கொள்ள வேண்டிய பாடங்கள் ஏராளம் ஏராளம் ஏராளம் தாராளம் தாராளம் தாராளம்.
+[[14:17]] अदिलिरुन्दु कऱ्ऱुक्कॊळ्ळ वेण्डिय पाडङ्गळ् एराळम् एराळम् एराळम् ताराळम् ताराळम् ताराळम्।
 
-[[14:23]] அவர் வந்து மாஸ்டர் ஆஃப் ராமாயணா.
+[[14:23]] अवर् वन्दु मास्टर् आह्प् रामायणा।
 
-[[14:26]] என்ன ஞானம், எப்படி பெத்தாங்களோ, எப்படி பண்ணாங்களோ என்னவோ, போன ஜென்மத்தோட கண்டினியூட்டி மிஸ் ஆனது அப்படியே மிச்சதுக்காக கொடுத்திருக்காங்க. இது வந்து இந்த ஜென்மத்துல படிச்சு வந்து கட்டாயமா சாத்தியம் இல்ல.
+[[14:26]] ऎऩ्ऩ ञाऩम्, ऎप्पडि पॆत्ताङ्गळो, ऎप्पडि पण्णाङ्गळो ऎऩ्ऩवो, पोऩ जॆऩ्मत्तोड कण्डिऩियूट्टि मिस् आऩदु अप्पडिये मिच्चदुक्काग कॊडुत्तिरुक्काङ्ग। इदु वन्दु इन्द जॆऩ्मत्तुल पडिच्चु वन्दु कट्टायमा साध्यम् इल्ल।
 
 [[14:35]] You have had the energy, the wisdom, the skill to recreate Ramayan in a way that, you know, that future generations can read it.
 
@@ -108,6 +109,6 @@ Caption track: `en` (auto)
 
 [[14:52]] People like Shri Dushyanth Sridhar ji, who actually reaches out to people, his book is simply superb. For that alone, I think Shri Rama [music] has sent him.
 
-[[15:03]] Rama, cricketing parlanceல பாத்தோம்னா, was a superb captain. He forms a winning combination. That is great captaincy and they play as a team.
+[[15:03]] Rama, cricketing parlanceल पात्तोम्ऩा, was a superb captain. He forms a winning combination. That is great captaincy and they play as a team.
 
-[[15:13]] ஜெய ஜெய மகாவீர மகாதீர [music] தௌரேய தேவாசுர [applause] சமர சமய சமுதித நிகில நிர்ஜர [cheering] நிர்ஜாரித நீலவதிக [applause] மஹாத்ய தசவதன தமித தைவத பரிஷதப்யர்தித தாசரதி பாவ தினகர [applause] குல கமல திவாகர திவிஷததிபதி ரண சகசரண சதுரதசரத சரவண விமோசன கோசல சுதா குமார பாவ கஞ்சுக்கித காரணாகார
+[[15:13]] जॆय जॆय मगावीर मगादीर [music] तौरेय तेवासुर [applause] समर समय समुदिद निगिल निर्जर [cheering] निर्जारिद नीलवदिग [applause] महात्य तसवदऩ तमिद तैवद परिषदप्यर्दिद तासरदि पाव तिऩगर [applause] कुल कमल तिवागर तिविषददिबदि रण सगसरण सदुरदसरद सरवण विमोचन कोसल सुदा कुमार पाव कञ्जुक्किद कारणागार

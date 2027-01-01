@@ -1,5 +1,5 @@
 +++
-title = "Chathur Natanam: தெய்வங்கள் ஆடிய நான்கு வித நாட்டியம் | Dushyanth Sridhar &  Sunil Gargyan"
+title = "Chathur Natanam: तॆय्वङ्गळ् आडिय नाऩ्गु विद नाट्टियम् | Dushyanth Sridhar &  Sunil Gargyan"
 unicode_script = "devanagari"
 +++
 

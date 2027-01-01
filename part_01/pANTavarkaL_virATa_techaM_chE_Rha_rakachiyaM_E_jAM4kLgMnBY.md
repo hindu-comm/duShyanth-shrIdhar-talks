@@ -1,5 +1,5 @@
 +++
-title = "பாண்டவர்கள் விராட தேசம் சென்ற ரகசியம் என்ன? | Virata Parva Part 7 | Mahabharatam | Dushyanth Sridhar"
+title = "पाण्डवर्गळ् विराड तेसम् सॆऩ्ऱ रहस्यम् ऎऩ्ऩ? | Virata Parva Part 7 | Mahabharatam | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

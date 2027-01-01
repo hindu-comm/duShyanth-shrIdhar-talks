@@ -1,5 +1,6 @@
 +++
 title = "Ep 166 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 58 Shloka 1 - 5 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=17z4lX7hybc)
@@ -64,4 +65,4 @@ Caption track: `en` (auto)
 
 [[16:13]] [music]
 
-[[16:16]] ನಾರಾಯಣ ನಾರಾಯಣ.
+[[16:16]] नारायण नारायण.

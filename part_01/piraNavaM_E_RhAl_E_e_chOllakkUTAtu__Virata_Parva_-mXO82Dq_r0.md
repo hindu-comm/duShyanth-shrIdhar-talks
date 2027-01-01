@@ -1,5 +1,5 @@
 +++
-title = "பிரணவம் என்றால் என்ன? ஏன் சொல்லக்கூடாது? | Virata Parva Part 1 | Mahabharatam | Dushyanth Sridhar"
+title = "पिरणवम् ऎऩ्ऱाल् ऎऩ्ऩ? एऩ् सॊल्लक्कूडादु? | Virata Parva Part 1 | Mahabharatam | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

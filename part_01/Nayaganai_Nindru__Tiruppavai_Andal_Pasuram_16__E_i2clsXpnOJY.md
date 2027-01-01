@@ -1,5 +1,6 @@
 +++
 title = "Nayaganai Nindru | Tiruppavai Andal Pasuram 16 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=i2clsXpnOJY)
@@ -32,9 +33,9 @@ Caption track: `en` (auto)
 
 [[6:48]] Because of which the Sanat Kumaras became furious and cursed that these two, Jaya and Vijaya should be born on earth. And given the Lord's intervention, they were born as Hiranyaksha and Hiranyakashipu, Ravana and Kumbhakarna, Shishupala and Dantavakra. Because of all these Dantavakra, Shishupala, Hiranyakashipu, Hiranyaksha and so on, Andal was worried. If she doesn't respect them, what will happen?
 
-[[7:19]] Hence she says, மணி கதவம் தாள் திறவாய். Now the watchmen may ask, why should we open it for you? Aren't we those little girls that you see? அரைவரை மாயன் மணிவண்ணன் நென்னலே வாய் நேர்ந்தான். Whom are we going to sing praises about? Manivanna, the one who is as beautiful as the gems. காளிங்குனி தலைல பாய나 புஸ்ய ராகமு is a beautiful line of Annamacharya.
+[[7:19]] Hence she says, मणि कदवम् ताळ् तिऱवाय्। Now the watchmen may ask, why should we open it for you? Aren't we those little girls that you see? अरैवरै मायऩ् मणिवण्णऩ् नॆऩ्ऩले वाय् नेर्न्दाऩ्। Whom are we going to sing praises about? Manivanna, the one who is as beautiful as the gems. काळिङ्गुऩि तलैल पाय나 पुस्य रागमु is a beautiful line of Annamacharya.
 
-[[7:50]] தூயோவாய் வந்து துயிலெழு பாடுவான். We have come to wake him up and sing praises about him. வாயால் முன்னம் முன்னம் மாற்றাদে அம்மா நீ நேய நிலை கதவம் நீக்கு. Please don't drive us away from here. We have taken lot of efforts. We are little girls. Neynilaikkathavam neeku please unlatch unlatch the door.
+[[7:50]] तूयोवाय् वन्दु तुयिलॆऴु पाडुवाऩ्। We have come to wake him up and sing praises about him. वायाल् मुऩ्ऩम् मुऩ्ऩम् माऱ्ऱादे अम्मा नी नेय निलै कदवम् नीक्कु। Please don't drive us away from here. We have taken lot of efforts. We are little girls. Neynilaikkathavam neeku please unlatch unlatch the door.
 
 [[8:12]] Only you have the power to do it. Hey Dwarapalakas, please do it for me. Says Andal to all these Dwarapalakas in the 16th pasuram.
 
@@ -98,11 +99,11 @@ Caption track: `en` (auto)
 
 [[13:43]] I need not light a candle to show the sun. This book is the sun himself.
 
-[[13:49]] Ramayanam is நமக்கு பல விஷயங்களை அள்ளித் தருகிறது. நாம் அதிலிருந்து கற்றுக்கொள்ள வேண்டிய பாடங்கள் ஏராளம் ஏராளம் ஏராளம் தாராளம் தாராளம் தாராளம்.
+[[13:49]] Ramayanam is नमक्कु पल विषयङ्गळै अळ्ळित् तरुगिऱदु। नाम् अदिलिरुन्दु कऱ्ऱुक्कॊळ्ळ वेण्डिय पाडङ्गळ् एराळम् एराळम् एराळम् ताराळम् ताराळम् ताराळम्।
 
-[[13:58]] அவர் வந்து மாஸ்டர் ஆப் ராமாயணா.
+[[13:58]] अवर् वन्दु मास्टर् आप् रामायणा।
 
-[[14:01]] என்ன ஞானம், எப்படி பெத்தாங்களோ, எப்படி பண்ணாங்களோ என்னன்னு போன ஜென்மத்தோட கண்டினியூட்டி மிஸ் ஆனது அப்படியே மிச்சதுக்காக கொடுத்திருக்காங்க. இது வந்து இந்த ஜென்மத்துல படிச்சு வந்து கட்டாயமா சாத்தியம் இல்லை.
+[[14:01]] ऎऩ्ऩ ञाऩम्, ऎप्पडि पॆत्ताङ्गळो, ऎप्पडि पण्णाङ्गळो ऎऩ्ऩऩ्ऩु पोऩ जॆऩ्मत्तोड कण्डिऩियूट्टि मिस् आऩदु अप्पडिये मिच्चदुक्काग कॊडुत्तिरुक्काङ्ग। इदु वन्दु इन्द जॆऩ्मत्तुल पडिच्चु वन्दु कट्टायमा साध्यम् इल्लै।
 
 [[14:11]] You have had the energy, the wisdom, the skill to recreate Ramayan in a way that, you know, that future generations can read it.
 

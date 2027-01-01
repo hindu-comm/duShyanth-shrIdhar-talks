@@ -1,5 +1,6 @@
 +++
 title = "Ep 198 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 77 Shloka 6 - 11 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=Q4Q01fHjN6Q)

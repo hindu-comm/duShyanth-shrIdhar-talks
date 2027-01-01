@@ -1,5 +1,5 @@
 +++
-title = "விராட பர்வம் படித்தால் மழை வருமா? உண்மை என்ன?| Virata Parva Part 6 | Mahabharatam| Dushyanth Sridhar"
+title = "विराड पर्वम् पडित्ताल् मऴै वरुमा? उण्मै ऎऩ्ऩ?| Virata Parva Part 6 | Mahabharatam| Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "பீமனிடம் சென்ற திரௌபதி! பீமன் கொடுத்த வாக்குறுதி! | Virata Parva Part 20 | Mahabharatam | Tamil"
+title = "पीमऩिडम् सॆऩ्ऱ तिरौबदि! पीमऩ् कॊडुत्त वाक्कुऱुदि! | Virata Parva Part 20 | Mahabharatam | Tamil"
 unicode_script = "devanagari"
 +++
 

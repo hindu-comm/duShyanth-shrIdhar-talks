@@ -1,5 +1,5 @@
 +++
-title = "தியாகராஜ கீர்த்தனைகள் பக்தியை வளர்க்கிறதா? Dushyanth Sridhar with versatile Vidwans Malladi Brothers"
+title = "तियागराज कीर्त्तऩैगळ् पक्तियै वळर्क्किऱदा? Dushyanth Sridhar with versatile Vidwans Malladi Brothers"
 unicode_script = "devanagari"
 +++
 

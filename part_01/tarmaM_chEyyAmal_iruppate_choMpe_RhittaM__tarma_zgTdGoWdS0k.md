@@ -1,5 +1,5 @@
 +++
-title = "தர்மம் செய்யாமல் இருப்பதே சோம்பேறித்தனம்!! | தர்மன் சொன்ன உண்மை! |Mahabharatham | Yaksha Prashnam 25"
+title = "धर्मम् सॆय्यामल् इरुप्पदे सोम्बेऱित्तऩम्!! | धर्मऩ् सॊऩ्ऩ उण्मै! |Mahabharatham | Yaksha Prashnam 25"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "திருக்குறள் முழங்கும் சனாதனம் Part 2 | Sri Dushyanth Sridhar with Anahita & Apoorva"
+title = "तिरुक्कुऱळ् मुऴङ्गुम् सऩादऩम् Part 2 | Sri Dushyanth Sridhar with Anahita & Apoorva"
 unicode_script = "devanagari"
 +++
 

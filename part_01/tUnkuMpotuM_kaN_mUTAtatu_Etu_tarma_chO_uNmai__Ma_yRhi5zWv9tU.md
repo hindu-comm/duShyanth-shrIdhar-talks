@@ -1,5 +1,5 @@
 +++
-title = "தூங்கும்போதும் கண் மூடாதது எது? தர்மன் சொன்ன உண்மை! | Mahabharatham | Yaksha Prashnam 10 | Tamil"
+title = "तूङ्गुम्बोदुम् कण् मूडाददु ऎदु? धर्मऩ् सॊऩ्ऩ उण्मै! | Mahabharatham | Yaksha Prashnam 10 | Tamil"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "கிருஷ்ணரை விட உயர்ந்த தத்துவம் இல்லை! | தர்மன் சொன்ன உண்மை! |Mahabharatham | Yaksha Prashnam 24"
+title = "कृष्णरै विड उयर्न्द तत्त्वम् इल्लै! | धर्मऩ् सॊऩ्ऩ उण्मै! |Mahabharatham | Yaksha Prashnam 24"
 unicode_script = "devanagari"
 +++
 

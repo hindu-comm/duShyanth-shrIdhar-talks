@@ -1,5 +1,5 @@
 +++
-title = "அர்ஜுனன், நகுலன், சகாதேவன் ஏற்ற வேடங்கள் என்ன? Virata Parva Part11 | Mahabharatam| Dushyanth Sridhar"
+title = "अर्जुऩऩ्, नगुलऩ्, सगादेवऩ् एऱ्ऱ वेडङ्गळ् ऎऩ्ऩ? Virata Parva Part11 | Mahabharatam| Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

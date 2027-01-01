@@ -1,5 +1,5 @@
 +++
-title = "உயிருடன் இருந்தும் உயிரற்றவன் யார்? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 14"
+title = "उयिरुडऩ् इरुन्दुम् उयिरऱ्ऱवऩ् यार्? यक्षऩ् केट्ट केळ्वि! | Mahabharatham | Yaksha Prashnam 14"
 unicode_script = "devanagari"
 +++
 

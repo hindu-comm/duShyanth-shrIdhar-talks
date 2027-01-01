@@ -1,5 +1,5 @@
 +++
-title = "மத்ஸ்ய தேசத்தில் பிரம்ம உற்சவத்தின் சிறப்பு என்ன? | Virata Parva Part 16 | Mahabharatam | Tamil"
+title = "मत्स्य तेसत्तिल् पिरम्म उऱ्सवत्तिऩ् सिऱप्पु ऎऩ्ऩ? | Virata Parva Part 16 | Mahabharatam | Tamil"
 unicode_script = "devanagari"
 +++
 

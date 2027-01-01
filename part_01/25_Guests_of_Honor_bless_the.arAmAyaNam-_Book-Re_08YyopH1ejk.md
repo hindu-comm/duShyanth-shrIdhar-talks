@@ -1,5 +1,6 @@
 +++
 title = "25 Guests of Honor bless the 'RĀMĀYAṆAM' Book-Release events | Books become National Best-Sellers!"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=08YyopH1ejk)
@@ -46,11 +47,11 @@ Caption track: `en` (auto)
 
 [[2:11]] I need not light a candle to show the sun. This book is the sun himself.
 
-[[2:17]] Ramayanam is நமக்கு பல விஷயங்களை அள்ளித் தருகிறது. நாம் அதிலிருந்து கற்றுக்கொள்ள வேண்டிய பாடங்கள் ஏராளம் ஏராளம் ஏராளம் தாராளம் தாராளம் தாராளம்.
+[[2:17]] Ramayanam is नमक्कु पल विषयङ्गळै अळ्ळित् तरुगिऱदु। नाम् अदिलिरुन्दु कऱ्ऱुक्कॊळ्ळ वेण्डिय पाडङ्गळ् एराळम् एराळम् एराळम् ताराळम् ताराळम् ताराळम्।
 
-[[2:26]] அவர் வந்து மாஸ்டர் ஆப் ராமாயணா.
+[[2:26]] अवर् वन्दु मास्टर् आप् रामायणा।
 
-[[2:29]] என்ன ஞானம், எப்படி பெத்தாங்களோ, எப்படி பண்ணாங்களோ என்னவோ? போன ஜென்மத்தோட கண்டினியூட்டி மிஸ் ஆனது அப்படி மிச்சதுக்காக கொடுத்திருக்காங்க. இது வந்து இந்த ஜென்மத்துல படிச்சு வந்து கட்டாயமா சாத்தியம் இல்ல.
+[[2:29]] ऎऩ्ऩ ञाऩम्, ऎप्पडि पॆत्ताङ्गळो, ऎप्पडि पण्णाङ्गळो ऎऩ्ऩवो? पोऩ जॆऩ्मत्तोड कण्डिऩियूट्टि मिस् आऩदु अप्पडि मिच्चदुक्काग कॊडुत्तिरुक्काङ्ग। इदु वन्दु इन्द जॆऩ्मत्तुल पडिच्चु वन्दु कट्टायमा साध्यम् इल्ल।
 
 [[2:38]] You have had the energy, the wisdom, the skill to recreate Ramayan in a way that, you know, that future generations can read it.
 

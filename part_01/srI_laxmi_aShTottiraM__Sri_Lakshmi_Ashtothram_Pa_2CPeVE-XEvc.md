@@ -1,5 +1,5 @@
 +++
-title = "ஸ்ரீ லக்ஷ்மி அஷ்டோத்திரம் | Sri Lakshmi Ashtothram Part 2 | Tamil Upanyasam | Dushyanth Sridhar"
+title = "श्री लक्ष्मि अष्टोत्तिरम् | Sri Lakshmi Ashtothram Part 2 | Tamil Upanyasam | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

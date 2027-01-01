@@ -1,5 +1,5 @@
 +++
-title = "தர்மமும் அர்த்தமும் ஏன் முரண்படுகின்றன? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 29"
+title = "धर्ममुम् अर्थमुम् एऩ् मुरण्बडुगिऩ्ऱऩ? यक्षऩ् केट्ट केळ्वि! | Mahabharatham | Yaksha Prashnam 29"
 unicode_script = "devanagari"
 +++
 

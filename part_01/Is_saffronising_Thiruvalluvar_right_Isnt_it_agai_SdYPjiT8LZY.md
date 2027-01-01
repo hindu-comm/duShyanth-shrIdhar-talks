@@ -1,5 +1,6 @@
 +++
 title = "Is saffronising Thiruvalluvar right? Isn't it against his secular work 'Thiruvalluvar'? @NDTV"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=SdYPjiT8LZY)
@@ -30,7 +31,7 @@ Caption track: `en` (auto)
 
 [[4:29]] Hm.
 
-[[4:30]] So that is one. And what does it speak of? It speaks of the dharmic principles that have been time and again propagated and spoken of in our Sanatana Dharma scriptures like the Ramayana, Mahabharata, Itihasas, Puranas, of course, the Sangam literature like Paripadal, Tolkappiyam, Agananuru, Purananuru and so on. So this speaks of Sanatanam. Thirukkural speaks of Sanatanam. There is a beautiful word in Tamil because Tamil has one letter which most other languages don't have, which is ഴ.
+[[4:30]] So that is one. And what does it speak of? It speaks of the dharmic principles that have been time and again propagated and spoken of in our Sanatana Dharma scriptures like the Ramayana, Mahabharata, Itihasas, Puranas, of course, the Sangam literature like Paripadal, Tolkappiyam, Agananuru, Purananuru and so on. So this speaks of Sanatanam. Thirukkural speaks of Sanatanam. There is a beautiful word in Tamil because Tamil has one letter which most other languages don't have, which is ऴ.
 
 [[5:00]] So tamizh is Tamil. So muzhangum means proclaims. So Thirukkural proclaims Sanatana Dharma principles. Part one was over. Part two was over. Part three was done with lot of protection, but still it got over. So this is two. Number three, you did speak about one Kural, but what you spoke was Ku not Rul. I'll tell you why. Because Kural should have two lines. You spoke about pirappukkum ella uyirkkum. That's line number one. What's the line number two?
 

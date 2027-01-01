@@ -1,5 +1,5 @@
 +++
-title = "பாண்டவர்கள் சூரிய பகவானை வேண்டிய காரணம் என்ன?| Virata Parva Part 4 | Mahabharatam| Dushyanth Sridhar"
+title = "पाण्डवर्गळ् सूरिय भगवाऩै वेण्डिय कारणम् ऎऩ्ऩ?| Virata Parva Part 4 | Mahabharatam| Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

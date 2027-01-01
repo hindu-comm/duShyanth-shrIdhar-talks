@@ -1,5 +1,6 @@
 +++
 title = "Ramayana India's Living Civilisational Legacy, From Ancient Scriptures To Modern India Indology"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=o_PFfabKlYc)

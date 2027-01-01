@@ -1,5 +1,6 @@
 +++
 title = "Mayanai Mannu | Tiruppavai Andal Pasuram 5 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=5gHp8PLUyOc)
@@ -8,13 +9,13 @@ Caption track: `en` (auto)
 
 ## Transcript
 
-[[0:03]] மாயனை மண்ணு வடமதுரை மைந்தனை தூய பெருநீர் யமுனைத் துறைவனை ஆயர் குலத்தினில் தோன்றும் அணிவிளக்கை தாயை குடல் விளக்கம் செய்த தாமதரனை தூயோமாய் வந்து நாம் தூமலர் தூவித் தொழுது வாயினால் பாடி மனத்தினாலு C சிந்திக்க போய பிழையும் புகுதருவான் நின்றனவும் தீயினில் தூசாகும் செப்பேலோ
+[[0:03]] मायऩै मण्णु वडमदुरै मैन्दऩै तूय पॆरुनीर् यमुऩैत् तुऱैवऩै आयर् कुलत्तिऩिल् तोऩ्ऱुम् अणिविळक्कै तायै कुडल् विळक्कम् सॆय्द तामदरऩै तूयोमाय् वन्दु नाम् तूमलर् तूवित् तॊऴुदु वायिऩाल् पाडि मऩत्तिऩालु C सिन्दिक्क पोय पिऴैयुम् पुगुदरुवाऩ् निऩ्ऱऩवुम् तीयिऩिल् तूसागुम् सॆप्पेलो
 
-[[0:27]] ரெம்பாவாய்.
+[[0:27]] रॆम्बावाय्।
 
 [[0:29]] This pasuram is the last amongst the five introduction based pasurams. In the first pasuram while Andal introduced the month as a holy and auspicious month for observing the Pavai nombu. In the second pasuram she continued describing the dos and don'ts and third pasuram she indicated the prosperity that a country or a society will acquire and the fourth pasuram spoke about the copious rainfall that a country will get.
 
-[[1:06]] In the fifth pasuram she talks about the Lord himself. She tells he is the one who has indescribable amazing extraordinary pastimes and qualities. அத்யாச்சரியமான லீலா சேஷ்டிதங்களோடு கூடியவன் tells the commentator. So the word Maya in Visistadvaita and in the Vaishnava parlance does not talk about illusion or Maya.
+[[1:06]] In the fifth pasuram she talks about the Lord himself. She tells he is the one who has indescribable amazing extraordinary pastimes and qualities. अत्याच्चरियमाऩ लीला सेष्टिदङ्गळोडु कूडियवऩ् tells the commentator. So the word Maya in Visistadvaita and in the Vaishnava parlance does not talk about illusion or Maya.
 
 [[1:35]] It talks about the Lord's quality to amaze us every minute and every moment. So she tells Mayanai where is he? Mannu Vadamadurai Maindanai the one who is in the very stable Mathura. You may be wondering sir in Uttar Pradesh it is called Mathura right? No. Mathura is a concocted version which come to us. In Sanskritam, Madhu means nectar or honey. The city in whose streets honey flowed, it could be a hyperbole, where honey flowed was called Madhura. There were two Madhuras, one in the north, one in the south. The south Madhura is the Madhura where we know of Meenakshi temple. The north Madhura is where Krishna grew up. So Vadamadhurai
 
@@ -38,17 +39,17 @@ Caption track: `en` (auto)
 
 [[8:02]] [singing]
 
-[[8:05]] ர ர ர
+[[8:05]] र र र
 
-[[8:21]] மாயனை மணவடா மதுரையம்மைதனை [music] மாயனை மணவடா மதுரையம்மைதனை [music] தூய பெருநீரமுனைத் துரிவன தூய பெருநீரமுனைத் துரிவன ஆயர் [music] குலத்தினில் தோன்றுமணி விளக்கை ஆயர் குலத்தினில் தோன்றுமணி விளக்கை தாயைக் குடல்விளக்கம் செய்த தாமதரனை
+[[8:21]] मायऩै मणवडा मदुरैयम्मैदऩै [music] मायऩै मणवडा मदुरैयम्मैदऩै [music] तूय पॆरुनीरमुऩैत् तुरिवऩ तूय पॆरुनीरमुऩैत् तुरिवऩ आयर् [music] कुलत्तिऩिल् तोऩ्ऱुमणि विळक्कै आयर् कुलत्तिऩिल् तोऩ्ऱुमणि विळक्कै तायैक् कुडल्विळक्कम् सॆय्द तामदरऩै
 
 [[9:31]] [music]
 
-[[9:32]] தாயைக் குடல்விளக்கம் செய்த தாமதரனை தூயோமாய் [singing] வந்து நாம் தூமலர் தூவித் தொழுது தூயோமாய் [singing] வந்து நாம் தூமலர் தூவித் தொழுது [singing] வாயினால் பாடி [music] மனத்தினால் சிந்திக்க கவர்ந்த வாயினாள்
+[[9:32]] तायैक् कुडल्विळक्कम् सॆय्द तामदरऩै तूयोमाय् [singing] वन्दु नाम् तूमलर् तूवित् तॊऴुदु तूयोमाय् [singing] वन्दु नाम् तूमलर् तूवित् तॊऴुदु [singing] वायिऩाल् पाडि [music] मऩत्तिऩाल् सिन्दिक्क कवर्न्द वायिऩाळ्
 
 [[10:17]] [music]
 
-[[10:17]] மனதினார் சிந்தை கவர்ந்த ஓயப் பிழையும் புகு தருவனல்றோ ஓயப் பிழையும் புகு தருவனல்றோ தீயன [singing] தோசங்கள் பேலோரும் பாவம் தீயன தோசங்கள் [crying] பேலோரும் பாவம்
+[[10:17]] मऩदिऩार् सिन्दै कवर्न्द ओयप् पिऴैयुम् पुगु तरुवऩल्ऱो ओयप् पिऴैयुम् पुगु तरुवऩल्ऱो तीयऩ [singing] तोसङ्गळ् पेलोरुम् पावम् तीयऩ तोसङ्गळ् [crying] पेलोरुम् पावम्
 
 [[11:12]] [music]
 
@@ -90,9 +91,9 @@ Caption track: `en` (auto)
 
 [[13:25]] I need not light a candle to show the sun. This book is the sun himself.
 
-[[13:31]] Ramayana is நமக்கு பல விஷயங்களை அள்ளித் தருகிறது. நாம் அதிலிருந்து கற்றுக்கொள்ள வேண்டிய பாடங்கள் ஏராளம் ஏராளம் ஏராளம் தாராளம் தாராளம் தாராளம்.
+[[13:31]] Ramayana is नमक्कु पल विषयङ्गळै अळ्ळित् तरुगिऱदु। नाम् अदिलिरुन्दु कऱ्ऱुक्कॊळ्ळ वेण्डिय पाडङ्गळ् एराळम् एराळम् एराळम् ताराळम् ताराळम् ताराळम्।
 
-[[13:41]] அவர் வந்து மாஸ்டர் ஆப் ராமாயணா. என்ன ஞானம், எப்படி பெத்தாங்களோ, எப்படி பண்ணாங்களோ என்னமோ போன ஜென்மத்தோட கண்டினியூட்டி மிஸ் ஆனது அப்படியே மிச்சதுக்காக கொடுத்திருக்காங்க. இது வந்து இந்த ஜென்மத்துல படிச்சு வந்து கட்டாயமா சாத்தியம் இல்ல.
+[[13:41]] अवर् वन्दु मास्टर् आप् रामायणा। ऎऩ्ऩ ञाऩम्, ऎप्पडि पॆत्ताङ्गळो, ऎप्पडि पण्णाङ्गळो ऎऩ्ऩमो पोऩ जॆऩ्मत्तोड कण्डिऩियूट्टि मिस् आऩदु अप्पडिये मिच्चदुक्काग कॊडुत्तिरुक्काङ्ग। इदु वन्दु इन्द जॆऩ्मत्तुल पडिच्चु वन्दु कट्टायमा साध्यम् इल्ल।
 
 [[13:53]] You have had the energy, the wisdom, the skill to recreate Ramayan in a way that, you know, that future generations can read it.
 

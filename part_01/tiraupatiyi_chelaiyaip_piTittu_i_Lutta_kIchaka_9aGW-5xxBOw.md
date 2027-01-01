@@ -1,5 +1,5 @@
 +++
-title = "திரௌபதியின் சேலையைப் பிடித்து இழுத்த கீசகன்! | Virata Parva Part 19 | Mahabharatam | Tamil Upanyasam"
+title = "तिरौबदियिऩ् सेलैयैप् पिडित्तु इऴुत्त कीसगऩ्! | Virata Parva Part 19 | Mahabharatam | Tamil Upanyasam"
 unicode_script = "devanagari"
 +++
 

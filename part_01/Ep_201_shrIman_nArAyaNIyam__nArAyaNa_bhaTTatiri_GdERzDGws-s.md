@@ -1,5 +1,6 @@
 +++
 title = "Ep 201 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 79 Shloka 1 - 12 | Eng| Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=GdERzDGws-s)
@@ -62,6 +63,6 @@ Caption track: `en` (auto)
 
 [[17:56]] [music]
 
-[[18:18]] நாராயண நாராயண நாராயண நாராயண.
+[[18:18]] नारायण नारायण नारायण नारायण।
 
 [[18:26]] [music]

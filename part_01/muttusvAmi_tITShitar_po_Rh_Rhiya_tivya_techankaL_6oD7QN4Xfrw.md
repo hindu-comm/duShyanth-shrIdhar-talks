@@ -1,5 +1,5 @@
 +++
-title = "முத்துஸ்வாமி தீட்ஷிதர் போற்றிய திவ்ய தேசங்கள் | Dushyanth Sridhar | Aditya Madhavan"
+title = "मुत्तुस्वामि तीट्षिदर् पोऱ्ऱिय तिव्य तेसङ्गळ् | Dushyanth Sridhar | Aditya Madhavan"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "ஊர்வசி அர்ஜுனனுக்கு கொடுத்த சாபம் என்ன?| Virata Parva Part 5 | Mahabharatam | Dushyanth Sridhar"
+title = "ऊर्वसि अर्जुऩऩुक्कु कॊडुत्त साबम् ऎऩ्ऩ?| Virata Parva Part 5 | Mahabharatam | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

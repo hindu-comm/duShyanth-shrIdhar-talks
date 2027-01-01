@@ -1,5 +1,5 @@
 +++
-title = "வேதாந்த தேசிகர் அருளிய கோபால விம்சதி | Vedanta Desika's Gopala Vimsathi | Dushyanth Sridhar"
+title = "वेदान्त देशिकर् अरुळिय कोबाल विंसदि | Vedanta Desika's Gopala Vimsathi | Dushyanth Sridhar"
 unicode_script = "devanagari"
 +++
 

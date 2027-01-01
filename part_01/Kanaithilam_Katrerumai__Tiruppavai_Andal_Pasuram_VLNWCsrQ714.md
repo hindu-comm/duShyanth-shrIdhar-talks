@@ -1,5 +1,6 @@
 +++
 title = "Kanaithilam Katrerumai | Tiruppavai Andal Pasuram 12 | English | Sri Dushyanth Sridhar"
+unicode_script = "devanagari"
 +++
 
 Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=VLNWCsrQ714)
@@ -8,19 +9,19 @@ Caption track: `en` (auto)
 
 ## Transcript
 
-[[0:01]] কனைத்திலங் கன்றெருமை கண்ணுக் கிரங்கி நினைத்து முலைவழியே நின்றுபால் சோர நனைத்திலம் சேரார்க்கும் நர்ச்செல்வன் தங்காய் பனித்தலை வீழநின் வாசற் கடைபற்றிச் சினத்தினால் தென்னிலங்கை கோமானைச் செற்ற மனத்துக்கினியானைப் பாடவும் நீவாய் திறவாய்
+[[0:01]] कऩैत्तिलङ् गऩ्ऱॆरुमै कण्णुक् किरङ्गि निऩैत्तु मुलैवऴिये निऩ्ऱुबाल् सोर नऩैत्तिलम् सेरार्क्कुम् नर्च्चॆल्वऩ् तङ्गाय् पऩित्तलै वीऴनिऩ् वासऱ् कडैबऱ्ऱिच् चिऩत्तिऩाल् तॆऩ्ऩिलङ्गै कोमाऩैच् चॆऱ्ऱ मऩत्तुक्किऩियाऩैप् पाडवुम् नीवाय् तिऱवाय्
 
-[[0:19]] இனித்தான் எழுந்திராய் ஈதென்ன பேருறக்கம் அனைத்திலத்தாருங் அறிந்தேலோ ரெம்பாவாய். In this pasuram, Andal calls that friend of hers who is the sister to a very rich man. In the previous pasuram, it was that of the daughter. Now it is that of the sister. So she tells,
+[[0:19]] इऩित्ताऩ् ऎऴुन्दिराय् ईदॆऩ्ऩ पेरुऱक्कम् अऩैत्तिलत्तारुङ् अऱिन्देलो रॆम्बावाय्। In this pasuram, Andal calls that friend of hers who is the sister to a very rich man. In the previous pasuram, it was that of the daughter. Now it is that of the sister. So she tells,
 
-[[0:41]] கனைத்து இளங்கன்றெருமை கன்றுக்கு இரங்கி
+[[0:41]] कऩैत्तु इळङ्गऩ्ऱॆरुमै कऩ्ऱुक्कु इरङ्गि
 
 [[0:46]] So look at this richness that she describes. She tells that this man owns a herd of buffaloes.
 
-[[0:55]] கனைத்து இளங்கன்றெருமை
+[[0:55]] कऩैत्तु इळङ्गऩ्ऱॆरुमै
 
-[[0:58]] So kanaippathu is a kind of a sound. You call it the barking of the dogs, the meowing of the cats, the neighing of the horses. So kanaippathu is associated with the buffalo. கனைத்து இளங்கன்றெருமை It is the calf buffalo, the little one. கனைத்து இளங்கன்றெருமை கன்றுக்கு இரங்கி Just imagine that the mother buffalo is grazing elsewhere and here is the little calf, the buffalo calf, and it wants to see its mother and the mother is elsewhere. How will it be able to see? Of course, it has to emanate a sound. Suppose the sound doesn't reach, will the mother feel?
+[[0:58]] So kanaippathu is a kind of a sound. You call it the barking of the dogs, the meowing of the cats, the neighing of the horses. So kanaippathu is associated with the buffalo. कऩैत्तु इळङ्गऩ्ऱॆरुमै It is the calf buffalo, the little one. कऩैत्तु इळङ्गऩ्ऱॆरुमै कऩ्ऱुक्कु इरङ्गि Just imagine that the mother buffalo is grazing elsewhere and here is the little calf, the buffalo calf, and it wants to see its mother and the mother is elsewhere. How will it be able to see? Of course, it has to emanate a sound. Suppose the sound doesn't reach, will the mother feel?
 
-[[1:34]] Yes, that's very special of motherhood. The mothers can generally know when their children are in distress or especially in happiness. So mothers generally know. I don't know what is about this unique connection. Of course, the mother buffalo will know. Will she come running to feed her buffalo calf here? No. நினைத்து முலைவழியே That very place where she standing, she will think of the calf that my calf should now feel She should be satiated.
+[[1:34]] Yes, that's very special of motherhood. The mothers can generally know when their children are in distress or especially in happiness. So mothers generally know. I don't know what is about this unique connection. Of course, the mother buffalo will know. Will she come running to feed her buffalo calf here? No. निऩैत्तु मुलैवऴिये That very place where she standing, she will think of the calf that my calf should now feel She should be satiated.
 
 [[2:02]] So as she feels, she'll start lactating and the mother the milk will start flowing. There is no need for anybody to go near her and then take the milk. She will think of the calf and then she will secrete milk. Can you make a comparison of this pasuram with the previous one? In the previous pasuram we spoke about the cow. Here we are talking about the buffalo.
 
@@ -120,9 +121,9 @@ Caption track: `en` (auto)
 
 [[14:22]] I need not light a candle to show the sun. This book is the sun himself.
 
-[[14:28]] Ramayanam is நமக்கு பல விஷயங்களை அள்ளித் தருகிறது. நாம் அதிலிருந்து கற்றுக்கொள்ள வேண்டிய பாடங்கள் ஏராளம் ஏராளம் ஏராளம் தாராளம் தாராளம் தாராளம்.
+[[14:28]] Ramayanam is नमक्कु पल विषयङ्गळै अळ्ळित् तरुगिऱदु। नाम् अदिलिरुन्दु कऱ्ऱुक्कॊळ्ळ वेण्डिय पाडङ्गळ् एराळम् एराळम् एराळम् ताराळम् ताराळम् ताराळम्।
 
-[[14:38]] அவர் வந்து மாஸ்டர் ஆப் ராமாயணா. என்ன ஞானம், எப்படி பெத்தாங்களோ, எப்படி பண்ணாங்களோ என்னவோ போன ஜென்மத்தோட கண்டினியூட்டி மிஸ் ஆனது அப்படி மிச்சத்துக்காக கொடுத்திருக்காங்க. இது வந்து இந்த ஜென்மத்துல படிச்சு வந்து கட்டாயமா சாத்தியம் இல்ல.
+[[14:38]] अवर् वन्दु मास्टर् आप् रामायणा। ऎऩ्ऩ ञाऩम्, ऎप्पडि पॆत्ताङ्गळो, ऎप्पडि पण्णाङ्गळो ऎऩ्ऩवो पोऩ जॆऩ्मत्तोड कण्डिऩियूट्टि मिस् आऩदु अप्पडि मिच्चत्तुक्काग कॊडुत्तिरुक्काङ्ग। इदु वन्दु इन्द जॆऩ्मत्तुल पडिच्चु वन्दु कट्टायमा साध्यम् इल्ल।
 
 [[14:50]] You have had the energy, the wisdom, the skill to recreate Ramayan in a way that, you know, that future generations can read it.
 
@@ -132,4 +133,4 @@ Caption track: `en` (auto)
 
 [[15:18]] Rama, cricketing parlance, looked at, was a superb captain. He forms a winning combination. That is great captaincy and they play as a team.
 
-[[15:28]] ஜெய ஜெய ஜெய மகாவீர மகா தீர தௌரேய தேவாசுர சமர சமய [applause] சமுதித நிகில நிர்ஜர நிர்யாரித நினவதிக மாஹாத் திய [applause] தசவதன தமித தைவத பரிசதப் பிரத்தித தாசரதி பாவ தினகர [cheering and applause] குல கமல திவாகர திவிசததிபதி ரணசஹ சரண சதுரதசரத சரவண விமோசன கோசல சுதா குமார பாவ கஞ்சுக்கித காரணாகார
+[[15:28]] जॆय जॆय जॆय मगावीर मगा तीर तौरेय तेवासुर समर समय [applause] समुदिद निगिल निर्जर निर्यारिद निऩवदिग माहात् तिय [applause] तसवदऩ तमिद तैवद परिसदप् पिरत्तिद तासरदि पाव तिऩगर [cheering and applause] कुल कमल तिवागर तिविशददिबदि रणसह सरण सदुरदसरद सरवण विमोचन कोसल सुदा कुमार पाव कञ्जुक्किद कारणागार

@@ -1,5 +1,5 @@
 +++
-title = "தியாகராஜ பஞ்சரத்ன கீர்த்தனைகள் சொல்லும் ஸ்ரீ ராமரின் மகிமை | Dushyanth  Sridhar"
+title = "तियागराज पञ्जरत्ऩ कीर्त्तऩैगळ् सॊल्लुम् श्री रामरिऩ् मगिमै | Dushyanth  Sridhar"
 unicode_script = "devanagari"
 +++
 

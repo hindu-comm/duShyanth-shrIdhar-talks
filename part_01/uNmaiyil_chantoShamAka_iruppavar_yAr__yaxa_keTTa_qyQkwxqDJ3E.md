@@ -1,5 +1,5 @@
 +++
-title = "உண்மையில் சந்தோஷமாக இருப்பவர் யார்? | யக்ஷன் கேட்ட கேள்வி | Mahabharatham | Yaksha Prashnam 31"
+title = "उण्मैयिल् सन्दोषमाग इरुप्पवर् यार्? | यक्षऩ् केट्ट केळ्वि | Mahabharatham | Yaksha Prashnam 31"
 unicode_script = "devanagari"
 +++
 

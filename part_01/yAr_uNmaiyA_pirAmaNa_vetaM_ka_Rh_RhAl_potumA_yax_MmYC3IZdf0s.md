@@ -1,5 +1,5 @@
 +++
-title = "யார் உண்மையான பிராமணன்? வேதம் கற்றால் போதுமா? யக்ஷன் கேட்ட கேள்வி | Mahabharatham Yaksha Prashnam 30"
+title = "यार् उण्मैयाऩ पिरामणऩ्? वेदम् कऱ्ऱाल् पोदुमा? यक्षऩ् केट्ट केळ्वि | Mahabharatham Yaksha Prashnam 30"
 unicode_script = "devanagari"
 +++
 

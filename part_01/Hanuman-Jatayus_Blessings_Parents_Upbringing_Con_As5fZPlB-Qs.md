@@ -1,0 +1,39 @@
++++
+title = "Hanuman-Jatayu's Blessings; Parents Upbringing & Conviction to Save Ppl, makes SMIT, a Hero @NDTV"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=As5fZPlB-Qs)
+Duration: 8:09
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] by Duchian Shrar. He's a very well-known Vic speaker and author. Duchan, good to have you tonight here on NDTV. And the reason I wanted to get you on for our viewers, Duchant, is because there's a sense of disbelief. This man had a fractured skull. Someone literally broke open his head. Uh, and here we have him talking about how he drew strength from the Hanuman Chalisa. Can you help us understand this? the strength of the Anuman Chalisa that this brave pilot is talking about.
+
+[[0:30]] Uh namaskaram sh and namaskarum to all the viewers of uh NDTV. Five quick points. First in the Ramayana Hanuman stands as a beacon of the best of the communicators. He has a never give up attitude because he went in search of a lady called Sitha whom he had never seen in a foreign country called Lanka and he had to fight all the raas alone a single-handed person and come back and give the status of Sitha to Rama. So that's point number one and point number two uh is about Hanuman Shalisa the very context Shimaru I'm sure uh people who are watching NDTV will know this was composed by Gowami Tulidas and Abadi when he was languishing in the jail
+
+[[1:14]] premises because he did not adhere to the words of Jalaluin Muhammad Akbar so Baktamal the work clearly states that he was imprisoned at at that point in time to get himself released from the jail he sought Hanuman's intervention So Hanuman fighting the raas in Lanka and Hanuman Charalisa being written to get rid of an emperor who had imprisoned him falls very much in place. Third most important point uh Hanuman Shalisa when it begins Hanuman Saga so we call him the very ocean of knowledge and knowledge is about presence of mind. See Hanuman is that character that we embibe for presence of mind. See all that played in Smith Machar's life is presence of mind.
+
+[[1:59]] So at that point in time he was beaten he had that pain blood oozing but that presence of mind is what that's important. Fourth point it's because of that muscle memory from childhood that he has experienced and he imparting that knowledge to his son has made him even at that adverse time to remember something as uh tur as hanuman chalisa. Imagine reciting Haruman Charalisa when you've been pounded on your head and you have a crack in your skull. So it can come only with that firm brought up and conviction with so much of civilizational ethos.
+
+[[2:36]] And one more point wish while I speak of Hanuman who is absolutely loved adored in Bharata and across the world I'm reminded of Jatayu. Chhataya was that scavenger vulture bird who fought Rahana while Rahana was abducting Sitha and Rahana had Chundraas the sword that was gifted by Shiva but Jatayu though he was much weaker compared to Rahana he said even if you chop my wings off even if I'm oozing even if I'm about to die I will fight till my death and that was fought midair there see they say history is repeating itself this is history Ramayana's history the way Jatayu protected Sitha when she was being abducted was history and that's
+
+[[3:25]] repeating itself and last of all wish it's an important point see how many of our lecturers you I or anybody talk about the Indian civilizational dharma and ethos it will never reach the world how many of our movies we take it will never reach the world Smith has done that with one heroical act to say but sanatana dharma our beliefs in one point that even whichever religion you belong to, we are all humans first and we will protect you. We will not take your lives, we will give our life to save you all. So this message Smith has done a big salute to him. Well, I I so agree with you Dant because uh uh you know millions of people obviously find
+
+[[4:04]] strength in Dhanuman Chalisa but now there's this global interest in it because he mentioned it in that interview. So, not only is there a renewed interest for a new generation of Indians, but it's also uh piqued global curiosity about this almost superhuman pilot who against all odds uh you know fought a terrible grievous injury that we now know happened to him to do the unthinkable and almost superhuman and uh he mentions the Hanuman Chalisa in the middle of all that.
+
+[[4:35]] Uh Hanuman Chalisa will now be learned in Israel. Trust me. Yeah. So you will like how you have a south Indian accent to the Hanuman Charisa, you will have an Israeli accent and that's the good way. See we try to take things which give us motivation and energy across the world. And what better than a real life incident like this and Smith even without realizing that has done it. And see I cannot stop but not thank his parents for such a uh dharmic brought up where he see if I were in his position I do not know if I would have had the stamina or the conviction to go till the door I'll be very honest this man has had that determination to protect lives
+
+[[5:17]] midair what a brought up he must have had and what kind of parents he must have had you know all that I can do is a great wander to such parents
+
+[[5:27]] no and and one final point you know instead Instagram and digital platforms. Duchant are seeing the Hanuman Chalisa there. You know, you said the Hanuman Chalisa is going to have an Israeli accent. People are singing it in Israel. They are chanting it in Israel. There are videos that are out there that have gone viral. People have already latched on.
+
+[[5:46]] Absolutely. Absolutely. See things which are good, things which bring positivity in people. Trust me wish sh we don't uh uh uh uh need any kind of public spending or advertisements for that. It happens on its own and gowami tulida's uh uh prahuji will be extremely happy that his ode of devotion uh to hanuman is reaching such quarters and this is what most compositions are meant for.
+
+[[6:13]] They are meant to unite humanity and Smith has taken bharatya civilization to suggest that we protect lives. We don't take lives, we protect lives. And this is one of the biggest new he's one of the biggest news may of I would say the century. Just imagine a ship. It was a Hindu pilot and if it had nose died, you imagine what would have been the repercussions. It just turned the other way. He just turned the story the other way. And today people are singing ODS and kudos and accolades to this is what Hanuman does. And I can proudly say I I cannot force this thought on others which is not the right thing to do but I feel Hanuman does it in his own way in
+
+[[6:56]] his own style and he did it there through Smith. Final final thought from you then uh Dant much more relevant today. I mean this is an ancient uh you know an ancient uh the Hanuman Chalisa is uh much more relevant today and in some ways Captain Smith has reminded us all of that.
+
+[[7:17]] Absolutely. Absolutely sh see uh what is happening is today parents grandparents do keep complaining that children below the age of 15 find it very tough to relate to religion any religion but I'm speaking from a Hinduism perspective that we have temples and we have so many compositions but this one incident I am sure just imagine every parent and grandparent is going to tell the child at home that learn Hanuman chalisa and what better examp Smith has done what most religious acharia could not do a pilot is actually taking the message of Hanuman Chalisa so so very strongly curious to
+
+[[7:55]] absolutely beautiful Duchan thanks very much uh uh it was nice listening to you and you feel so strongly about it and helps us understand all of it better and our millions of viewers watching around the world also thanks Dant for

@@ -1,0 +1,49 @@
++++
+title = "Vedic Scholar Highlights Historical Significance Of PM Modi's Thiruparankundram Visit"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=w-lRDQS4YkY)
+Duration: 10:12
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] Today is a big day for Tiruparan Kundram. Also, the Prime Minister is visiting. He will offer prayers as well. Talk to us about how significant this visit.
+
+[[0:11]] Namaskaram Shivani and namaskaram to all the viewers of NDTV. Of course, I'm sure the honorable Prime Minister makes it a point to visit the important temples of every region that he visits. So we should see it in that light. Of course, Tiruparam Kundram gained a lot of prominence in the national media after the recent Deepathoon lighting during the Kartikeya month. That said, Shivani, for your viewers, I'm sure they'll all be abreast with the legend of Madurai.
+
+[[0:43]] Madurai is the very citadel, the very place where the Tamil language was nurtured and nourished. So we had various Sangam meetings that happen in different eras. We call it as and very many poets were a part of it to nourish the language. Agastya Maharishi is said to have been one of the persons and so did Kartikeya, known as Muruga, in the Tamil land. And there are very many temples to Kartikeya, who's called Skanda, Guha or Muruga or Senthil in the Tamil language. And six of them gain extreme importance. And one of those six temples is Tiruparam Kundram.
+
+[[1:25]] Interestingly, 1500 years before the Tamil poets who have sung odes on this temple have celebrated the hill, the very hill itself as Shiva. It this temple has Sannidhi, a sanctum sanctorum for Shiva, which has been celebrated 1500 years back. It has a Sannidhi for Parvati Devi. So there is a there. [[1:47]] And there is another which is Devasena, who is believed to be the daughter of Indra. And he got her, his daughter, married to Kartikeya there. So Murugan is married to Devasena in very temple and this is a Pandian the kings who ruled for a very long period with the symbol of the fish with the Pandias and the Pandias made this rock cut
+
+[[2:14]] temple even grander and we have contributions of the Nayakas the Vijayanagaras to the temple and this is one of those very rare temples where you also find Shiva Parvati Vishnu in one of the sannadhis and of course Muruga Kartikeya along with his wife. So at this juncture where we see the passage of the very historic women's reservation bill now that the Prime Minister has chosen to be in Madurai which is the very city of Meenakshi and visiting Tiruparam Kundram which has a Parvati sannidhi as well as a sannidhi to Devasena who is the wife of Murugan holds a double significance and I'm sure he is coming as a note of thanksgiving to the temple.
+
+[[2:58]] Right the Prime Minister's visit is a note of thanksgiving as you mentioned but this is also this is also a lot of scrutiny also around his visit. How do you look at it? Do you look at it as a regular temple visit by the Prime Minister as he makes sure he does it in all the areas?
+
+[[3:15]] If my memory serves me right Shivani I think a year back or in the last one year he has made a visit to have darshan of Meenakshi at the Madurai temple and he visited Tiruparam Kundram temple as well. So I feel people should not make a huge hue and cry about this because he has never shied away from calling himself a practicing Hindu. [[3:40]] He respects people of the other faiths.
+
+[[3:43]] He wishes them on their festivals and also aids them in the process of worshiping in their temples by making facilities but he has never been apologetic about being a practicing Hindu and he has been going temple after temple wherever he goes. He recently visited the Tirumala Tirupati Devasthanam in Andhra Pradesh. Was there any controversy there? So, it is not because of the controversy that he visited the Tirumala Tirupati Devasthanam. It so happens that he's visiting Madurai and he's visiting the Sannidhi of Tiruparamkundram.
+
+[[4:15]] I feel we should see it in that light. People not should not see it with communal lens. Of course, you can't bar people from thinking or having an opinion otherwise because of course in the last one month there was a controversy surrounding the Deepa Thoon. But Shivani to the best of my knowledge when the verdict came from the High Court then a year back that the Deepa Thoon very much lies within the jurisdiction, the very premises of the temple and it has to be lit that then government which was under the DMK did not allow.
+
+[[4:50]] Now when the case went to the Supreme Court and the Supreme Court said that again we need to uphold the order of the High Court. Of course, we can get into the niceties later. But for now this year let it be lit. And the state government made huge promises to the apex court and nothing was followed. So it it is the government in Tamil Nadu be it the DMK and right now TVK which has made it a big issue.
+
+[[5:14]] The Deepa Thoon, the very pillar where the lamp is lit in the Karthigai month on the day of Karthik Purnima that they call in the north of India is a is a beautiful ritual. Why didn't the governments allow? And now when the Supreme Court had to intervene and then say it has to be lit under the review of a purview of two retired judges and then it happened with no communal tensions at all.
+
+[[5:39]] I think it is the government of the state which has made it an issue. Otherwise there's no issue at all. The Deepa Thoon belongs to the temple and it has to be lit as simple as that. So to create a huge hullabaloo about this there was no real estate issue. There was no issue about whom does this belong to? Who is the government to decide if it is a survey stone or a Deepa Thoon?
+
+[[6:00]] The Hindus choose to light it the place where it belongs to. So I feel it is the state government which is which needs to answer why it made an issue out of it. And I feel there is no controversy whatsoever if the honorable prime minister visits the temple on this particular occasion. And today happens to be the tithi of Dwadashi and we also have Pradosham here. So when we have Pradosha, it is extremely important that people visit temples and pray to Shiva during this period of time. So I do not know what is the controversy all about. People who want to flare up communal tensions see everything wrong wherever things are going right.
+
+[[6:42]] Right. So of course, so you're saying that there is no real issue. The timing that the people are drawing the people are also drawing parallels with Ayodhya December 6 being the anniversary of Babri demolition. But talk to us more about how significant this day is for the people of Madurai.
+
+[[7:02]] See, Chennai is the capital of Tamil Nadu, no doubt. It is a huge industrial base, a place for medical tourism, so on and so forth. There's nothing taking away from Chennai. But when we look historically, Madurai was the citadel of the very Tamil culture. The Pandyas nourished it and further in the last 500 years, the Nayakas who used to be earlier reporting to the Vijayanagara kings and later were kings themselves, they started contributing a lot. So this city has had a huge past, one with respect to very very devout kings who constructed temples, who promoted arts, performing arts, so on and so forth.
+
+[[7:40]] And Madurai has also been the place where very many Shaiva saints like Gnana Sambandar, Appar, Peruman, they all have come in song. And one of the greatest of the Alvars, Periyalvar, who was the foster father of Andal, the very poetess from Tamil Nadu, he received the respects from the king those days. So Madurai is historically, culturally, arts wise extremely important, even textiles. So a Madurai has everything in it. So the Prime Minister visiting Madurai is historically very important and you made one point Shivani which I would like to answer.
+
+[[8:17]] You said that December 6th is the is the date that people remember with the demolition of the Masjid which was over a temple site in Ayodhya. Is it to rake up that memory? That way I will tell you between 1323 and 1371 for roughly about 48 years or more there was a Madurai Sultanate under Sayyid Jalaluddin Ahsan Khan who was appointed by Qutbuddin by Ghiyasuddin Tughlaq's son Ulu Khan and atrocities were meted. So there are dates where temples were destroyed. So should we say that those dates should also be avoided by politicians? When we look into the history, there are very many dates where temples across Bharat Desha even in the south of India were
+
+[[9:03]] destroyed. So if December 6th is looked at, then we should start counting those dates where politicians should not be visiting because temples were destroyed. I would put it rather simply. This is a visit that the Prime Minister is making since he has reached all the way down till Tirupati in Andhra Pradesh. He's now choosing to visit Madurai which is a place of Meenakshi. There is a Devasena and Tiruparam Kundram. There is a Tayar Sannidhi in Koodal Azhagar. He is visiting all of this as a part of Stree Shakti and December 6th today happens to be just another day where there is Pradosham which is a very important timing for most Hindus. So he's visiting
+
+[[9:39]] that day. I don't think he is going to rake up Babri Masjid nor is he going to talk about the Dargah there. He's just going to talk about the greatness of the temples. I think we should leave it there and people who fear monger and unnecessarily want to create a pandemonium with regards to the date and the demolition and all of that are simply people who are against the very beautiful fabric, the secular fabric of India.
+
+[[10:04]] Right. Of course. Thank you so much. We'll continue to track the latest developments here. Thank you for speaking with us here on NDTV.

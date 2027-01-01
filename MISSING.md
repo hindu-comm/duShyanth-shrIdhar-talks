@@ -1,6 +1,6 @@
 # Missing Transcripts — DuShyanth Sridhar Talks दुष्यन्त-श्रीधर-भाषणानि
 
-Videos/episodes lacking reliable YouTube transcripts (**3923** missing out of **3923** total; **0** archived).
+Videos/episodes lacking reliable YouTube transcripts (**3685** missing out of **3923** total; **238** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@Ramayanaforus
@@ -10,138 +10,47 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Not fetched | 3923 |
+| Garbled / hallucinated ASR | 10 |
+| Misdetected caption language | 13 |
+| Not fetched | 3662 |
 
-## Not fetched (3923)
+## Garbled / hallucinated ASR (10)
 
-- [ ] `IBxmK-iNp9c` | - | - | [Part 173 | Paduka Sahasram | Vedanta Desika| Shlokas 566 - 568 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=IBxmK-iNp9c) — Raw caption JSON not fetched
-- [ ] `el6fQULY20g` | - | - | [Begin 2027 with Sri Hanuman | Hanuman Chalisa | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=el6fQULY20g) — Raw caption JSON not fetched
-- [ ] `ijorpYIFqrI` | - | - | [Ambarame Thanneere | Tiruppavai Andal Pasuram 17 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ijorpYIFqrI) — Raw caption JSON not fetched
-- [ ] `i2clsXpnOJY` | - | - | [Nayaganai Nindru | Tiruppavai Andal Pasuram 16 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=i2clsXpnOJY) — Raw caption JSON not fetched
+- [ ] `yrdkITi9N_g` | - | 2:13:10 | [திருக்குறள் முழங்கும் சனாதனம் Part 1 | Sri Dushyanth Sridhar with Anahita & Apoorva](https://www.youtube.com/watch?v=yrdkITi9N_g) — ta: repeated token 'பகவன'
+- [ ] `USuNq-LOAnc` | - | 9:05:18 | [64 ARTS on Deepawali with U Ve Dushyanth Sridhar](https://www.youtube.com/watch?v=USuNq-LOAnc) — en: repeated token 'dh'
+- [ ] `11Gfoa71Nus` | - | 1:36:55 | [ஸ்ரீ ருத்ரத்தில் சில மந்திரங்கள் - Upanyasam in Tamil by Sri U Ve Dushyanth Sridhar](https://www.youtube.com/watch?v=11Gfoa71Nus) — ta: repeated token 'நாராயண'
+- [ ] `Jc56SZ74JD8` | - | 11:53:14 | [ஆளவந்தார் அருளிய சதுஸ்லோகி | Alavandar's Chathusloki | Tamil Upanyasam | Dushyanth Sridhar](https://www.youtube.com/watch?v=Jc56SZ74JD8) — ta: repeated token 'போய'
+- [ ] `1NrXcrux5UE` | - | 2:15:52 | [ஒரு யானையின் அழைப்பு… ஓடி வந்த பெருமாள்! | ஸ்ரீமன் நாராயணியம் Part 3 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=1NrXcrux5UE) — ta: repeated token 'நாராயண'
+- [ ] `cnqwaDjwrgc` | - | 2:20:23 | [பூமாதேவியை காப்பாற்ற வந்த வராகர்! | ஸ்ரீமன் நாராயணியம் Part 2 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=cnqwaDjwrgc) — ta: repeated token 'நாராயண'
+- [ ] `60UtJYJt97M` | - | 2:15:57 | [வைகுண்டத்தை விட்டு பூலோகம் வந்த ஜய–விஜயர்! | ஸ்ரீமன் நாராயணியம் Part 1 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=60UtJYJt97M) — ta: repeated token 'நாராயண'
+- [ ] `e60o8vzNfRo` | - | 17:05 | [Ep 122 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 36 Shloka 8 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=e60o8vzNfRo) — en: repeated token 'be'
+- [ ] `xO4E9tnas_Q` | - | 2:52:57 | [Sundara Kandam - A MASTERCLASS discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=xO4E9tnas_Q) — en: repeated token 'sorry'
+- [ ] `pxOuFgLJVsw` | - | 2:39:25 | [Narasimha Emerges from the PILLAR. Must-watch English Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=pxOuFgLJVsw) — en: repeated token 'd'
+
+## Misdetected caption language (13)
+
+- [ ] `IBxmK-iNp9c` | - | 21:58 | [Part 173 | Paduka Sahasram | Vedanta Desika| Shlokas 566 - 568 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=IBxmK-iNp9c) — available=[ta]
+- [ ] `8dlTvn1Xq7c` | - | 13:04 | [Part 172 | Paduka Sahasram | Vedanta Desika| Shlokas 562 - 565 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=8dlTvn1Xq7c) — available=[ta]
+- [ ] `fixcl7LsOss` | - | 22:34 | [Part 171 | Paduka Sahasram | Vedanta Desika| Shlokas 559 - 561 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=fixcl7LsOss) — available=[ta]
+- [ ] `wNSmXaZjm6Y` | - | 26:43 | [Part 170 | Paduka Sahasram | Vedanta Desika| Shlokas 556 - 558 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=wNSmXaZjm6Y) — available=[ta]
+- [ ] `nWxYMOxKFBA` | - | 18:58 | [Part 169 | Paduka Sahasram | Vedanta Desika| Shlokas 554 & 555 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=nWxYMOxKFBA) — available=[ta]
+- [ ] `lPNDNlfkVgo` | - | 31:54 | [Part 168 | Paduka Sahasram | Vedanta Desika| Shlokas 551 - 553 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=lPNDNlfkVgo) — available=[ta]
+- [ ] `W-d2ple-1CA` | - | 14:07 | [முருகனை விட சிக்கந்தரா? | DUSHYANTH SRIDHAR EXCLUSIVE |  India Today Tamil](https://www.youtube.com/watch?v=W-d2ple-1CA) — available=[ta]
+- [ ] `IDgC99DdM2M` | - | 2:53 | [Experience Sri Ranganatha in my Kannada (ಕನ್ನಡ) podcast with @hamsavasishta - Rangapura Vihara!](https://www.youtube.com/watch?v=IDgC99DdM2M) — available=[kn]
+- [ ] `ala_MPKwnLs` | - | 16:09 | [விராட பர்வம் தரும் மங்களமும் சுபிட்சமும்! | Virata Parva Part 26 | Mahabharatam | Tamil Upanyasam](https://www.youtube.com/watch?v=ala_MPKwnLs) — available=[ta]
+- [ ] `v7_wX_v_zpg` | - | 20:29 | [விஜயன், சவ்யசாசி... அர்ஜுனனின் பத்து பெயர்களின் பின்னணி என்ன? | Virata Parva Part 25 | Mahabharatam](https://www.youtube.com/watch?v=v7_wX_v_zpg) — available=[ta]
+- [ ] `ED_sx_K7jMM` | - | 21:05 | [Ramayanam (Vol 2) release ft T S Sathyavathi, V Anantha Nageswaran, Suchitra Ella & M A Alwar](https://www.youtube.com/watch?v=ED_sx_K7jMM) — available=[hi]
+- [ ] `3WqBMFkLoXA` | - | 1:30 | [తెలుగు (Telugu) introduction to a Harikatha on Tyagaraja in தமிழ் with @malladibrothersofficial](https://www.youtube.com/watch?v=3WqBMFkLoXA) — available=[te]
+- [ ] `s-rcjiysFvw` | - | 19:16 | [பாண்டவர்களின் பலம் என்ன? துரியோதனனுக்கு பீஷ்மரின் எச்சரிக்கை! | Virata Parva Part 24 | Mahabharatam](https://www.youtube.com/watch?v=s-rcjiysFvw) — available=[ta]
+
+## Not fetched (3662)
+
 - [ ] `gq4yFFDHG5Q` | - | - | [Part 174 | Paduka Sahasram | Vedanta Desika| Shlokas 569 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=gq4yFFDHG5Q) — Raw caption JSON not fetched
-- [ ] `QC3gP9Ybjlg` | - | - | [திருக்குறள் முழங்கும் சனாதனம் Part 2 | Sri Dushyanth Sridhar with Anahita & Apoorva](https://www.youtube.com/watch?v=QC3gP9Ybjlg) — Raw caption JSON not fetched
-- [ ] `8dlTvn1Xq7c` | - | - | [Part 172 | Paduka Sahasram | Vedanta Desika| Shlokas 562 - 565 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=8dlTvn1Xq7c) — Raw caption JSON not fetched
-- [ ] `jw731qk7hzU` | - | - | [Yelle Ilamkiliye | Tiruppavai Andal Pasuram 15 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=jw731qk7hzU) — Raw caption JSON not fetched
-- [ ] `yRq_PgfyWC8` | - | - | [Ungal Puzhakkadai | Tiruppavai Andal Pasuram 14 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=yRq_PgfyWC8) — Raw caption JSON not fetched
-- [ ] `fixcl7LsOss` | - | - | [Part 171 | Paduka Sahasram | Vedanta Desika| Shlokas 559 - 561 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=fixcl7LsOss) — Raw caption JSON not fetched
-- [ ] `5FclYOUiqbw` | - | - | [Pullinvai Keendanai | Tiruppavai Andal Pasuram 13 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=5FclYOUiqbw) — Raw caption JSON not fetched
-- [ ] `VLNWCsrQ714` | - | - | [Kanaithilam Katrerumai | Tiruppavai Andal Pasuram 12 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=VLNWCsrQ714) — Raw caption JSON not fetched
-- [ ] `wNSmXaZjm6Y` | - | - | [Part 170 | Paduka Sahasram | Vedanta Desika| Shlokas 556 - 558 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=wNSmXaZjm6Y) — Raw caption JSON not fetched
-- [ ] `R3No-fFeiKs` | - | - | [Katru Karavai | Tiruppavai Andal Pasuram 11 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=R3No-fFeiKs) — Raw caption JSON not fetched
-- [ ] `V8Zn6UEU5fE` | - | - | [Notru Suvargam | Tiruppavai Andal Pasuram 10 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=V8Zn6UEU5fE) — Raw caption JSON not fetched
-- [ ] `yrdkITi9N_g` | - | - | [திருக்குறள் முழங்கும் சனாதனம் Part 1 | Sri Dushyanth Sridhar with Anahita & Apoorva](https://www.youtube.com/watch?v=yrdkITi9N_g) — Raw caption JSON not fetched
-- [ ] `nWxYMOxKFBA` | - | - | [Part 169 | Paduka Sahasram | Vedanta Desika| Shlokas 554 & 555 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=nWxYMOxKFBA) — Raw caption JSON not fetched
-- [ ] `yOjrAGafTLA` | - | - | [Thumani Madatthu | Tiruppavai Andal Pasuram 9 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=yOjrAGafTLA) — Raw caption JSON not fetched
-- [ ] `SdYPjiT8LZY` | - | - | [Is saffronising Thiruvalluvar right? Isn't it against his secular work 'Thiruvalluvar'? @NDTV](https://www.youtube.com/watch?v=SdYPjiT8LZY) — Raw caption JSON not fetched
-- [ ] `TRsU6Hi9gWg` | - | - | [Keezhvanam Vellendru | Tiruppavai Andal Pasuram 8 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=TRsU6Hi9gWg) — Raw caption JSON not fetched
-- [ ] `lPNDNlfkVgo` | - | - | [Part 168 | Paduka Sahasram | Vedanta Desika| Shlokas 551 - 553 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=lPNDNlfkVgo) — Raw caption JSON not fetched
-- [ ] `_H4OlDgT4ds` | - | - | [Kisu Kisenrengum | Tiruppavai Andal Pasuram 7 | English | Dushyanth Sridhar](https://www.youtube.com/watch?v=_H4OlDgT4ds) — Raw caption JSON not fetched
-- [ ] `meaYlggpHII` | - | - | [Pullum Silambina | Tiruppavai Andal Pasuram 6 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=meaYlggpHII) — Raw caption JSON not fetched
-- [ ] `5gHp8PLUyOc` | - | - | [Mayanai Mannu | Tiruppavai Andal Pasuram 5 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=5gHp8PLUyOc) — Raw caption JSON not fetched
-- [ ] `4oC6nPUCM9o` | - | - | [Azhi Mazhaikanna | Tiruppavai Andal Pasuram 4 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=4oC6nPUCM9o) — Raw caption JSON not fetched
-- [ ] `Dx0ltNWgPPU` | - | - | [Ongi Ulagalandha | Tiruppavai Andal Pasuram 3 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Dx0ltNWgPPU) — Raw caption JSON not fetched
-- [ ] `08YyopH1ejk` | - | - | [25 Guests of Honor bless the 'RĀMĀYAṆAM' Book-Release events | Books become National Best-Sellers!](https://www.youtube.com/watch?v=08YyopH1ejk) — Raw caption JSON not fetched
-- [ ] `FKe35WW9Pmg` | - | - | [Vaiyathu Vaazhveergal | Tiruppavai Andal Pasuram 2 | English | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=FKe35WW9Pmg) — Raw caption JSON not fetched
-- [ ] `itZzOzwFiX4` | - | - | [Margazhi Thingal | Tiruppavai Andal Pasuram 1 | English | Dushyanth Sridhar](https://www.youtube.com/watch?v=itZzOzwFiX4) — Raw caption JSON not fetched
-- [ ] `zoQ95y4FbEk` | - | - | [Ep 245 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 100 Shloka 9 - 11 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=zoQ95y4FbEk) — Raw caption JSON not fetched
-- [ ] `KRqMyAFticE` | - | - | [Ep 244 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 100 Shloka 5 - 8 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=KRqMyAFticE) — Raw caption JSON not fetched
-- [ ] `o_PFfabKlYc` | - | - | [Ramayana India's Living Civilisational Legacy, From Ancient Scriptures To Modern India Indology](https://www.youtube.com/watch?v=o_PFfabKlYc) — Raw caption JSON not fetched
-- [ ] `Gx11jFRnP1g` | - | - | [Ep 243 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 100 Shloka 2 - 4 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Gx11jFRnP1g) — Raw caption JSON not fetched
-- [ ] `EQkk-Ba7lqY` | - | - | [Ep 242 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 100 Shloka 01 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=EQkk-Ba7lqY) — Raw caption JSON not fetched
-- [ ] `fcWOYpfP-so` | - | - | [Ep 241 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 99 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=fcWOYpfP-so) — Raw caption JSON not fetched
-- [ ] `WZduRnYaf4Q` | - | - | [Ep 240 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 99 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=WZduRnYaf4Q) — Raw caption JSON not fetched
-- [ ] `cPgq_dytlUk` | - | - | [Ep 239 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 98 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=cPgq_dytlUk) — Raw caption JSON not fetched
-- [ ] `w-lRDQS4YkY` | - | - | [Vedic Scholar Highlights Historical Significance Of PM Modi's Thiruparankundram Visit](https://www.youtube.com/watch?v=w-lRDQS4YkY) — Raw caption JSON not fetched
-- [ ] `EXu0YUO1cck` | - | - | [Ep 238 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 98 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=EXu0YUO1cck) — Raw caption JSON not fetched
-- [ ] `-QLDpzAOerg` | - | - | [Ep 237 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 97 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=-QLDpzAOerg) — Raw caption JSON not fetched
-- [ ] `sLy-G4ebJlA` | - | - | [Ep 236 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 97 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=sLy-G4ebJlA) — Raw caption JSON not fetched
-- [ ] `G-u_smKxs-g` | - | - | [Ep 235 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 96 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=G-u_smKxs-g) — Raw caption JSON not fetched
-- [ ] `oBmyYK_4xA0` | - | - | [Ramayanam (Vol 2) release ft Nirmala Sitharaman, Geeta Chandran & J Sai Deepak](https://www.youtube.com/watch?v=oBmyYK_4xA0) — Raw caption JSON not fetched
-- [ ] `hWSXSmMzmPk` | - | - | [Ep 234 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 96 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=hWSXSmMzmPk) — Raw caption JSON not fetched
-- [ ] `okBDZcCK3OY` | - | - | [Ep 233 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 95 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=okBDZcCK3OY) — Raw caption JSON not fetched
-- [ ] `utaFo2r_oP4` | - | - | [Ramayana India's Living Civilisational Legacy, From Ancient Scriptures To Modern India Indology](https://www.youtube.com/watch?v=utaFo2r_oP4) — Raw caption JSON not fetched
-- [ ] `Fh0BeHo-xHM` | - | - | [Ep 232 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 95 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Fh0BeHo-xHM) — Raw caption JSON not fetched
-- [ ] `-TewhpNqaag` | - | - | [Dushyanth Sridhar on the Ramayana Film | Why He Believes Ravana’s Character Was Whitewashed](https://www.youtube.com/watch?v=-TewhpNqaag) — Raw caption JSON not fetched
-- [ ] `ncdZ64Z4MwA` | - | - | [Ep 231 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 94 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=ncdZ64Z4MwA) — Raw caption JSON not fetched
-- [ ] `qtkJM1fMCME` | - | - | [Ep 230 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 94 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=qtkJM1fMCME) — Raw caption JSON not fetched
-- [ ] `IiCcqD80orQ` | - | - | [Dushyanth Sridhar Speaks On Karthigai Deepam Row, Deepathooon, SC Order And CM Vijay Govt](https://www.youtube.com/watch?v=IiCcqD80orQ) — Raw caption JSON not fetched
-- [ ] `e5IOB2Gand4` | - | - | [Ep 229 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 93 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=e5IOB2Gand4) — Raw caption JSON not fetched
-- [ ] `jF_cuDXtF3M` | - | - | [Ravana The Powerful King Or The Villain | Dushyanth Sridhar Challenges Cinema](https://www.youtube.com/watch?v=jF_cuDXtF3M) — Raw caption JSON not fetched
-- [ ] `wVI-JEHo8ig` | - | - | [Ep 228 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 93 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=wVI-JEHo8ig) — Raw caption JSON not fetched
-- [ ] `W-d2ple-1CA` | - | - | [முருகனை விட சிக்கந்தரா? | DUSHYANTH SRIDHAR EXCLUSIVE |  India Today Tamil](https://www.youtube.com/watch?v=W-d2ple-1CA) — Raw caption JSON not fetched
-- [ ] `zzUB1YbEL2o` | - | - | [Ep 227 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 92 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=zzUB1YbEL2o) — Raw caption JSON not fetched
-- [ ] `G2gjMcfoA20` | - | - | [Republic Summit Kolkata 2026: Dushyanth Sridhar On Sanatan Dharma And India's Civilisational Roots](https://www.youtube.com/watch?v=G2gjMcfoA20) — Raw caption JSON not fetched
-- [ ] `k5hg8drzwe4` | - | - | [Ep 226 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 92 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=k5hg8drzwe4) — Raw caption JSON not fetched
-- [ ] `FCAnJebZrNk` | - | - | [Dushyanth Sridhar Exclusive Author Opens Up About His Retelling Of Ramayana in 'Ramayanam Volume 2'](https://www.youtube.com/watch?v=FCAnJebZrNk) — Raw caption JSON not fetched
-- [ ] `Y8j5TPULzpQ` | - | - | [Hindus should be allowed to light the lamp. Don’t take away their rights! | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Y8j5TPULzpQ) — Raw caption JSON not fetched
-- [ ] `c9Io-XaJPSc` | - | - | [Ep 225 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 91 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=c9Io-XaJPSc) — Raw caption JSON not fetched
-- [ ] `uVw6gDTV5mQ` | - | - | [Ep 224 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 91 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=uVw6gDTV5mQ) — Raw caption JSON not fetched
-- [ ] `xBmsjRJHP5s` | - | - | [Ramayanam (Vol 2) release ft Gauranga Dasa Prabhu, Madhoo Shah & Ananda Shankar Jayant](https://www.youtube.com/watch?v=xBmsjRJHP5s) — Raw caption JSON not fetched
-- [ ] `IDgC99DdM2M` | - | - | [Experience Sri Ranganatha in my Kannada (ಕನ್ನಡ) podcast with @hamsavasishta - Rangapura Vihara!](https://www.youtube.com/watch?v=IDgC99DdM2M) — Raw caption JSON not fetched
-- [ ] `8X5n0JZ0U0I` | - | - | [Ep 223 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 90 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=8X5n0JZ0U0I) — Raw caption JSON not fetched
-- [ ] `68HOCxpT2Kw` | - | - | [‘Some points here & there’ from the Valmiki Ramayana | English Talk | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=68HOCxpT2Kw) — Raw caption JSON not fetched
-- [ ] `yfWt6jPZQEg` | - | - | [Ep 222 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 90 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=yfWt6jPZQEg) — Raw caption JSON not fetched
-- [ ] `GrSg_Kcni7E` | - | - | [Ramayanam (Vol 2) release ft Dr Padma Subramanyam, Aruna Sairam, Devanathachariar & Sheela Balaji](https://www.youtube.com/watch?v=GrSg_Kcni7E) — Raw caption JSON not fetched
-- [ ] `2Wg5oCLwDF8` | - | - | [Ep 221 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 89 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=2Wg5oCLwDF8) — Raw caption JSON not fetched
-- [ ] `ala_MPKwnLs` | - | - | [விராட பர்வம் தரும் மங்களமும் சுபிட்சமும்! | Virata Parva Part 26 | Mahabharatam | Tamil Upanyasam](https://www.youtube.com/watch?v=ala_MPKwnLs) — Raw caption JSON not fetched
-- [ ] `XZyqz5vv-n4` | - | - | [Ep 220 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 89 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=XZyqz5vv-n4) — Raw caption JSON not fetched
-- [ ] `cXNOxUjCWRs` | - | - | [Ramayanam (Vol 2) release ft Chitra Visweswaran, Vasudevachariar, Preetha Reddy & KSrikanth (Cheeka)](https://www.youtube.com/watch?v=cXNOxUjCWRs) — Raw caption JSON not fetched
-- [ ] `ZAsAbFE1qBo` | - | - | [Ep 219 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 88 Shloka 7 - 12 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=ZAsAbFE1qBo) — Raw caption JSON not fetched
-- [ ] `v7_wX_v_zpg` | - | - | [விஜயன், சவ்யசாசி... அர்ஜுனனின் பத்து பெயர்களின் பின்னணி என்ன? | Virata Parva Part 25 | Mahabharatam](https://www.youtube.com/watch?v=v7_wX_v_zpg) — Raw caption JSON not fetched
-- [ ] `ZJ24NfDWBH0` | - | - | [Ep 218 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 88 Shloka 1 - 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=ZJ24NfDWBH0) — Raw caption JSON not fetched
-- [ ] `ED_sx_K7jMM` | - | - | [Ramayanam (Vol 2) release ft T S Sathyavathi, V Anantha Nageswaran, Suchitra Ella & M A Alwar](https://www.youtube.com/watch?v=ED_sx_K7jMM) — Raw caption JSON not fetched
-- [ ] `DD1BMP6md8E` | - | - | [Ep 217 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 87 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=DD1BMP6md8E) — Raw caption JSON not fetched
-- [ ] `4OiuLP93kHg` | - | - | [தியாகராஜ கீர்த்தனைகள் பக்தியை வளர்க்கிறதா? Dushyanth Sridhar with versatile Vidwans Malladi Brothers](https://www.youtube.com/watch?v=4OiuLP93kHg) — Raw caption JSON not fetched
-- [ ] `0nhsXesiNk8` | - | - | [Ep 216 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 87 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=0nhsXesiNk8) — Raw caption JSON not fetched
-- [ ] `ikFGFx7oFrw` | - | - | [Ramayanam (Vol 2) release ft Madhupandita Dasa, Nirupama-Rajendra, Tejasvi Surya & Ramesh Aravind](https://www.youtube.com/watch?v=ikFGFx7oFrw) — Raw caption JSON not fetched
-- [ ] `3WqBMFkLoXA` | - | - | [తెలుగు (Telugu) introduction to a Harikatha on Tyagaraja in தமிழ் with @malladibrothersofficial](https://www.youtube.com/watch?v=3WqBMFkLoXA) — Raw caption JSON not fetched
-- [ ] `ZQwQu7e1C4E` | - | - | [Ep 215 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 86 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=ZQwQu7e1C4E) — Raw caption JSON not fetched
-- [ ] `s-rcjiysFvw` | - | - | [பாண்டவர்களின் பலம் என்ன? துரியோதனனுக்கு பீஷ்மரின் எச்சரிக்கை! | Virata Parva Part 24 | Mahabharatam](https://www.youtube.com/watch?v=s-rcjiysFvw) — Raw caption JSON not fetched
-- [ ] `QC3cnyzMfEQ` | - | - | [Ep 214 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 86 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=QC3cnyzMfEQ) — Raw caption JSON not fetched
-- [ ] `a403ux9k5Z0` | - | - | [Ep 213 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 85 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=a403ux9k5Z0) — Raw caption JSON not fetched
 - [ ] `y8imtbAKu9I` | - | - | [பாண்டவர்களை தேடத் தொடங்கிய துரியோதனன்! | Virata Parva Part 23 | Mahabharatam | Tamil Upanyasam](https://www.youtube.com/watch?v=y8imtbAKu9I) — Raw caption JSON not fetched
 - [ ] `xGaqM79BUq0` | - | - | [Ep 212 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 85 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=xGaqM79BUq0) — Raw caption JSON not fetched
 - [ ] `hMRmLC66LZo` | - | - | [Ep 211 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 84 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=hMRmLC66LZo) — Raw caption JSON not fetched
 - [ ] `VM1M7BLSgXc` | - | - | [Brief talk in MARATHI (मराठी) to the Pune Astikas | Feel free to correct the mistakes](https://www.youtube.com/watch?v=VM1M7BLSgXc) — Raw caption JSON not fetched
 - [ ] `ysiwJ-UJWwU` | - | - | [சனாதன தர்மம் எப்படி வளரும்? | Virata Parva Part 22 | Mahabharatam | Tamil Upanyasam](https://www.youtube.com/watch?v=ysiwJ-UJWwU) — Raw caption JSON not fetched
-- [ ] `CV4LI7yHv6s` | - | - | [Ep 210 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 84 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=CV4LI7yHv6s) — Raw caption JSON not fetched
-- [ ] `USuNq-LOAnc` | - | - | [64 ARTS on Deepawali with U Ve Dushyanth Sridhar](https://www.youtube.com/watch?v=USuNq-LOAnc) — Raw caption JSON not fetched
-- [ ] `qGWPyIhjS_A` | - | - | [Ep 209 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 83 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=qGWPyIhjS_A) — Raw caption JSON not fetched
-- [ ] `jj5GCw0v5Uc` | - | - | [Ep 208 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 83 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=jj5GCw0v5Uc) — Raw caption JSON not fetched
-- [ ] `qs3VRmIeqaw` | - | - | [வாலி–சுக்ரீவன் போல மோதிக்கொண்ட பீமனும் கீசகனும்! | Virata Parva Part 21 | Mahabharatam | Tamil](https://www.youtube.com/watch?v=qs3VRmIeqaw) — Raw caption JSON not fetched
-- [ ] `ejhXcyxfEwE` | - | - | [Ep 207 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 82 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=ejhXcyxfEwE) — Raw caption JSON not fetched
-- [ ] `AAK-ru7dlE0` | - | - | [Ramayana Movie Review ft Ranbir Kapoor, Sai Pallavi, Yash | Dushyanth Sridhar](https://www.youtube.com/watch?v=AAK-ru7dlE0) — Raw caption JSON not fetched
-- [ ] `0cCQvrxLncM` | - | - | [Ep 206 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 82 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=0cCQvrxLncM) — Raw caption JSON not fetched
-- [ ] `1j3ssaQLmfg` | - | - | [பீமனிடம் சென்ற திரௌபதி! பீமன் கொடுத்த வாக்குறுதி! | Virata Parva Part 20 | Mahabharatam | Tamil](https://www.youtube.com/watch?v=1j3ssaQLmfg) — Raw caption JSON not fetched
-- [ ] `O1mvwW3lbOk` | - | - | [Ep 205 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 81 Shloka 5 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=O1mvwW3lbOk) — Raw caption JSON not fetched
-- [ ] `OCldMkFqWpo` | - | - | [Ep 204 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 81 Shloka 1 - 4 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=OCldMkFqWpo) — Raw caption JSON not fetched
-- [ ] `9aGW-5xxBOw` | - | - | [திரௌபதியின் சேலையைப் பிடித்து இழுத்த கீசகன்! | Virata Parva Part 19 | Mahabharatam | Tamil Upanyasam](https://www.youtube.com/watch?v=9aGW-5xxBOw) — Raw caption JSON not fetched
-- [ ] `vIox12N1VXQ` | - | - | [Ep 203 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 80 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=vIox12N1VXQ) — Raw caption JSON not fetched
-- [ ] `11Gfoa71Nus` | - | - | [ஸ்ரீ ருத்ரத்தில் சில மந்திரங்கள் - Upanyasam in Tamil by Sri U Ve Dushyanth Sridhar](https://www.youtube.com/watch?v=11Gfoa71Nus) — Raw caption JSON not fetched
-- [ ] `qd8CF7u2HwY` | - | - | [Ep 202 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 80 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=qd8CF7u2HwY) — Raw caption JSON not fetched
-- [ ] `GdERzDGws-s` | - | - | [Ep 201 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 79 Shloka 1 - 12 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=GdERzDGws-s) — Raw caption JSON not fetched
-- [ ] `b-0P1AKIWIQ` | - | - | [திரௌபதி ஏன் சூரிய பகவானைப் பிரார்த்தித்தார்? | Virata Parva Part 18 | Mahabharatam | Tamil Upanyasam](https://www.youtube.com/watch?v=b-0P1AKIWIQ) — Raw caption JSON not fetched
-- [ ] `GB9gICBVvzI` | - | - | [Ep 200 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 78 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=GB9gICBVvzI) — Raw caption JSON not fetched
-- [ ] `lT5QuZAnr5A` | - | - | [Ep 199 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 78 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=lT5QuZAnr5A) — Raw caption JSON not fetched
-- [ ] `TOejijZ8srU` | - | - | [கர்ணனிடம் கிருஷ்ணர் சொன்ன ரகசியம் என்ன? | Virata Parva Part 17 | Mahabharatam | Tamil Upanyasam](https://www.youtube.com/watch?v=TOejijZ8srU) — Raw caption JSON not fetched
-- [ ] `Q4Q01fHjN6Q` | - | - | [Ep 198 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 77 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Q4Q01fHjN6Q) — Raw caption JSON not fetched
-- [ ] `hploGasA3_A` | - | - | [Ep 197 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 77 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=hploGasA3_A) — Raw caption JSON not fetched
-- [ ] `gCf0UgcoL4Q` | - | - | [மத்ஸ்ய தேசத்தில் பிரம்ம உற்சவத்தின் சிறப்பு என்ன? | Virata Parva Part 16 | Mahabharatam | Tamil](https://www.youtube.com/watch?v=gCf0UgcoL4Q) — Raw caption JSON not fetched
-- [ ] `J7FNqE2LrkM` | - | - | [Ep 196 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 76 Shloka 7 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=J7FNqE2LrkM) — Raw caption JSON not fetched
-- [ ] `RSxq-P-esfg` | - | - | [Ep 195 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 76 Shloka 1 - 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=RSxq-P-esfg) — Raw caption JSON not fetched
-- [ ] `Bh6DxOLAK7o` | - | - | [Harikatha on பாபநாசம் சிவனின் பாதையில் by Sri U Ve Dushyanth Sridhar & Kum Sakthi Muralidharan](https://www.youtube.com/watch?v=Bh6DxOLAK7o) — Raw caption JSON not fetched
-- [ ] `xFAV0RJNqIY` | - | - | [Ep 194 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 75 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=xFAV0RJNqIY) — Raw caption JSON not fetched
-- [ ] `og2mmBntHJw` | - | - | [பாரத தேசத்திற்கும் வீட்டிற்கும் நன்மை தரும் விராட பர்வம்! | Virata Parva Part 15 | Mahabharatam](https://www.youtube.com/watch?v=og2mmBntHJw) — Raw caption JSON not fetched
-- [ ] `Qe-O7YQl8RQ` | - | - | [Ep 193 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 75 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Qe-O7YQl8RQ) — Raw caption JSON not fetched
-- [ ] `CoT64oGd7gA` | - | - | [Ep 192 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 74 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=CoT64oGd7gA) — Raw caption JSON not fetched
-- [ ] `kfTKvJLmlz4` | - | - | [கண்ணன் இருக்கும் இடத்தில் வெற்றி நிச்சயம்! | Virata Parva Part 14 | Mahabharatam | Dushyanth Sridhar](https://www.youtube.com/watch?v=kfTKvJLmlz4) — Raw caption JSON not fetched
-- [ ] `v-4H8WtluaY` | - | - | [Ep 191 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 74 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=v-4H8WtluaY) — Raw caption JSON not fetched
-- [ ] `Jc56SZ74JD8` | - | - | [ஆளவந்தார் அருளிய சதுஸ்லோகி | Alavandar's Chathusloki | Tamil Upanyasam | Dushyanth Sridhar](https://www.youtube.com/watch?v=Jc56SZ74JD8) — Raw caption JSON not fetched
-- [ ] `GxeHNvaSXIA` | - | - | [Ep 190 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 73 Shloka 1 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=GxeHNvaSXIA) — Raw caption JSON not fetched
-- [ ] `2CPeVE-XEvc` | - | - | [ஸ்ரீ லக்ஷ்மி அஷ்டோத்திரம் | Sri Lakshmi Ashtothram Part 2 | Tamil Upanyasam | Dushyanth Sridhar](https://www.youtube.com/watch?v=2CPeVE-XEvc) — Raw caption JSON not fetched
-- [ ] `VdjE4dzBLmM` | - | - | [ஸ்ரீ லக்ஷ்மி அஷ்டோத்திரம் | Sri Lakshmi Ashtothram Part 1 | Tamil Upanyasam | Dushyanth Sridhar](https://www.youtube.com/watch?v=VdjE4dzBLmM) — Raw caption JSON not fetched
-- [ ] `XJpQ5f80paw` | - | - | [Ep 189 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 72 Shloka 6 - 12 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=XJpQ5f80paw) — Raw caption JSON not fetched
-- [ ] `OPsoKk8sUrY` | - | - | [Ep 188 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 72 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=OPsoKk8sUrY) — Raw caption JSON not fetched
 - [ ] `Q5cejsJqJcU` | - | - | [Nari Sakthi - Women in Sanatana Dharma | English Talk by Dushyanth Sridhar](https://www.youtube.com/watch?v=Q5cejsJqJcU) — Raw caption JSON not fetched
 - [ ] `BIFDYLsuwv0` | - | - | [Ep 187 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 71 Shloka 1 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=BIFDYLsuwv0) — Raw caption JSON not fetched
 - [ ] `UDn0trlhky4` | - | - | [கங்கை முதல் மகாலக்ஷ்மி வரை  - நாரி சக்தி | Tamil Upanyasam | Navaratri | Dushyanth Sridhar](https://www.youtube.com/watch?v=UDn0trlhky4) — Raw caption JSON not fetched
@@ -149,44 +58,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `XZtUoKqunG4` | - | - | [Ep 186 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 70 Shloka 1 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=XZtUoKqunG4) — Raw caption JSON not fetched
 - [ ] `T0euvusGork` | - | - | [பெண்மையின் வலிமையை உணர்த்தும் சுந்தர காண்டம் | Navaratri | Sundara Kandam | Dushyanth Sridhar](https://www.youtube.com/watch?v=T0euvusGork) — Raw caption JSON not fetched
 - [ ] `QSFchRl5J4o` | - | - | [Ep 185 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 69 Shloka 8 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=QSFchRl5J4o) — Raw caption JSON not fetched
-- [ ] `hY6eO-eYF8M` | - | - | [பாண்டவர்கள் தங்கள் ஆயுதங்களை எங்கே மறைத்து வைத்தார்கள்? | Virata Parva Part 12 | Mahabharatam](https://www.youtube.com/watch?v=hY6eO-eYF8M) — Raw caption JSON not fetched
-- [ ] `R567z3UfOF8` | - | - | [Ep 184 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 69 Shloka 4 - 7 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=R567z3UfOF8) — Raw caption JSON not fetched
-- [ ] `Ef9CS8I4v1A` | - | - | [Ep 183 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 69 Shloka 1 - 3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=Ef9CS8I4v1A) — Raw caption JSON not fetched
-- [ ] `tb5e8-3akg0` | - | - | [அர்ஜுனன், நகுலன், சகாதேவன் ஏற்ற வேடங்கள் என்ன? Virata Parva Part11 | Mahabharatam| Dushyanth Sridhar](https://www.youtube.com/watch?v=tb5e8-3akg0) — Raw caption JSON not fetched
-- [ ] `5oZ0FeO7DFg` | - | - | [Ep 182 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 68 Shloka 1 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=5oZ0FeO7DFg) — Raw caption JSON not fetched
-- [ ] `YJh_5yDO0Fs` | - | - | [Ep 181 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 67 Shloka 1 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=YJh_5yDO0Fs) — Raw caption JSON not fetched
-- [ ] `YtYkpZzwCfc` | - | - | [Ep 180 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 66 Shloka 1 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=YtYkpZzwCfc) — Raw caption JSON not fetched
-- [ ] `xjirMccKKhU` | - | - | [தர்மர் அர்ஜுனனைப் பற்றி சொன்ன பெருமைகள் என்ன?| Virata Parva Part10 | Mahabharatam| Dushyanth Sridhar](https://www.youtube.com/watch?v=xjirMccKKhU) — Raw caption JSON not fetched
-- [ ] `OQXhy4Pwhq8` | - | - | [Ep 179 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 65 Shloka 5 - 9 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=OQXhy4Pwhq8) — Raw caption JSON not fetched
-- [ ] `k1gFCzhORk8` | - | - | [What Made Hanuman a Great Communicator?| Communication Lessons from the Itihasas | Dushyanth Sridhar](https://www.youtube.com/watch?v=k1gFCzhORk8) — Raw caption JSON not fetched
-- [ ] `VyclD6RPq1Q` | - | - | [Ep 178 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 65 Shloka 1 - 4 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=VyclD6RPq1Q) — Raw caption JSON not fetched
-- [ ] `-_QrbFb-O1I` | - | - | [சன்னியாசி வேடத்தில் தர்மர் சென்றது ஏன்? | Virata Parva Part 9 | Mahabharatam | Dushyanth Sridhar](https://www.youtube.com/watch?v=-_QrbFb-O1I) — Raw caption JSON not fetched
-- [ ] `ArRmXOxtnAg` | - | - | [Ep 177 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 64 Shloka 1 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=ArRmXOxtnAg) — Raw caption JSON not fetched
-- [ ] `As5fZPlB-Qs` | - | - | [Hanuman-Jatayu's Blessings; Parents Upbringing & Conviction to Save Ppl, makes SMIT, a Hero @NDTV](https://www.youtube.com/watch?v=As5fZPlB-Qs) — Raw caption JSON not fetched
-- [ ] `QLZra3EooTc` | - | - | [Ep 176 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 63 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=QLZra3EooTc) — Raw caption JSON not fetched
-- [ ] `t8CqN_Tzwuk` | - | - | [அர்ஜுனன் ஏன் நடனம் கற்றுக்கொடுக்கச் சென்றான்? | Virata Parva Part 8| Mahabharatam| Dushyanth Sridhar](https://www.youtube.com/watch?v=t8CqN_Tzwuk) — Raw caption JSON not fetched
-- [ ] `zVmVDbcs1B0` | - | - | [Ep 175 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 63 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=zVmVDbcs1B0) — Raw caption JSON not fetched
-- [ ] `IQe_oyDBoco` | - | - | [Ep 174 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 62 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=IQe_oyDBoco) — Raw caption JSON not fetched
-- [ ] `zQxXTpHd7CM` | - | - | [Ep 173 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 62 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=zQxXTpHd7CM) — Raw caption JSON not fetched
-- [ ] `jAM4kLgMnBY` | - | - | [பாண்டவர்கள் விராட தேசம் சென்ற ரகசியம் என்ன? | Virata Parva Part 7 | Mahabharatam | Dushyanth Sridhar](https://www.youtube.com/watch?v=jAM4kLgMnBY) — Raw caption JSON not fetched
-- [ ] `biC0iLLAykU` | - | - | [Ep 172 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 61 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=biC0iLLAykU) — Raw caption JSON not fetched
-- [ ] `4Yew8qpG-S4` | - | - | [Ep 171 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 61 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=4Yew8qpG-S4) — Raw caption JSON not fetched
-- [ ] `-sUjYLsLOBU` | - | - | [விராட பர்வம் படித்தால் மழை வருமா? உண்மை என்ன?| Virata Parva Part 6 | Mahabharatam| Dushyanth Sridhar](https://www.youtube.com/watch?v=-sUjYLsLOBU) — Raw caption JSON not fetched
-- [ ] `yGkV-DpzJ28` | - | - | [Ep 170 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 60 Shloka 1 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=yGkV-DpzJ28) — Raw caption JSON not fetched
-- [ ] `OVFjeM5q-9k` | - | - | [பாற்கடலில் இருந்து அவதரித்த மகாலக்ஷ்மி! | ஸ்ரீமன் நாராயணியம் Part 4 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=OVFjeM5q-9k) — Raw caption JSON not fetched
-- [ ] `8NMT7-88zic` | - | - | [Ep 169 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 59 Shloka 5 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=8NMT7-88zic) — Raw caption JSON not fetched
-- [ ] `1NrXcrux5UE` | - | - | [ஒரு யானையின் அழைப்பு… ஓடி வந்த பெருமாள்! | ஸ்ரீமன் நாராயணியம் Part 3 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=1NrXcrux5UE) — Raw caption JSON not fetched
-- [ ] `uId9YnVaw6Q` | - | - | [ஊர்வசி அர்ஜுனனுக்கு கொடுத்த சாபம் என்ன?| Virata Parva Part 5 | Mahabharatam | Dushyanth Sridhar](https://www.youtube.com/watch?v=uId9YnVaw6Q) — Raw caption JSON not fetched
-- [ ] `3yYdqMFpURw` | - | - | [Ep 168 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 59 Shloka 1 - 4 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=3yYdqMFpURw) — Raw caption JSON not fetched
-- [ ] `cnqwaDjwrgc` | - | - | [பூமாதேவியை காப்பாற்ற வந்த வராகர்! | ஸ்ரீமன் நாராயணியம் Part 2 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=cnqwaDjwrgc) — Raw caption JSON not fetched
-- [ ] `U-iT9aBRwrE` | - | - | [Ep 167 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 58 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=U-iT9aBRwrE) — Raw caption JSON not fetched
-- [ ] `60UtJYJt97M` | - | - | [வைகுண்டத்தை விட்டு பூலோகம் வந்த ஜய–விஜயர்! | ஸ்ரீமன் நாராயணியம் Part 1 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=60UtJYJt97M) — Raw caption JSON not fetched
-- [ ] `17z4lX7hybc` | - | - | [Ep 166 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 58 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=17z4lX7hybc) — Raw caption JSON not fetched
-- [ ] `NZ3aGqAGC94` | - | - | [பாண்டவர்கள் சூரிய பகவானை வேண்டிய காரணம் என்ன?| Virata Parva Part 4 | Mahabharatam| Dushyanth Sridhar](https://www.youtube.com/watch?v=NZ3aGqAGC94) — Raw caption JSON not fetched
-- [ ] `TqAgcYIXU40` | - | - | [Ep 165 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 57 Shloka 1 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=TqAgcYIXU40) — Raw caption JSON not fetched
-- [ ] `N4EsoZM98Do` | - | - | [Ep 164 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 56 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=N4EsoZM98Do) — Raw caption JSON not fetched
-- [ ] `dod04UEomwM` | - | - | [பாஞ்சாலியை அவமதித்த சபை! | Virata Parva Part 3 | Mahabharatam | Tamil Upanyasam | Dushyanth Sridhar](https://www.youtube.com/watch?v=dod04UEomwM) — Raw caption JSON not fetched
-- [ ] `vZ_nmdSdp14` | - | - | [Ep 163 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 56 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=vZ_nmdSdp14) — Raw caption JSON not fetched
 - [ ] `B_n6yrOm5OI` | - | - | [தேசிக தயா சிஷ்யர்கள் வழங்கும் ஸ்ரீ கிருஷ்ணாஷ்டகம் | Sri Krishnashtakam | Dushyanth Sridhar](https://www.youtube.com/watch?v=B_n6yrOm5OI) — Raw caption JSON not fetched
 - [ ] `SYjtNxZa6zU` | - | - | [Ep 162 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 55 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=SYjtNxZa6zU) — Raw caption JSON not fetched
 - [ ] `llpsRyKp7NI` | - | - | [பாண்டவர்கள் திரௌபதி திருமணம் | Virata Parva Part 2 | Mahabharatam | Dushyanth Sridhar](https://www.youtube.com/watch?v=llpsRyKp7NI) — Raw caption JSON not fetched
@@ -194,41 +65,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `qRwD6KKZ_bM` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 10 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=qRwD6KKZ_bM) — Raw caption JSON not fetched
 - [ ] `y8KLWHXoAbc` | - | - | [புராணங்களில் பெரியவர்கள் காட்டிய வழி | காலத்தால் அழியாத வாழ்க்கைப் பாடங்கள் | Dushyanth Sridhar](https://www.youtube.com/watch?v=y8KLWHXoAbc) — Raw caption JSON not fetched
 - [ ] `Od6XPqXXXCc` | - | - | [Ep 160 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 54 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Od6XPqXXXCc) — Raw caption JSON not fetched
-- [ ] `a96l1tU1JF0` | - | - | [64 Arts | Part 08 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=a96l1tU1JF0) — Raw caption JSON not fetched
-- [ ] `H9T-OxDePcQ` | - | - | [Ep 159 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 54 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=H9T-OxDePcQ) — Raw caption JSON not fetched
-- [ ] `w-cudMalvNA` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 09 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=w-cudMalvNA) — Raw caption JSON not fetched
-- [ ] `2GZA4PKWN8A` | - | - | [Ep 158 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 53 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=2GZA4PKWN8A) — Raw caption JSON not fetched
-- [ ] `9nmEhv9v4bk` | - | - | [Ep 157 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 53 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=9nmEhv9v4bk) — Raw caption JSON not fetched
-- [ ] `-mXO82Dq_r0` | - | - | [பிரணவம் என்றால் என்ன? ஏன் சொல்லக்கூடாது? | Virata Parva Part 1 | Mahabharatam | Dushyanth Sridhar](https://www.youtube.com/watch?v=-mXO82Dq_r0) — Raw caption JSON not fetched
-- [ ] `Z6WOBc1Vfhk` | - | - | [Ep 156 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 52 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Z6WOBc1Vfhk) — Raw caption JSON not fetched
-- [ ] `gO0TAR_HUa4` | - | - | [Ep 155 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 52 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=gO0TAR_HUa4) — Raw caption JSON not fetched
-- [ ] `epn9X3QOZ0w` | - | - | [Ep 154 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 51 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=epn9X3QOZ0w) — Raw caption JSON not fetched
-- [ ] `dHm8ulGBkVc` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 08 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=dHm8ulGBkVc) — Raw caption JSON not fetched
-- [ ] `l3BXJPaGZlY` | - | - | [Ep 153 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 51 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=l3BXJPaGZlY) — Raw caption JSON not fetched
-- [ ] `dCLldnbXDPQ` | - | - | [64 Arts | Part 07 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=dCLldnbXDPQ) — Raw caption JSON not fetched
-- [ ] `BNalscBua5Y` | - | - | [Ep 152 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 50 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=BNalscBua5Y) — Raw caption JSON not fetched
-- [ ] `hG-4gfGoZuY` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 07 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=hG-4gfGoZuY) — Raw caption JSON not fetched
-- [ ] `xB-tqkRPM5k` | - | - | [Ep 151 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 50 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=xB-tqkRPM5k) — Raw caption JSON not fetched
-- [ ] `Fw-lI-bZjyU` | - | - | [Ep 150 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 49 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Fw-lI-bZjyU) — Raw caption JSON not fetched
-- [ ] `0uAgXHZCr4Y` | - | - | [யக்ஷ பிரஷ்ணம் கேட்டால் என்ன பயன்? | Mahabharatham | Yaksha Prashnam 32 | Tamil | Dushyanth Sridhar](https://www.youtube.com/watch?v=0uAgXHZCr4Y) — Raw caption JSON not fetched
-- [ ] `NR3vHg6_b68` | - | - | [Ep 149 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 49 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=NR3vHg6_b68) — Raw caption JSON not fetched
-- [ ] `panwwzBkRGo` | - | - | [Ep 148 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 48 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=panwwzBkRGo) — Raw caption JSON not fetched
-- [ ] `qyQkwxqDJ3E` | - | - | [உண்மையில் சந்தோஷமாக இருப்பவர் யார்? | யக்ஷன் கேட்ட கேள்வி | Mahabharatham | Yaksha Prashnam 31](https://www.youtube.com/watch?v=qyQkwxqDJ3E) — Raw caption JSON not fetched
-- [ ] `JB3E6AidDqA` | - | - | [Ep 147 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 48 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=JB3E6AidDqA) — Raw caption JSON not fetched
-- [ ] `dVtVcPwg7no` | - | - | [64 Arts | Part 06 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=dVtVcPwg7no) — Raw caption JSON not fetched
-- [ ] `kjsy3C9U_ng` | - | - | [Ep 146 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 47 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=kjsy3C9U_ng) — Raw caption JSON not fetched
-- [ ] `fOmR-myNCH0` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 06 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=fOmR-myNCH0) — Raw caption JSON not fetched
-- [ ] `mih1cwMG__g` | - | - | [Ep 145 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 47 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=mih1cwMG__g) — Raw caption JSON not fetched
-- [ ] `rNEQNN-Ixvc` | - | - | [64 Arts | Part 05 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=rNEQNN-Ixvc) — Raw caption JSON not fetched
-- [ ] `pwCzmnVa3kE` | - | - | [Ep 144 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 46 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=pwCzmnVa3kE) — Raw caption JSON not fetched
-- [ ] `MmYC3IZdf0s` | - | - | [யார் உண்மையான பிராமணன்? வேதம் கற்றால் போதுமா? யக்ஷன் கேட்ட கேள்வி | Mahabharatham Yaksha Prashnam 30](https://www.youtube.com/watch?v=MmYC3IZdf0s) — Raw caption JSON not fetched
-- [ ] `PwNRaatTFBw` | - | - | [Ep 143 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 46 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=PwNRaatTFBw) — Raw caption JSON not fetched
-- [ ] `0VJxyyHGWqw` | - | - | [தர்மமும் அர்த்தமும் ஏன் முரண்படுகின்றன? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 29](https://www.youtube.com/watch?v=0VJxyyHGWqw) — Raw caption JSON not fetched
-- [ ] `4opadb5SSpg` | - | - | [Ep 142 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 45 Shloka 9 - 12 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=4opadb5SSpg) — Raw caption JSON not fetched
-- [ ] `SlIKC8HwqM8` | - | - | [Ep 141 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 45 Shloka 5 - 8 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=SlIKC8HwqM8) — Raw caption JSON not fetched
-- [ ] `M_TZNeGiBGA` | - | - | [நாத்திகன் என்பவன் யார்? கேள்வியே பதிலாகும் அதிசயம்! | Mahabharatham | Yaksha Prashnam 28 | Tamil](https://www.youtube.com/watch?v=M_TZNeGiBGA) — Raw caption JSON not fetched
-- [ ] `A3XcOh_6MU0` | - | - | [Ep 140 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 45 Shloka 1 - 4 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=A3XcOh_6MU0) — Raw caption JSON not fetched
-- [ ] `G7xDOj9wLf8` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 05 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=G7xDOj9wLf8) — Raw caption JSON not fetched
 - [ ] `FKVC8bkyXEI` | - | - | [Ep 139 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 44 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=FKVC8bkyXEI) — Raw caption JSON not fetched
 - [ ] `T7C2CnoTCP4` | - | - | [64 Arts | Part 04 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=T7C2CnoTCP4) — Raw caption JSON not fetched
 - [ ] `b26CfT3LbwU` | - | - | [Ep 138 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 44 Shloka 1 - 5 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=b26CfT3LbwU) — Raw caption JSON not fetched
@@ -239,42 +75,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `pO0OBEYGyNI` | - | - | [Did Manu say women aren't independent or is it quoted out-of-context with malice? @RepublicWorld](https://www.youtube.com/watch?v=pO0OBEYGyNI) — Raw caption JSON not fetched
 - [ ] `6fwoGw_37Ao` | - | - | [தானங்களிலேயே உயர்ந்த தானம் எது? | யக்ஷன் கேட்ட ஆழமான கேள்விகள்! |Mahabharatham | Yaksha Prashnam 26](https://www.youtube.com/watch?v=6fwoGw_37Ao) — Raw caption JSON not fetched
 - [ ] `3AnYU5tpnes` | - | - | [Ep 135 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 42 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=3AnYU5tpnes) — Raw caption JSON not fetched
-- [ ] `8gG_CBKogTo` | - | - | [Ep 134 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 42 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=8gG_CBKogTo) — Raw caption JSON not fetched
-- [ ] `o3z5w8ScVm0` | - | - | [Does Manu Smriti really say that a woman can never be independent? with Navika Kumar in @TimesNow](https://www.youtube.com/watch?v=o3z5w8ScVm0) — Raw caption JSON not fetched
-- [ ] `zgTdGoWdS0k` | - | - | [தர்மம் செய்யாமல் இருப்பதே சோம்பேறித்தனம்!! | தர்மன் சொன்ன உண்மை! |Mahabharatham | Yaksha Prashnam 25](https://www.youtube.com/watch?v=zgTdGoWdS0k) — Raw caption JSON not fetched
-- [ ] `e3pCNnieGY0` | - | - | [Ep 133 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 41 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=e3pCNnieGY0) — Raw caption JSON not fetched
-- [ ] `rfGue9uT5FI` | - | - | [64 Arts | Part 03 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=rfGue9uT5FI) — Raw caption JSON not fetched
-- [ ] `_ogKGX7YA5k` | - | - | [Ep 132 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 41 Shloka 1- 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=_ogKGX7YA5k) — Raw caption JSON not fetched
-- [ ] `SCLPv_9eBQQ` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 03 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=SCLPv_9eBQQ) — Raw caption JSON not fetched
-- [ ] `xaYnW1XpPws` | - | - | [Ep 131 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 40 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=xaYnW1XpPws) — Raw caption JSON not fetched
-- [ ] `NY076H8XC_0` | - | - | [64 Arts | Part 02 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=NY076H8XC_0) — Raw caption JSON not fetched
-- [ ] `pcv6L1zTpo4` | - | - | [கிருஷ்ணரை விட உயர்ந்த தத்துவம் இல்லை! | தர்மன் சொன்ன உண்மை! |Mahabharatham | Yaksha Prashnam 24](https://www.youtube.com/watch?v=pcv6L1zTpo4) — Raw caption JSON not fetched
-- [ ] `acDr7Y-u0Qw` | - | - | [Ep 130 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 40 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=acDr7Y-u0Qw) — Raw caption JSON not fetched
-- [ ] `AfnnfPi_Uio` | - | - | [Ep 129 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 39 Shloka 7 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=AfnnfPi_Uio) — Raw caption JSON not fetched
-- [ ] `60a3LS3qUcA` | - | - | [எதைக் கட்டுப்படுத்தினால் எல்லாவற்றையும் கட்டுப்படுத்தலாம்? | Mahabharatham | Yaksha Prashnam 23](https://www.youtube.com/watch?v=60a3LS3qUcA) — Raw caption JSON not fetched
-- [ ] `pT3RDcirkY4` | - | - | [Ep 128 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 39 Shloka 4 - 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=pT3RDcirkY4) — Raw caption JSON not fetched
-- [ ] `Yga8f3HC0CU` | - | - | [Ep 127 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 39 Shloka 1 - 3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=Yga8f3HC0CU) — Raw caption JSON not fetched
-- [ ] `3zGV_cAFmds` | - | - | [மனிதன் உயிரோடு இருந்தும் எப்போது இறந்தவனாகிறான்? | Mahabharatham | Yaksha Prashnam 22 | Tamil](https://www.youtube.com/watch?v=3zGV_cAFmds) — Raw caption JSON not fetched
-- [ ] `o9rSuOg6SGo` | - | - | [Ep 126 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 38 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=o9rSuOg6SGo) — Raw caption JSON not fetched
-- [ ] `lK6xT8CJBxc` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 02 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=lK6xT8CJBxc) — Raw caption JSON not fetched
-- [ ] `bft5ow2fshk` | - | - | [Ep 125 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 38 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=bft5ow2fshk) — Raw caption JSON not fetched
-- [ ] `cR7L9k5o6Qs` | - | - | [64 Arts | Part 01 | English Upanyasam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=cR7L9k5o6Qs) — Raw caption JSON not fetched
-- [ ] `9pa6k01xmac` | - | - | [Ep 124 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 37 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=9pa6k01xmac) — Raw caption JSON not fetched
-- [ ] `5FyOOw63LUU` | - | - | [ஆய கலைகள் அறுபத்து நான்கு | Part 01 | Tamil Upanyasam | 64 Arts | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=5FyOOw63LUU) — Raw caption JSON not fetched
-- [ ] `CICZLx2BlQM` | - | - | [யக்ஷனின் கேள்விகள்... தர்மன் சொன்ன ஆழமான பதில்கள்! | Mahabharatham | Yaksha Prashnam 21](https://www.youtube.com/watch?v=CICZLx2BlQM) — Raw caption JSON not fetched
-- [ ] `cxzdqs6PW-o` | - | - | [Ep 123 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 37 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=cxzdqs6PW-o) — Raw caption JSON not fetched
-- [ ] `JVjvYeWf-rk` | - | - | [Veda Vaibhavam | Tamil Upanyasam | வேத வைபவம் | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=JVjvYeWf-rk) — Raw caption JSON not fetched
-- [ ] `e60o8vzNfRo` | - | - | [Ep 122 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 36 Shloka 8 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=e60o8vzNfRo) — Raw caption JSON not fetched
-- [ ] `VmZgzyhAYnw` | - | - | [கற்ற அந்தணனுக்கு ஏன் தானம் செய்ய வேண்டும்? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 20](https://www.youtube.com/watch?v=VmZgzyhAYnw) — Raw caption JSON not fetched
-- [ ] `9G41zQ0aALg` | - | - | [Ep 121 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 36 Shloka 4 - 7 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=9G41zQ0aALg) — Raw caption JSON not fetched
-- [ ] `Hhsnp-jfjjY` | - | - | [வேதாந்த தேசிகர் அருளிய கோபால விம்சதி | Vedanta Desika's Gopala Vimsathi | Dushyanth Sridhar](https://www.youtube.com/watch?v=Hhsnp-jfjjY) — Raw caption JSON not fetched
-- [ ] `VAWQDWB-bUM` | - | - | [Ep 120 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 36 Shloka 1,2,3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=VAWQDWB-bUM) — Raw caption JSON not fetched
-- [ ] `WX0MYtnQ9oo` | - | - | [ŚAKUNTALAM Movie Discussion | Dushyanth Sridhar with Shylaja Chetlur](https://www.youtube.com/watch?v=WX0MYtnQ9oo) — Raw caption JSON not fetched
-- [ ] `QnFzcbiQtlo` | - | - | [Ep 119 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 35 Shloka 9 & 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=QnFzcbiQtlo) — Raw caption JSON not fetched
-- [ ] `dqCad0F7NU4` | - | - | [Ep 118 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 35 Shloka 7 & 8 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=dqCad0F7NU4) — Raw caption JSON not fetched
-- [ ] `P9Tr2aOXdpg` | - | - | [தியாகராஜ பஞ்சரத்ன கீர்த்தனைகள் சொல்லும் ஸ்ரீ ராமரின் மகிமை | Dushyanth  Sridhar](https://www.youtube.com/watch?v=P9Tr2aOXdpg) — Raw caption JSON not fetched
-- [ ] `mkqsz6H8ws0` | - | - | [Ep 117 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 35 Shloka 5 & 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=mkqsz6H8ws0) — Raw caption JSON not fetched
-- [ ] `Lkjm0sM72eU` | - | - | [எதைக் கட்டுப்படுத்தினால் கவலை இருக்காது? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 19](https://www.youtube.com/watch?v=Lkjm0sM72eU) — Raw caption JSON not fetched
 - [ ] `gymKrAuzqkk` | - | - | [Ep 116 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 35 Shloka 3 & 4 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=gymKrAuzqkk) — Raw caption JSON not fetched
 - [ ] `l4Ithb0JR88` | - | - | [Ep 115 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 35 Shloka 1 & 2 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=l4Ithb0JR88) — Raw caption JSON not fetched
 - [ ] `CPVY_gXUukc` | - | - | [உலகிலேயே உயர்ந்த தர்மம் எது? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 18 | Tamil](https://www.youtube.com/watch?v=CPVY_gXUukc) — Raw caption JSON not fetched
@@ -284,36 +84,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `a4M4jG6mWqk` | - | - | [Ep 112 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 5 & 6 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=a4M4jG6mWqk) — Raw caption JSON not fetched
 - [ ] `UTZSOc2GIjY` | - | - | [Ep 111 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 3 & 4 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=UTZSOc2GIjY) — Raw caption JSON not fetched
 - [ ] `8yqDquqVkl8` | - | - | [மதுரையில் நடந்த அதிசயம்! நரசிம்ம அவதாரம் | Tamil Upanyasam | Dushyanth Sridhar](https://www.youtube.com/watch?v=8yqDquqVkl8) — Raw caption JSON not fetched
-- [ ] `KMfOkZvk_74` | - | - | [Ep 110 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 1 & 2 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=KMfOkZvk_74) — Raw caption JSON not fetched
-- [ ] `SIQETU3h3n8` | - | - | [வீட்டில் எது நிரம்பி இருக்க வேண்டும்? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 16](https://www.youtube.com/watch?v=SIQETU3h3n8) — Raw caption JSON not fetched
-- [ ] `ZLuXbVzuUN4` | - | - | [Ep 109 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 33 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=ZLuXbVzuUN4) — Raw caption JSON not fetched
-- [ ] `hebaP9mFfNw` | - | - | [Chathur Natanam: தெய்வங்கள் ஆடிய நான்கு வித நாட்டியம் | Dushyanth Sridhar &  Sunil Gargyan](https://www.youtube.com/watch?v=hebaP9mFfNw) — Raw caption JSON not fetched
-- [ ] `ury-ojFZGH0` | - | - | [Ep 108 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 33 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=ury-ojFZGH0) — Raw caption JSON not fetched
-- [ ] `Rq6pFdPMMQg` | - | - | [மனிதனுக்கு ஆத்மா எது? தர்மர் சொன்ன ஆச்சரியமான பதில்! | Mahabharatham | Yaksha Prashnam 15 | Tamil](https://www.youtube.com/watch?v=Rq6pFdPMMQg) — Raw caption JSON not fetched
-- [ ] `cL-GCIihnhg` | - | - | [Ep 107 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 32 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=cL-GCIihnhg) — Raw caption JSON not fetched
-- [ ] `UD8Jy7E0Ngw` | - | - | [Ep 106 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 32 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=UD8Jy7E0Ngw) — Raw caption JSON not fetched
-- [ ] `a9ugKESlRHY` | - | - | [உயிருடன் இருந்தும் உயிரற்றவன் யார்? யக்ஷன் கேட்ட கேள்வி! | Mahabharatham | Yaksha Prashnam 14](https://www.youtube.com/watch?v=a9ugKESlRHY) — Raw caption JSON not fetched
-- [ ] `QxDQ0Zr1aPE` | - | - | [Ep 105 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 31 Shloka 7 - 10 |Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=QxDQ0Zr1aPE) — Raw caption JSON not fetched
-- [ ] `liWwMnwR1sk` | - | - | [Ep 104 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 31 Shloka 4,5,6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=liWwMnwR1sk) — Raw caption JSON not fetched
-- [ ] `78PAo74oki4` | - | - | [Discourses in Spore, Germany, Blr, Chn, Hyd & more!](https://www.youtube.com/watch?v=78PAo74oki4) — Raw caption JSON not fetched
-- [ ] `kgo-1xGH2ZM` | - | - | [Ep 103 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 31 Shloka 1,2,3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=kgo-1xGH2ZM) — Raw caption JSON not fetched
-- [ ] `45uVnfjpa-s` | - | - | [வைகுண்டத்திற்கு வழிகாட்டுவது எது? யக்ஷன் கேட்ட ஆழமான கேள்விகள்! | Mahabharatham | Yaksha Prashnam 13](https://www.youtube.com/watch?v=45uVnfjpa-s) — Raw caption JSON not fetched
-- [ ] `S3IWWKetX-4` | - | - | [Ep 102 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 30 Shloka 7 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=S3IWWKetX-4) — Raw caption JSON not fetched
-- [ ] `xO4E9tnas_Q` | - | - | [Sundara Kandam - A MASTERCLASS discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=xO4E9tnas_Q) — Raw caption JSON not fetched
-- [ ] `c41eWkjt22s` | - | - | [Ep 101 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 30 Shloka 4,5,6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=c41eWkjt22s) — Raw caption JSON not fetched
-- [ ] `9A-J7VSK4c4` | - | - | [கிருஷ்ணரை விட உயர்ந்த தத்துவம் இல்லை! தர்மன் சொன்ன உண்மை! | Mahabharatham | Yaksha Prashnam 12](https://www.youtube.com/watch?v=9A-J7VSK4c4) — Raw caption JSON not fetched
-- [ ] `n1l6E1ps4qY` | - | - | [Ep 100 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 30 Shloka 1,2,3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=n1l6E1ps4qY) — Raw caption JSON not fetched
-- [ ] `pxOuFgLJVsw` | - | - | [Narasimha Emerges from the PILLAR. Must-watch English Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=pxOuFgLJVsw) — Raw caption JSON not fetched
-- [ ] `cTCDSLkJRcU` | - | - | [Ep 99 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 29 Shloka 6 - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=cTCDSLkJRcU) — Raw caption JSON not fetched
-- [ ] `ZC2zfAWBfMk` | - | - | [மனைவியே சிறந்த நண்பரா? தர்மன் சொன்ன உண்மை! | Mahabharatham | Yaksha Prashnam 11 | Tamil](https://www.youtube.com/watch?v=ZC2zfAWBfMk) — Raw caption JSON not fetched
-- [ ] `TE6wvk_yvjc` | - | - | [Ep 98 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 29 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=TE6wvk_yvjc) — Raw caption JSON not fetched
-- [ ] `6oD7QN4Xfrw` | - | - | [முத்துஸ்வாமி தீட்ஷிதர் போற்றிய திவ்ய தேசங்கள் | Dushyanth Sridhar | Aditya Madhavan](https://www.youtube.com/watch?v=6oD7QN4Xfrw) — Raw caption JSON not fetched
-- [ ] `IcGm14wjiNI` | - | - | [Ep 97 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 28 Shloka 7 - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=IcGm14wjiNI) — Raw caption JSON not fetched
-- [ ] `7S-YvIZyPkc` | - | - | [Ep 96 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 28 Shloka 4,5,6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7S-YvIZyPkc) — Raw caption JSON not fetched
-- [ ] `yRhi5zWv9tU` | - | - | [தூங்கும்போதும் கண் மூடாதது எது? தர்மன் சொன்ன உண்மை! | Mahabharatham | Yaksha Prashnam 10 | Tamil](https://www.youtube.com/watch?v=yRhi5zWv9tU) — Raw caption JSON not fetched
-- [ ] `fhoCI0zVPM4` | - | - | [Ep 95 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 28 Shloka 1,2,3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=fhoCI0zVPM4) — Raw caption JSON not fetched
-- [ ] `RDZeuUvPaqQ` | - | - | [Ep 94 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 8 - 11 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=RDZeuUvPaqQ) — Raw caption JSON not fetched
-- [ ] `D6qQPUkJ-nI` | - | - | [Ep 93 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 4 - 7 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=D6qQPUkJ-nI) — Raw caption JSON not fetched
 - [ ] `EFTwub1xePk` | - | - | [அதிதி யார்? தர்மன் சொன்ன உண்மை! | Mahabharatham | Yaksha Prashnam 09 | Tamil Upanyasam](https://www.youtube.com/watch?v=EFTwub1xePk) — Raw caption JSON not fetched
 - [ ] `gZ08cKGGMlI` | - | - | [Ep 92 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 1,2,3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=gZ08cKGGMlI) — Raw caption JSON not fetched
 - [ ] `yXav7bE8Frc` | - | - | [Dushyanth Sridhar | 'Youngest Recipient' | Kartik Rajagopal Memorial Award from Sri U Ve VSK Swami](https://www.youtube.com/watch?v=yXav7bE8Frc) — Raw caption JSON not fetched

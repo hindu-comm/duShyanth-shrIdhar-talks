@@ -1,0 +1,61 @@
++++
+title = "Ep 169 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 59 Shloka 5 - 10 | Eng| Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=8NMT7-88zic)
+Duration: 18:02
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:03]] [music] [music] [music] [singing] Shad fort [music] as [music] [music] [singing] shatch. for [music] a great [singing] [music] shad. [[1:28]] [music] Fore! Foreign! Foreign! [music] [singing]
+
+[[1:48]] [singing] [music]
+
+[[1:57]] Monday [music] to all theas gopala buh Krishna chose this instrument probably I would say the luckiest of instruments for it had the fortune of tasting Krishna's adharam meanwhile the gopikas threes of reundam were extremely attracted infatuated to Krishna their attract attraction to Krishna and their attraction to the venuam of Krishna is what is discussed here
+
+[[2:54]] The one who is pervaded everywhere. The music that music strings that were coming from your venu from your instrument. It looked as if Mara that is kandara kama uh the god of love shungaram cupid he was striking arrows at their hearts. [[3:25]] So these kerum this entire uh multitude of the group of dames these beautiful gopicries they were extremely tormented with the shafts of cupid's arrows that were left from his mandalam so much so was that it was consumed by the birds and animals and they were also rendered ed motionless.
+
+[[3:56]] They did not move. Arvar says the cows and the calves that were busy grazing stock and they were just like this. Their ears did not move. Their body did not move. Their eyes did not wink. So that was that music was so strong you know shedding that love or probably spreading that love so much so that it would make even the rocks melt. That strong was that music and so beautiful.
+
+[[4:39]] Fore.
+
+[[4:58]] Those fingers that were moving softly over the holes of the Venu. Those feet that kept moving with a certain rhythm you know as they would tap. [[5:20]] So that tapping of their feet though this posture see Krishna was standing under the shade of this trees and these women were in their houses all they could do is dur though it was played some at a distance they could listen to the music just by listening though your music was heard but you were param you were not to be seen The gopikas immediately visualized in their mind your presence. See they heard the hearing was true but they couldn't see you because you were elsewhere but with that since they have seen you day
+
+[[6:03]] in and day out especially in the morning in the evening they could visualize your beautiful countenance with those curly hairdresses with the beautiful flute with that bent bodybang under the shade of a tree playing the flute. They could visualize all of this. Moo. Ao what? And they were into a state of ecstasy. So he says mumoo. So they were in that state of joy. Ao what a wonder. What a wonder how beautiful that sight looked.
+
+[[6:34]] Here is where the uh commentator in Balabodhani as well as in Bhaktaranjani uh deploys two verses. One is of Krishna that explains Krishna's beauty. Fore! Foreign! Foreign!
+
+[[7:06]] Similarly in Bhagavatam says.
+
+[[7:30]] So as they describe Krishna's beauty the women being attracted he continues says Those gopic indeed considered kari those the daloka absurus. So they are per ketcharis. So kcher because they all go in a higher altitude right they are able to go there. So they are all called as absurest or kerisam even the birds that fly the animals that roam around all of them and even the cows they all had an unrestricted dionam of your divine form. So your divine form was visible to all of them in that particular forest which had association of your feet because Krishna was walking.
+
+[[9:00]] So he says so that forest had association with your feet. The birds and the animals had a association with your form because they could see it. So so were the celestials the absurest dany this was very fortunate. So the gopikas threes indeed considered the greatness associated with absurre the animals the birds and all of them because they all had an association to Krishna they could all see Krishna
+
+[[9:46]] when am I going to drink when am I going to consume even once the nectar of his lips. So says left after the flute has consumed. See the fruit is the first recipient of that. Whatever is left after the flute is consumed. [[10:13]] The balance that comes after the Venu has tasted enough of those far-fetched illusion you know he says so that far-fetched vision enough of this note telling this again the gopikes who were overcome by affection love sama again and again they were in great distress just this by thinking see initially their minds went behind Krishna they could see the form of Krishna all that is there they wanted thearasa sham all of that is there but still they
+
+[[10:58]] were distress because that is what love
+
+[[11:23]] The one who controls all of us by your grace generated by Cupid the god of love again and again by this manner there was a certain manner in which uh the god of love acted bada vashah and those gopikas who were overcome by love for you that bonding of love so he says badha vashaha vashaha that is their state bada raa is love so Those women folk because of bad caught by love that to love towards you nobody else attained here this particular state a state of embarrassment of not knowing.
+
+[[12:19]] See they had crossed all that worldly realms of understanding and their association was only with Krishna. So true was their love.
+
+[[12:52]] Raa I told you raha means love raha when will that raaha come it comes it comes naturally to all human beings now don't ask if a lion is very uh has love on a goat in swaja Jati in the same jati in whichever jadi we are born to in the narati there will be a love that naturally comes to all of us same is the case within the animal community. [[13:23]] It comes naturally to all beings. Then second level he takes the means to mo from where there is no return.
+
+[[13:41]] It may come with great effort or it may not. So for example a lot of effort has to be put. So there is effort to get moka you take sharagati compared to bacti yoga is fairly simpler because you do unconditional surrender through the acharia to the feet of dyati. So it is fairly simpler. [[14:06]] So the effort or the way to mokam may come with great effort or may not come.
+
+[[14:11]] Love to all beings around you of the same jadi comes naturally. Two things he has said for the Gopic. Now we have been discussing Gopicas. Gopicas were infatuated. Gopic's kept looking to the path where Krishna has gone to the forest. Gopicas imagined the form of Krishna playing the fruit. Gopic had so much of love for Krishna. So we are seeing with respect to Gopic's. So he says but for Gopic both of these Love where attained together. What does it mean? See, generally it is said by great siddhantaris that if you have too much of love, there is no way to mo because you have attachment. When you have a detached life, you seem to detach
+
+[[15:00]] detach yourself from all material pleasures. You may not be interested in love. But for gopikas threes, they were they were extremely attached to Krishna. There was intense immense love towards Krishna. But at the same time mok p was very easy for them because the one who they love is the one who grants mokam. So it was combined. The two were combined in one. So they had the best of both worlds.
+
+[[15:29]] They were attained together. Thereby how fortunate are these gopic amongst the fortunate people. Imagine a group of fortunate and unfortunate people. You can point out and say this man is relatively fortunate. Imagine you make a list of all fortunate people in this world. Goikas will top them also. They are bagam bag. The fortunate of the fortunate people Krishna of Guruay. They were so fortunate. All that I'm asking is protect me. Take all these ailments from me says Batri.
+
+[[16:06]] Life is a learning. Everyday is a learning. So why stop? We are very happy to present Rama Parika RAP 2025. This is being organized by our trust disha. [music] It is an online examination. All that you have to do is to read the book Ramayan volume 1 that I've authored and [music] two register for the exam. It is happening on the 22nd of June 2025. [[16:32]] exciting prices [music] and the biggest prize is reading the Ramayana and answering the questions. Age no bar, geography, no bar. So why stop? Register [music] soon. Namaskar.
+
+[[16:57]] [music] Fore! [music]
+
+[[17:16]] [music] Foreign! Foreign!
+
+[[17:25]] [music] [music and singing]
+
+[[17:34]] N you're ner. [singing] Non Nion. [music] [singing] [music]

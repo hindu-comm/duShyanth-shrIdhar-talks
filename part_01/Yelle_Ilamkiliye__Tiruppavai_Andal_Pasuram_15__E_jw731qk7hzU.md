@@ -1,0 +1,113 @@
++++
+title = "Yelle Ilamkiliye | Tiruppavai Andal Pasuram 15 | English | Sri Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=jw731qk7hzU)
+Duration: 15:52
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:01]] elle iḷaṅkiḷiyē innum uṟaṅkutiyō silleṉṟu aḻaiyēlmin naṅkaimīr pōtarukinṉēṉ vallēṉ uṉ kaṭṭuraikaḷ paṇṭē un vāyaritum vallīrkaḷ nīṅkaḷē nāṉētāṉ āyiṭuka ollai nī pōtāy unakkenṉa vēruṭaiyai ellārum pōntārō pōntār pōntaṉṉikkōḷ vallāṉai koṉṟāṉai māṟṟārai māṟṟaḻikka vallāṉai māyanai pāṭēlōr empāvāy.
+
+[[0:28]] This pasuram has a unique feature attached to it. The commentator remarks that in the Naalayira Divya Prabandham, the compilation of 4000 pasurams of the Alvars, if Tiruppavai, which is a set of 30 pasurams, holds a lot of importance, this pasuram in Tiruppavai, which is the 15th pasuram, is the Tiruppavai of Tiruppavai. [[0:53]] Which means that this is the best of Tiruppavai. Why?
+
+[[0:57]] Let's see how the event flows. This is actually developed by Andal as a conversation between her and the lady inside. So she tells elle. So elle is like a sambodhana, a vilicchol. Elle, Andal calls the girl inside, elle. Then she corrects, oh, doesn't this sound a bit uh disrespectful? She tells iḷaṅkiḷiyē, you look like the young parrot because parrot as a bird has has the feature of repeating what the master says, whereas koyal, a cuckoo has the habit of singing on its own. The acharyas could be cuckoos, but we students should be like kilis, like parrots. So she calls her the one who parrots, one who repeats what the acharya tells. Elle iḷaṅkiḷiyē
+
+[[1:44]] innum uṟaṅkutiyō? Are you still sleeping? She asks. To that the girl replies, silleṉṟu aḻaiyēlmin. Don't come and irritate me the morning by using these words like kiliye, iḷaṅkiḷiyē. I am sleeping. silleṉṟu aḻaiyēlmin. Now the moment her the girl inside tells that she realizes that she shouldn't have hurt Andal and the other devotees.
+
+[[2:09]] நங்கைமீர் போதருகின்றேன் my dear friends who are blemishless and flawless well I'm coming. வல்லே உன் கட்டுரைகள் பண்டே உன் வாயரிதும். Now Andal tells we know what kind of debate or discussion you can do. You are unparalleled in speaking. Nobody can even match you. வல்லே உன் கட்டுரைகள் பண்டே உன் வாயரிதும்.
+
+[[2:38]] Now the girl inside tells வல்லீர்கள் நீங்களே. Do you say that I am the one who can cleverly know how to speak? You are the best ones in speaking. Don't blame on me. வல்லீர்கள் நீங்களே. Now Andal starts feeling if this is the way that I'm going to bring devotees into my fold, there's only going to be debate and fight.
+
+[[2:59]] Finally it has to stop somewhere. நானேதான் ஆயிடுக. நானேதான் ஆயிடுக means well Andal tells let's not debate whose mistake it is. It is my mistake only. Now this statement has a unique significance from Ramayana. It is called Bharata vakyam. [[3:21]] Because in Srimad Ramayana we come across this particular portion where Rama and Lakshmana along with Sita are on an exile in the forests.
+
+[[3:35]] Bharata and Shatrughna who come from Kekaya desha understand that it is Bharata's mother Kaikeyi who was the root cause. Bharata swoons and later develops some courage to bring Rama back. Shatrughna on the other hand to show the right place for Manthara, the hunchbacked woman who was a maidservant to Kaikeyi pulls her as she was adorned in jewelry when others were bereaving the absence of Dasharatha.
+
+[[4:12]] Raghuvadeva vanari, he pulls her to the court of Bharata and tells, Bharata, kill her. Let's guillotine her. She is the root cause. Bharata tells, she is not. Shatrughna, she is not. It is not her mistake. It is the mistake of somebody else. Shatrughna thinks, oh, if it's not her mistake, yes, even if she wanted to brainwash, why should Kaikeyi get brainwashed? It is your mother Kaikeyi's mistake, Shatrughna tells. Bharata tells, no, it's not my mother's mistake as well. Shatrughna again thinks and says, oh, if it's not your mother's mistake, it must be Dasharatha's mistake.
+
+[[4:53]] Because had he not listened to his wife Kaikeyi, who happens to be your mother, Rama will be in our kingdom now. We would have been very happy. Bharata tells, it is not my father's mistake, our father's mistake. If it's not our father's, oh, it must be Ram's mistake. Why should Rama listen to our father and go to the forest? It is his mistake. Bharata tells, it is not his mistake also. Shatrughna now laments.
+
+[[5:19]] You're telling it is not Manthara's mistake. It is you're telling that it's not Kaikeyi's mistake. You're telling it's not Dasharatha's mistake. You're telling it's not Rama's mistake. Then whose mistake is it? At that point in time, Bharata tells, had Bharata one person not been born, all this would have not happened. It is my mistake. This it is my mistake is beautifully brought by Andal, Naane thaan aayiduga.
+
+[[5:45]] So the commentator tells, Naane thaan aayiduga is Bharata vakyam. Ollai nee poydha podhaal unakkenna verudaiya ellaarum pondhaarO pondhaar pondhennikkol. Now as the debate stops, Andal tells, you're not believing me, you're disbelieving me. You're when I'm telling that all of them have already left, you're not believing me. Come, you can come outside and see the people who are going, you can count them yourselves.
+
+[[6:11]] Pontha ponth ennikkol. You know, why are we all going? We are going to sing praises of that one person who's able, whose valor is, who's full of knowledge, who's full of mercy. Vallaanai, konraanai, maatraarai maatrazhikka vallaanai, maayanai. Whom are we going to sing praises about? The one who has got atyashcharya leela cheshtitam. The one who can exhibit activities which are beyond our realm of understanding.
+
+[[6:43]] Vallaanai, konraanai, maatraarai maatrazhikka vallaanai, maayanai paadeelor embavaai. So we are going to sing praises of that one who is capable of controlling the all the different quarters of this world.
+
+[[7:02]] Thisaigalaiyum padaithavane, yaavarum vandhadi vananga
+
+[[7:09]] tells Kulasekharazhwar. So this pasuram which tells besides accepting those mistakes that you might have committed, even accept mistakes which you may have not committed for the welfare of your family, your society and your country seems very impossible to us. But this is a very strong moral which Andal tries to convey. I know as a person who has been speaking on Andal's Tiruppavai for at least over a decade, I find it so tough to even understand how to accept mistakes which I haven't committed.
+
+[[7:40]] Maybe I haven't reached that level at all. But this is how Andal, the mother goddess looks at things and this is how she feels which will bring peace and tranquility to any family, society or region. So this pasuram is the end of the 10 pasurams from pasuram 6 to 15. This is the last pasuram where she wakes up her friends, the Bhagavatottamas. So this is a Tiruppalli ezhuchi, a suprabhatam to the Bhagavatottamas Thondaradippodi Alvar's Tiruppalliezhuchi which was sung to the Lord, it is sung to the devotees here.
+
+[[8:13]] This is the last of the pasurams. This is the pasuram which is the essence of the entire Tiruppavai which is Tiruppavaiyil Tiruppavai idhu. And from now on Andal is going to reach the house of Lord Krishna who is now under the care of his parents Nandagopaala and Yashoda. Let's see whom she wakes up next in the 16th, 17th, 18th, 19th and 20th pasurams.
+
+[[8:38]] Namaskaram.
+
+[[9:05]] [crying]
+
+[[9:22]] Elle ilangiliye innam [singing] urangudiyo elle ilangiliye innam [singing] urangudiyo sillendrazhaimin nangaimir podharmin sillendrazhaimin [music] nangaimir podharmin vallai un katturaigal [music and singing] pandaiyum vayiradum vallai un katturaigal pandaiyum [music] வாயறிதும் வள்ளீர்களேகள நானேதான் ஆயிடுக வள்ளீர்களேகள நானேதான் ஆயிடுக வள்ளை நீ போதாய் உனக்கென்ன வேறுடை வள்ளை நீ போதாய் உனக்கென்ன வேறுடை எல்லாரும்
+
+[[10:52]] போதாரோ போதார் போதென்னிக்கொள் எல்லாரும் போதாரோ போதார் போதென்னிக்கொள் வல்லானை [singing] கொல்றானே மாற்றாரை மாற்றழிக்க வல்லானை மாயனை
+
+[[11:20]] [singing]
+
+[[11:20]] பாழேலோரெம்பாவாய் வல்லானை கொல்றானே மாற்றாரை மாற்றழிக்க [singing] வல்லானை மாயனை பாழேலோரெம்பாவாய் ஆ
+
+[[11:45]] [singing] [music]
+
+[[11:56]] That every generation will have to discuss Rama, read [music] Rama, enjoy Rama.
+
+[[12:01]] We have to live our life according to the ideals and the manner with which Lord Rama lived.
+
+[[12:06]] If people like Dushyant are around, it is not for a very small purpose. It's for a very big purpose.
+
+[[12:14]] It is all the more important that people like Dushyanth Sridhar write and retell the Ramayana and the Mahabharata.
+
+[[12:20]] He, in my view, comfortably saddles the world of the core and also the society. In that sense, he is capable of practicing the Vaisheshika Dharma as well as the Samanya Dharma.
+
+[[12:30]] Dushyanth's book is even though one of tens of thousands of books written on Ramayana is totally unique. It is absolutely a masterpiece.
+
+[[12:39]] Now I have to say, if you want to know Ramayana, learn about Ramayana, read Dushyanth Sridhar.
+
+[[12:46]] Character building, character formation, the very basis of our society, the service that he is doing through writing this book.
+
+[[12:56]] The Ramayana and Ramabhakti were a powerful and integral part of our childhood.
+
+[[13:01]] This Ramayanam will bring new perspective in the context of the 21st century.
+
+[[13:06]] I was just wondering did the Ramayanam choose Dushyanth or did Dushyanth [music] choose the Ramayanam?
+
+[[13:15]] Single-handedly, you, the Rishi, are bringing back Sanatana Dharma to all of us.
+
+[[13:21]] This is a great gift that he has given [music] the next generation. Dushyanth जी has brought the feelings of Rama so beautifully.
+
+[[13:29]] Since we know Dushyanth Sridhar's thinking, we know his mind. It's going to be an absolute elai oota. It will be on madhuve mane oota. Ha, Kalyana samayal saadham. It's going to be that kind of a version.
+
+[[13:40]] Dushyanth Sridhar [music] जी's reels started coming up and I started hearing my father's voice and Vedas and scriptures and prayers.
+
+[[13:49]] His first volume of Ramayana has become a national bestseller. This second volume continues that substantial endeavor.
+
+[[13:57]] This wonderful edition of Ramayan 2 brings about amazing anecdotes from Ramayana along with the perspectives of the Acharyas.
+
+[[14:08]] I need not light a candle to show the sun. This book is the sun himself.
+
+[[14:14]] Ramayanam gives us many things.
+
+[[14:17]] அதிலிருந்து கற்றுக்கொள்ள வேண்டிய பாடங்கள் ஏராளம் ஏராளம் ஏராளம் தாராளம் தாராளம் தாராளம்.
+
+[[14:23]] அவர் வந்து மாஸ்டர் ஆஃப் ராமாயணா.
+
+[[14:26]] என்ன ஞானம், எப்படி பெத்தாங்களோ, எப்படி பண்ணாங்களோ என்னவோ, போன ஜென்மத்தோட கண்டினியூட்டி மிஸ் ஆனது அப்படியே மிச்சதுக்காக கொடுத்திருக்காங்க. இது வந்து இந்த ஜென்மத்துல படிச்சு வந்து கட்டாயமா சாத்தியம் இல்ல.
+
+[[14:35]] You have had the energy, the wisdom, the skill to recreate Ramayan in a way that, you know, that future generations can read it.
+
+[[14:44]] I will place an order for at least a 1000 copies of this volume to ensure that it it just gets passed on.
+
+[[14:52]] People like Shri Dushyanth Sridhar ji, who actually reaches out to people, his book is simply superb. For that alone, I think Shri Rama [music] has sent him.
+
+[[15:03]] Rama, cricketing parlanceல பாத்தோம்னா, was a superb captain. He forms a winning combination. That is great captaincy and they play as a team.
+
+[[15:13]] ஜெய ஜெய மகாவீர மகாதீர [music] தௌரேய தேவாசுர [applause] சமர சமய சமுதித நிகில நிர்ஜர [cheering] நிர்ஜாரித நீலவதிக [applause] மஹாத்ய தசவதன தமித தைவத பரிஷதப்யர்தித தாசரதி பாவ தினகர [applause] குல கமல திவாகர திவிஷததிபதி ரண சகசரண சதுரதசரத சரவண விமோசன கோசல சுதா குமார பாவ கஞ்சுக்கித காரணாகார

@@ -1,0 +1,43 @@
++++
+title = "Ep 273 Yuddha Kandam | Rama pervades the hearts of his devotees & reaches out to them. Hence Vāyu?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=hHffmBrqPPc)
+Duration: 14:36
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:27]] Madhuram, Madhurakaram. More killra My daddy said you ma I
+
+[[1:47]] said when we began the series of Ramayana for our own Ramai temple. I was not at all aware that I will be discussing the essence of Rahanama from Vishnu Sasra. I thought I will be covering some parts of uttandom entiredish sund it begins with rajan we'll end up with this is what I thought butam is so much so that it somehow found its way through vishno sahasanam in this series where I am fortunate enough and so are all of you so you're all fortunate enough to listen to the greatest of Vishnu Sahasarama and especially the involvement of Rammanama through Vishnu Sahasarama in all these names that we have discussed from
+
+[[3:04]] We have discussed these namas. What are the next two namas? And the next nama is what does mean? By oraki means to parate. It seems he has filled our hearts with love because of love. But how has he filled in whom has he filled? The commentator says those of them who meditate upon him in material oftraish etc. He gives a list of people in whose heart he has he has pervaded through love. First let's deal with one one. So he talks about the hearts of those who have meditated upon him even if they are younger. Let's take Lakshman. Let's take Bharata. Let's take Chhatrua. They were all young younger compared to Rama. But he filled their hearts. He did not cause
+
+[[4:17]] a disparity. I render to you respect me. No, that respect automatically came because of the love that had filled their hearts. So Lakshana and are standing outstanding examples of being the recipients of Brahma's love. Let's take old peopleisha jabali kashapa mara they were all bahharish extremely venerate baharishis who had austerities and penance and capacia on their side just because they were entered to him raha did not refrain from reaching out to them he had filled their hearts so be younger or older by age did not matter to him at all. In fact, there is a vatam in that Rama was he qualified enough to become the higher apparent or not. The
+
+[[5:19]] Yeah. Ka says in the interval time whenever he had time Brahma would go and keep his head on the lap of an elderly person and always be the recipient of their grace and love. He used to listen to great anecdotes and great stories of moral from them. Even when Vishuvitra had come, Vishuavra gave different kinds of stories and different perspectives. Rama listened to them patiently. He fills the hearts of the elderly people through his demeanor. He fills the hearts of his younger ones through his love. Next.
+
+[[6:08]] So if you uh look at the one seeing him as a leader. So uh Guha beat it Guha Vibhana they always saw him as a leader. So much so that Raha also made him a leader. Then Guha said I'm after all a tribal. Raha said no you are the leader of the tribals. Nishadana. Then Vishana came and said I'm after all a raasad. Don't worry for you adhering to you shall be ruling Lanka.
+
+[[6:43]] So next he says came to be enemies. He filled their hearts with absolute love. See remember when Wii was shot with an arrow, Wii did make some initial accusations on Brahma. [[7:10]] He said, "How dare you could kill Awanara who not even concerned about how your Patri Sitha was abducted or not? Just because you are not able to spot Sitha, just because you have not been able to punish the person who brought this state to Sitha, you have found me and you have killed me. So he throws out all of questions on Rama. But Rama answers them patiently, pointing out the mistakes on Wii's side and why he was eligible for this treatment by Rama.
+
+[[7:41]] Finally Vani agrees fire Rama I have got this enlightenment from you this deed I could have had I got it a few days back I would have also relished your past times Rama so even to au he deals that way let us take purandasa one of the famed composers in the Canada language he says don't say I'm not found yama anyway So he says is the
+
+[[8:27]] uh to that person who stuck to dharma and believed in Rama, Rama was the friend. So he was a friend to Virisha. To the one who walked on the path of adharma namely Ramana, he became the shatru. The same Rama can become a mitra or a shatru.
+
+[[8:56]] So as he speaks about each and every treatment given by Krishna, the composer says Rama is the mitra, raha is the shu. If Hanuan comes with love, that van is treated with love. If vani comes with hate, Rama gives him the treatment that is required for him. If ashas called Vidishna comes with dharma, Rama grants him the bones. If ashas called Rahana doesn't have a character, Rava punishes him. So he is not at all judgmental. He does not discriminate. He discriminates based only on the nature of a person. So here the commentator says the one who has filled the hearts of those people who have treated Raa as elder to them, younger to them,
+
+[[9:49]] leader, subservient to them, as a friend to them, as a shatu to them. All of that he is handled with love. Hence he is called. Next dharma is so the one who goes and graces and blesses his devotees by going to their own place. Remember very carefully shabi did not send a message to Rama. Rama please come home. This is my address. [[10:23]] This is main road. This is the cross street. This is the dead end house. Come to my house. I will cook this and keep for you. No.
+
+[[10:30]] Braha himself went. There are two ways of dealing with this. People who are aristocrats, who are chhatrias, we may have to go to their house. They will not come to our house. But Rama is not like that. He's a heating creeper. He's a bishiading ger. But he will not wait for people to come to him. He will go to their house and bless. Like how vu goes.
+
+[[10:56]] See when wind blows will it say to your house I will not come only to that opposite person's house I will go. No war doesn't discriminate. So does Rama also not discriminate. He goes to the house of paratwaja a great brahana. He goes to the house of shabari who was at praanhutas. So she was in that community of shabara community in the forest. He goes to his her house. He goes to the house of bharatwaja. It doesn't matter whether he's a brahana or a sudra a chhatria or a visha. Whoever offers devotion brahma goes there like how air pervades everywhere. That is why says how shabari felt when Rama came. See shabari was not in her young
+
+[[11:48]] age. She was a very elderly woman. She had waited to be hospitable to Rama because of her acharia mad rishi's command. She was waiting for that moment when Rama would come. Rama came accepted the fruits what she gave and as he accepted he also gave dasham to shabari. So shabari was waiting for that opportunity when she will get to see Raha. So Tavaraj Swami one of the composers in the classical karnatic south Indian tradition in the beautiful language Telu describes how shabari felt even one of the commentators to the nada prabandhham had compiled the entire raaya in the Tamil language he says shabari so shabari did not dispatch these fruits to Rama to Aayodla Rama
+
+[[12:41]] himself came to shabari's cottage except accepted her hospitality and accepted those fruits in return. So this incident of shabariat when he went to batwaja's asham simply described the accessibility with which rahama is able to reach out to his devotees like the air which doesn't discriminate and flows through all places like the air that doesn't discriminate and reach out to all classes of people so does rama ugly and bless all his devotees hence he is called vayu diata he pervades the hearts of his devotees whoever be it through love. He reaches out to the houses of devotees whoever be they through his sheer grace. Hence he's called viakaha.
+
+[[13:30]] Hence he's called vayu. Such beautiful namas bring the essence of raayana to our doorstep. While it has come to our doorstep will these namas end? No. A few more llamas Bhishma and Vasa attribute to Rama and Ramayana. More in the next episode. Dear Rastika reader, I'm happy to be authoring a two-part book on the Ramayana in English. The first part is slated for release in the year 2024.
+
+[[14:05]] The book aims to recreate and retell the Ramayana of Walmiki conforming to the ancient commentaries and other allied literature. To receive notifications of the book release, kindly register with www.shikadaya.org/books. Namaskarum.

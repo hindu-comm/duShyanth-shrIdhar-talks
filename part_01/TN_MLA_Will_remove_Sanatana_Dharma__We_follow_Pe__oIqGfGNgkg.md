@@ -1,0 +1,33 @@
++++
+title = "TN MLA, 'Will remove Sanatana Dharma. We follow Periyar & Ambedkar' @cnnnews18 @RepublicWorld"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=_oIqGfGNgkg)
+Duration: 6:46
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] four or five reasons. Namaskaram Rahul and Namaskaram to all my fellow panelists. I heard them all very patiently. Just very quick references.
+
+[[0:23]] At least 200 plus references in all the Hindu texts. Whenever it says speak the truth, Satyam vada, speak the truth, it will say this is the eternal truth. Yesha Dharma Sanatana. Respect your mother, this is the eternal truth. So, eternal truth translates to Sanatana Dharma. As simple as that. Now, before I get into all of this, today the person who represents TVK, who said these statements, that we adhere to the teachings of Periyar and Ambedkar. I'll tell you what Periyar said. Tamil is an uncivilized language. Kamban, the one who wrote the Kamba Ramayanam, Ramayanam in Tamil, is a fraud. Thirukkural, which is a compendium of 1,332
+
+[[1:05]] couplets for living, is like feces in the food plate. This is what Periyar said. So, this Muslim representative of TVK, he says we follow Periyar. Point number one. Point number two, he says we follow Ambedkar. He's a Muslim. He has not read what references Ambedkar has had of Islam. He says Islam is a closed corporation. Whether he agrees to that or not, another question. Ambedkar followed Buddhism. What does Buddhism say? Sacca ve amata vaca dhammo sanantano. In the Pali text, the oldest of all called Tripitaka, Buddhism says speak the truth, this is Sanatana Dharma. So, Buddhism says Sanatana Dharma. Ambedkar followed Buddhism, and
+
+[[1:47]] this person says we eradicate Sanatana Dharma, but follow Ambedkar. Then he says we will follow Periyar because this is what we like. But Periyar said Tamil is an uncivilized language. So, my simple question to the political analyst here James Martin is, if you believe that there is caste discrimination, inequality, which should be abolished. Fine, valid point. Now, there should be no discrimination based on gender as well. Since you are from the Christianity religion, since Joseph Vijay is also from Christianity, can you tell me that a woman not being made a pope is a discrimination or not, or should a woman be made a pope? As simple
+
+[[2:23]] as that. First question. And last of all, last of all, just one more point, Rahul, I'll be done. See, if Udhayanidhi Stalin makes an obnoxious remark, TVK cannot be responsible. But if TVK MLA has made, so you should have had some action on him. He's no normal TVK worker, he's an MLA. You should have a statement coming from the TVK headquarters stating that you cannot make comments. And the irony is, Rahul, this person who has made such remarks from the TVK represents Madurai, if I'm right. Madurai is the place of Meenakshi Temple. Madurai is the place of Kallazhagar. Madurai is the place of Koodalazhagar. Madurai is the place where Tamil was worshipped. And it is
+
+[[3:02]] that place where he worships, says I follow Periyar. Periyar said Tamil is uncivilized. I can't understand this world of hypocrisy. This is all I can say. Well, beautifully Uh Namaskaram to the panel of Republic and to my panelists and to all the viewers who've been listening patiently. Uh just a few points.
+
+[[3:36]] There are over 200 references in the Hindu scriptures which state, you speak the truth. Satyam vada, speak the truth. This is Sanatana Dharma. This is the eternal truth. So, whenever it says Matru devo bhava, treat your mother as God, it is Sanatana Dharma. So, all these references speak about eternal values. See the irony is Niranjan, the representative of TVK who represents if I'm wrong, please correct me. He represents Madurai. Madurai is the place where Tamil as a language, one of the world's oldest, very beautiful languages was formed and nourished and nurtured. He represents Madurai and he says today in a statement, I follow the teachings of
+
+[[4:14]] Periyar. What did Periyar say? Tamil is an uncivilized language. A person who represents Madurai where Tamil was formed says I follow Periyar. Where Periyar said Tamil is uncivilized. Point number one. He says I follow Ambedkar. What did Ambedkar follow? Ambedkar followed Buddhism. What does Buddhism say? Saccheve amata vacca asadhammo sanantano. In the text of Pali in Tripitaka it says truth is the eternal value. This is Sanatana Dharma. So Buddhism says speaking the truth is Sanatana Dharma and Ambedkar followed Buddhism and this person says I follow Ambedkar and says that Sanatana Dharma should be abolished. And last of all, hasn't he read the critical remarks of
+
+[[4:55]] Ambedkar on Islam? So my only point is Niranjan, if TVK wants to take up to good governance, it should always remove all these foul mouths and all these people who speak against it. You can see Udhayanidhi's talent speaks, TVK may not be responsible. But if a TVK representative speaks, that who a people's representative speaks, it's high time that the party takes this into cognizance. And they say that you cannot speak against any other religion like this. If there have to be reforms, let it come from that religion. But you are a representative who's meant to do other jobs. But I'm sure the way they play should not be that they give a lot of
+
+[[5:32]] disappointment to the people who have elected them with a very, very good percentage of vote share. I just hope and pray that they don't follow the path taken by Udhayanidhi Stalin. This is all I can say. You know, Dushyant, very quickly Niranjan, I was just hearing to Harish. As such my only advice or probably suggestion to Republic TV news if a person keeps shouting and playing hooliganism and rowdyism, I think you should get done away with that person.
+
+[[5:55]] That is one. Second point is See, there's a very famous statement of Periyar who said if you see a snake and a Brahmin, don't kill the snake. Kill the Brahmin. And the third of all, in October 24th, 2002, Karunanidhi said Hindus are thieves. This is recorded in all the media channels. So, Hindus are thieves, Brahmins should be killed, and the janeyu should be cut, Rama should be given a chappal mala, books of Thiruvalluvar and Kambar are nothing but feces on the foot plate. Everything nasty in the world has been said about Hinduism. And these people come over and Harish Mohammed has the audacity to come to a channel and try to defend a
+
+[[6:36]] statement which is abusing Hinduism. This speaks of the level and the sheer tolerance that the Hindus have. This is all I can say. Yeah, I can't even

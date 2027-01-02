@@ -1,0 +1,47 @@
++++
+title = "Ep 149 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 49 Shloka 1 - 5 | Eng | Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=9YURVMdh-SA)
+Duration: 17:14
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:28]] Shad fort
+
+[[0:56]] as shatch. for a great shad. [[1:37]] Fore! Foreign! Foreign! [[2:09]] Namaskar to all the astikas in Krishna avatar. The ulabanum is something that captivated our hearts. But what happened to goam after that? This is what is told in dashakam number 49.
+
+[[2:45]] The gopas who were not aware of your vihamrishna you are saksha paramatma but they didn't know of this so they were ignorant of your glory prahava they didn't know they had no knowledge of it for that very reason. For that very reason they were suspecting on what tarpadikam those two trees which have been there for generations, centuries, they fell. So from that event and attached to that are other events. For example, they were able to recollect how a lady who had come to feed Krishna turned up to be a raasi called Tutana.
+
+[[3:30]] An insensient martr such as a shakatam a cart which was placed next to him turned into a turned into pieces of many of which in smitherins they were not some of which were not even spotted what happened to the rest people didn't know on the other hand is a toodoro called trinavarta who came who became so weak all of a sudden dropped Krishna and went then came the two trees and those two trees fell with one incident after the other and that two the pinnacle was the falling of the two trees. So he says with this and others for no reason they thought there is no reason why did the two trees fall is it some cyclone hurricane thunder nothing they fell on their own how can
+
+[[4:16]] this happen a lady who has to give milk who has to feed how did she develop this habit of killing children why did she have to come kill only Krishna all these questions were coming in their mindset reason there is No reason in this particular hamlet called as they were treated all this was treated as an ill woman. It was not treated well. So the nimas and the shakunas were not good. All this was seen. So they all decided they all came as a group together and said we have to move somewhere else. So they all decided this is not the place goam is not the place for us to stay. Just imagine one entire village doing all this for the sake of Krishna. See have you ever heard
+
+[[5:14]] of an entire village moving for the sake of one person. See they may say there is no water. All of them will suffer from water shortage. Because there is no water they will move to another village. They will find that the ruling monarch is not being very kind. He is being very unkind. Levies many taxes, high taxes from the people of that village. So all the people will feel the pinch and they will all leave. They will suddenly find there is forest fire in this entire region. It is not safe for all of us to live. So they will move. So they will see a collective reason. But what is a collective reason? One boy is being affected. The two trees fell in his
+
+[[5:49]] house, not anybody else's house. The lady who had come to kill had come to kill him, not anybody else. So in that case but they all decided that this is not a place because they loved Krishna so much. So they decided that we will not stay here. We will go to another place.
+
+[[6:25]] Upandha amongst them was a leading gopa called. This go that leading gopa prayer certainly due to your prompting alone looks at Krishna of guru and says it is because of your prompting alone that he did this. Certainly due to your own prompting alone to the best of here soandha came forward and said see we all have the same concerns we are worried about Krishna and his safety we don't know why all this took place with Krishna so he suggest west of this place from the place goam where we are staying west of this vati is a splendid forest First bindavan it is called by the name bindavanam. Again in Bengali and the allied languages of the east of India
+
+[[7:30]] the axara the letter va doesn't exist. So va will be replaced with b. Chakraarti chakrai vidya vidya vangades bangladesh. So Vindavanam. So this binda shabdam is not used in praams. It isam in samskrum is a type of a thorn. [[8:00]] So it is called nari m in tamil. So says so initially it was a thorn but as you keep walking over thornlike structures or probably not exactly that which will prick and cause blood to come not very soft but as we keep trotting on it walking over it even such hard structures become soft over a period of time. So it is called vindavanam because some people assume the original name itself is bindavan. They will put the
+
+[[8:39]] word binda as tullesi and then they'll say this tulasi tulasi grew there because when Krishna goes there'll be tulasi but bindavan is called for this reason. So they all went to this place under advice to a place called as bindavan.
+
+[[9:10]] Those gopas led by Nanda Gopa that very moment in great delight. So they all stopped the other activities. So they said for Krishna we will do they stopped all other activities. So they left this place called Bokulam. was called by the name Brhad Vanam to another place suggested by Upan called Vindavanam. So they left Brihadwanam to Vindaw means huge. It was a big placehul to Vindavan. So they left and they had to go to a they left this place in such a way. So they they all lock stock and barrel they left this place right. So how did this place look? It looked like giam gausam is a cow pen you know where cows are generally read they are kept.
+
+[[10:10]] So then this place was left the remains the dung and all that was placed. So it was left as a place having a deserted look. says three, right? They all started following the cart where in that particular cart you were seated with your mother Yeshoda. So that cart was carrying Yeshoda and you people follow started following that particular card. How did they engage themselves on the way says Having drunk, having enjoyed, having relation. What did they What did they enjoy?
+
+[[11:21]] means the hoof. The cows and the cows have hoof, right? So they will keep that hoof. So that will give a sound. Chuck chuck chuck. So there is a sound of the hoof. So these are the cows that are giving that soundi. So that there is always uh the people who are carrying those rods with those bells attached. So as they walk ching ching ching ching that sound keeps coming with the hooves ano then there is the moving of the carts because the carts have to move the wheels keep moving there is a sound the wheels sound the bells attached to the rods which the gopas are carrying then the sound of the hooves. So all these sounds coming in different intervals.
+
+[[12:08]] Imagine like it's like a symphony all of them coming together that that sound. Soakarani see the the little boy and the other boys as they were talking that rattle um uh that sound of that little boys. Now you'll have to couple that with that I told you right it's a symphony so there is a card sound there is a bell sound and then there is the sound of the h and now the sound of the boys then see it's a very beautiful thing so he says with this sound coming all this coming as a symphony people were so much engrossed and engaged that they didn't realize that they were walking a distance from gulam to vavanam because of the gopikas. So the gopikas
+
+[[13:07]] didn't feel the pain at all because there was so much of nice symphony that sound of Krishna his friends talking together that was coming. So this is how it is. So when you have problems in our lives when we have problems in our lives when we listen to Krishna we are so engrossed in it we will not even realize the pain of that. [[13:44]] you rejoiced. On seeing that you have a vast expanse of the kundre and flowering creepers like the jasmine. So with jasmine coming from all sides uh then the kund trees now it looked see you'll have to imagine the green trees their leaves falling jasmine falling on the ground.
+
+[[14:15]] So how will it look? If you keep the green as the base then the jasmine will appear like the fresh stars. Now if you keep the white jasmine as the base and then the green leaves on the top then it will look like emeralds. So he says so on one angle when the jasmine appear at the top it gives a view. On the other hand, when the green leaves appear at the top, it gives you a view of the emeralds shad lakshmia with richness and lust that lust green that is attached everywhere. You know it looks so rich it the flora and the fauna of vundabanamatri and of course vanta and yadavabayam go on to keep on describing what beauty they were able to see.
+
+[[15:08]] Shadra there was only prosperity all around in this prosperous region of Reindavanu. What happened next? All that in the next episode. Life is a learning. Every day is a learning. So why stop? We are very happy to present Rama Parika RAP 2025. This is being organized by our trust disha. It is an online examination. All that you have to do is to read the book Rama volume 1 that I've authored and two register for the exam. It is happening on the 22nd of June 2025. Exciting prices and the biggest prize is reading the Ramayana and answering the questions. Age no bar, geography no bar.
+
+[[15:52]] So why stop? Register soon. Namaskar. [[16:28]] Kalana root.
+
+[[16:47]] Come you're n you're n you're n you're n you're n you're n you're n You're not iron not

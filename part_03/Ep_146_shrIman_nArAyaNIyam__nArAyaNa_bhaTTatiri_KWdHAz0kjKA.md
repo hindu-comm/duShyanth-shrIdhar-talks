@@ -1,0 +1,39 @@
++++
+title = "Ep 146 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 47 Shloka 6 - 10 | Eng| Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=KWdHAz0kjKA)
+Duration: 17:20
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] Sandra Shad Fore! Foreign! Foreign! [[1:11]] for dwand. Sure. [[1:55]] Sasha Shab Sing singer Janana Namaskar to all the astikas. [[2:25]] Krishna who was extremely angry at what Yeshoda had done giving while she was feeding him with her milk. She left him halfway and went inside the kitchen to reduce the fire to take the fuel out of the uh blazing fire to stop the milk from further boiling. How dare she leave Krishna alone? Krishna got extremely angry. So he said, "I will teach you a lesson where the son teaches the mother a lesson." So he took hold of a churning rod and broke the pot of curds and butter. And he was lying amidst it and
+
+[[3:03]] then went and sat on a motor with the crevice that was filled with butter giving away to a cat. The mother was extremely angry. What did she do? This is where Butri takes us. [[3:32]] for that whose place was flared up with anger quickly catching hold of you. So she held you was who was extremely flared up with anger. [[3:58]] Roshi who whose lotus like see there are two things here now Roshi Roshi Yeshoda's face was filled with anger whereas this boy that is Krishna's face was held with fear she was not really angry she's a mother she has to correct her son so she's making up an emotion that is looking like anger this man is the one whom the entire universe
+
+[[4:28]] is worried and afraid about and he is having fear. No, he is also putting up a face of fear be the bhavana on which face is he putting up that fearful uh look where it is like a beautiful lotus. So now to correct her son who had committed a mistake she is a mother right? So immediately she took a rope. [[4:57]] She took a rope and she wanted to teach the son a lesson. What will she do with the rope?
+
+[[5:06]] So to bind Krishna in order to tie him she took up that rope in the presence of her companions. Imagine there are other friends of her goast who are looking very sadly at Krishna. They couldn't take Krishna you know with that fear with a fear on his face all that they couldn't take so they were looking intently at Krishna and the companions while they were looking Yeshoda wanted to teach her son a lesson so I Oh Lord, the one whom alone virtuous people wish to have as a great friend.
+
+[[6:15]] that wishing to bind him that is you. So you having joined together many lengths of rope. So there were small ropes. All these were tied together. She didn't have one big strand of rope. So she got the little ones and then she tied tying them up. [[6:46]] So found all of them in the entire length. So by tying the small ones a long rope was formed in order to tie him up saw the entire rope. So two angulas in length were always in reduction short because when she had to tie him up with this she'll find two angulas always less. So there are different measurements given for angula for now you assume it's a unit of measurement though angul two angulas of
+
+[[7:24]] length were always seen in shortage. So she was worried how will I even tie up my son because I am interested in correcting him. to correct I need to tie up but I'm not able to accomplish because there is always a shortage that is when Hey, you are able to eradicate our sorrows. Please after having observed her his old mother that body which was you know exhausted with full of sweat that body full of sweat. So her her companions were smiling at her. Oh yes, what is this? So it was not as if they were taunting her but it was a moment of you know poking fun at her. See you want to tie up your son finally and you're not able to accomplish this simple task. So they all
+
+[[8:45]] had a smile on their face. Children will never like beat the daughter or the son. They would never ever like their parents to be ridiculed by others poking fun at them. That is when Though possessed of body eternally free from bondage, absolutely free from bondage did permit the act of binding itself out of compassion. What a wonder. [[9:23]] What a wonder. Out of compassion.
+
+[[9:26]] You just wanted to um uh tell the others that I will never let my mother down. So what you did? Mother are you finding it tough to tie me up? So I will tie it myself. This is one version. Second, you made it conducive and possible enough for Yeshoda to tie you. So there are two versions. Yeshoda only accomplished the task. So Bhagavan made it conducive for her to tie him up. one or finally the second version is where he said I will tie myself up. Whether he makes himself conducive for her to tie him up or whether he ties him up, it just shows his accessibility. Sosium that saw Saul to always move to with his devotees in this case his very own mother is that
+
+[[10:18]] exquisite quality of Bhagavan called as those are those attributes that make him very accessible to his devotees.
+
+[[10:49]] Oh naughty one. Here says now who says this? But says this is what Yeshoda told her son. So she says stay here for some time my dear son if you move from this place. So says this lady is trying to command stay here to the motor. [[11:28]] So saying she returned to her house. You remained there eating that butter. You never stopped. So what where was that butter found? In that particular cavity of that particular m there was some hidden butter. So Krishna was consuming that he was tied. Yeshoda scolded and went inside. Yet he continued what he had to always keep doing. He was consuming that butter.
+
+[[12:24]] Hey, hey, hey Swami. Hey, omnisient omnipresent. If you are easily attainable to those who are free from bonds of desire, How you were bound by her. See the beauty is how you were bound by her. You were bound by her. Now the beauty is to reach Bhagavan. People say you should not you should be brift of pasham desires. Then only you can reach Bhagavan. But here she attained him with pasham sasha with the rope. See para here just doesn't mean desire even the rope. So with the rope she was able to attain you. She was able to tie you up.
+
+[[13:16]] The other way is with loads of desire she was able to achieve you. Because vanta says you should not have any attachment. There should be detachment no desire. On the other side she attained thereby she was praised by the das. [[13:44]] Foreign speech. Foreign speech. Foreign speech. [[14:16]] So here the composer says how fortunate is she to tie her son up thereby the das also praised her. Hey vat Hey Krishna of Guruayu. You let your mother tie you up with ropes. When you say to others that you should be bereft of any desires, you let a lady with the pamsa tie you up. You do something which cannot be thought even by the rarest of the rare of the rishies. When you
+
+[[14:50]] achieve such impossible tasks, is it tough for you Krishna to remove my ailment? So he says remove my disease please remove my disease says in this particular dashakam but will Krishna stay quiet will he do some movements and do another bala over this all that in the next episode life is a learning Everyday is a learning. So why stop? We are very happy to present Rama Parika RAP 2025. This is being organized by our trust disha. It is an online examination. All that you have to do is to read the book Ramayan volume 1 that I have authored and two register for the exam. It is happening on the 22nd of June 2025. exciting prices and the biggest prize is reading
+
+[[15:54]] the Ramayana and answering the questions. Age no bar, geography, no bar. So why stop? Register soon. Namaskar. [[16:33]] Fore! Foreign! Foreign!
+
+[[16:51]] Namaste. N you're n you're n you're n you're n you're n you're n you're n you're n

@@ -1,0 +1,48 @@
++++
+title = "Ep 287 Yuddha Kandam | Four shlokas of Gayatri Mantra - पू, चो, द, यात् | Ramayana"
+unicode_script = "devanagari"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=YX3H-kgN9WM)
+Duration: 16:50
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:27]] Madhuram, Madhurakaram. More killra My daddy said you ma I saidri Mahamantum is a very revered mantra in Sanatana Dharma also known as Hinduism. Though there is a guyatri for every data there is a Vishnu gayatri Lakshmi guyatri hanumat guyatri guruna gayatri the surya gayatri the one that invokes the blessings of surya deva thereby hisami called as narayhanna the paramatma is called surya gayatri or sanit has 24 letters begins so we have 24 letters all these 24 letters have encoded in the shlokas of the Ramayana by Walmiki. The last four shlokas have one shloka from the yudhaand and the three shlokas are from the uttarakand.
+
+[[2:34]] Sitha who draped herself in the silks sari and with beautiful ornaments reached the amphitheater. Now we talk called the amphitheater where people assemble right. So while she gathered while they had all gathered their sitha reach in the palenquay Brahma said let her come and walked let her prove her chastity by walking on the fire. That is when she puts her palms together because the only person whom she knew besides Rama was Lakshana to light the fire up so that she can walk into the fire. So she invokes the blessings of Agniata the va by saying so this is the 20,000 1 verse 2000 1.
+
+[[3:41]] She went close to the fire and she put her palms together. Then she said,
+
+[[4:03]] So she requested to speak the truth to spare the truth to the people. So this is the 21st verse. Now Agni Devata later came and informed why this agni parika should happen will be discussed in the forthcoming episodes. Adgiata came and said that her path is causing bruises in Mi Rama. She is the Devata of purity and Rama accept Sitha and then Sitha and Rama the take journey back to Aayodha because the 14th year was getting over.
+
+[[4:41]] Rama dispatched Hanuman in order to save Bata from falling into the blazing fire. Bra and sitha go then we have many many suras in the uttarandum that describe the past wi's past raana's past and what incidents happened after the pabishakam so while describing such incidents walniki describes the flashback of raana raat who deemed himself self very fit, very strong was once going flying by Himalaya Kirash Pradesh. That is when Nandi stopped him and said now there is an aantam between Mahadeva Shiva and Parvati do not go this side. But Rahana thought who is this Shiva or Parvati to stop me? They want aantam right I mean give them a better
+
+[[5:50]] aantam and he wanted to disturb the parvatam of kailasha. So he goes and with all his arms he tries to move and cause tremors in the kilasha parvata while he does so. Parvati who was seated next to Shiva was caught by the tremor and in that fit of fear she embraces Shiva. So Rahana has disturbed the Parvatam because of the tremor caused Parvati is embracing Shiva and here is born the 22nd schlokum at that juncture.
+
+[[6:46]] Mahishwam. So she embraced Shiva. Shiva thought it is a good opportunity but he tried to press his toe down thereby causing the pressure and Rahana couldn't move. Then he realized that he shouldn't be playing his arrogant tricks with Mahadeva. Sought his blessings. Sent that I'm always a devotey you devotey to you and he left that place. As he left this place, Wiki further describes Rahana's relationship with Wii. Initially Rahana would go house after house raja after raja summoning people for a duel with him to say that I am more powerful. When Wali was performing sanhyaandhanam in the seas he disturbed Wii and Wii said I will be able to come on a dwell with you
+
+[[7:46]] after myandraan did not agree. So Wii kept Rahana in between the crevice of his armpit, flew to the eastern sea, gave an argam, flew to the southern sea, gave an argam, flew to the western sea, gave a naram and finally dropped Rahana down. Then he asked, "Are you ready for a dual Rahana?" Rahana knew the proess of Wali. [[8:10]] Now he said, "No, no, I just came to talk to you. You think I've come to fight with you?" "No, Wally, I know about your power. See from today onwards look at Raana's characterless statement.
+
+[[8:22]] He says, My dear wif know from today I have come to strike a chord of friendship with you. Da puta puram rash from today onwards. Whatever rajim I own it is also equally owned by you. You also have a fair share in it. At the same time whatever riches I have is yours. [[9:02]] Whatever rajam I have is yours. Whatever riches I have is yours. But he doesn't stop there. He says dautra my wives are your wives.
+
+[[9:13]] So this kind of a characterless imprudent statement by Rahana told to Wali is invoked in this utraandom which is the 22nd thou 22nd,000 22,000 first verse 22001
+
+[[9:44]] after describing the flashback the past of Rahana there are many incidents further in Uttarakandam like the banishment of Sitha Sitha seeking asylum at Val Walmiki's eat while she was pregnant and during her the digestation she's staying in Balmiki's asham and meanwhile Madhu's son called as a lavana troubling people in the Madhuana region Raanad sending Shhatru Ghana for the annihilation of Lana Surura um the victorious Shatru Ghana marching to Wanmiki Ashwam oblivious of the fact that the pregnant Sitha is still in that ashram That night when was there the greatest of the devotees in the Ramayana was there in Balmiki Asham that night that same night Sitha delivered
+
+[[10:41]] her twin sons called as a Lawa and Kusha while she was delivering the two sons while her brother-in-law the greatest of the devotees Shatuna was there in the ashelon that is when the 24th verse which is our 23,000th first verse is
+
+[[11:09]] born. She gave birth to the two sons Lava and Kusha says this particular verse. So thereby we have completed the 24 axaras which is prao da yad in this episode. So we have completed or covered all the 24 letters of the gayri mantra through the 24 verses of raayana. But what is the palam? What is the fruit?
+
+[[11:50]] So whoever has heard these episodes he says all the papams that we have committed will be washed away because of listening to Gayatria. That said what we need to further understand is how did the yudam happen? And we have long left in yudhakanta between the yudham that transpired between Rama and Rahana. How did that yudam happen? Did Rama managed to kill Rahana? After Rahana's death, how did Mandadari Raada accept this very saddening news of Rahana's death? Was Sitha accepted directly? And if not, why was Agniparika done? Is it right for a great character like Rama to have doubted Sitha's chastity, her purity, her batyam? Did Sitha accept this or did she didn't like
+
+[[12:45]] this concept? How did the patam happen? All these are very important episodes which we shall do in the last few episodes, the fourthcoming episodes from the next one onwards. [[13:09]] Ramayana is such a beautifulhas that links different parts of Bharatam and just not Bharatam different parts of the subcontinent. 292 episodes in simple English for 15 minutes every day on the Ramayana. We began on the Ramai and we are going to conclude on the Makaras Shankaranti. This is a lamp that you see in front of me. My great greatgrandfather my mother's mother's father's father Pundi Sri Rangas Swami Ayanga used to recite the verses of the walmikhi Ramayana religiously every day
+
+[[13:52]] for 365 days a year for a period of 40 years and this is the lamp that he used to light and here are the two bound books which are over a 100 years old which he used to read the verses of the Rama Ramayana from and here is the wooden stand the book stand that he used to keep the Ramayana in. Fortunately I have bequeathed all of them. My greatgrandfather was called Patama. My maternal grandfather was called Vira Raghavan. My daughter is named after Sitha Dvi as Kitiji. Everything in our family has an association with the Ramayana.
+
+[[14:34]] I'm sure 100% sure each of you will have an association with the Ramayana either with a name either in the form of a book either in the form of a lamp either in the form of a beautiful morti of Rama either in the form of a beautiful painting of Rama. So let's use the hashtag Ramayana for us and tag and let us know how much each of us have loved Rama Sitha the entire Rama Paribar and the Ramayana. This is a moment which we can create with very little efforts from our side till the inauguration of the grand Sri Raumi temple J Sriam. Namaskar namastikas and tentatively scheduled to travel to Abu Dhabi and Dubai in the midFebruary to seven cities in the countries of
+
+[[15:28]] Australia and New Zealand namely Adelin, Perth, Brisbane, Sydney, Melbourne, Oakland and Wellington between the 25th of February and the 25th of March. I'm scheduled to travel to Singapore either in the month of April or January and later I'll be rendering discourses in New Jersey, Boston, Maryland, Pittsburgh and then in St. [[15:55]] Louis and Indiana Polus in the month of July. I'm sure you would love to share this message with your friends and relatives.
+
+[[16:07]] Dear Rastika reader, I'm happy to be authoring a two-part book on the Ramayana in English. The first part is slated for release in the year 2024. The book aims to recreate and retell the Ramayana of Walmiki conforming to the ancient commentaries and other allied literature. To receive notifications of the book release, kindly register with www.shikadaya.org/books. Namaskarum.

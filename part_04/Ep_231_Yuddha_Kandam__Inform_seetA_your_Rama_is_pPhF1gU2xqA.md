@@ -1,0 +1,43 @@
++++
+title = "Ep 231 Yuddha Kandam | 'Inform Seetā, your Rama is coming soon' roared Rama | Ramayana"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=pPhF1gU2xqA)
+Duration: 16:08
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar sh n mahadaya namaha SRI ramachandra sends a beautiful rajahamsa as a messenger as a messenger who's going to carry the important messages from his side to give asham to sitha do not worry sitha hanuma has conveyed the message to me he has given the chuda money to me I shall come fight the demons the rakshasas and rescue you this said the hamsa was asking well as you have said I've taken the Eastern route as you have said I have had a d of beautiful divam and abim on my way as you have said I've crossed the oceans as you have said I've spotted the sua patam as you have said I've spotted the triam as you have said I have spotted the mansion that mimics
+
+[[2:28]] amaravati patnam which is RA Palace as you have said I've been to the Ashoka as you have said I've have spotted the shimaa but how do I know Shri ramachandra asks the rajahamsa as to who satha is so Rama gives a beautiful description of's r
+
+[[3:16]] that that D she has got beautiful eyesight she's got eyes that move like a Chun fish beautiful curvy eyebrows beautiful hair she has got heavy bosoms because of which her uh waist is slightly slanted if you take go molten gold what color will it be that color will she be it seems her waste will be as Slender as a VI viika the Via will be the personification of spotless Beauty and love and she will look like mahalakshmi incarnate then he continues
+
+[[4:56]] she will always be so fixed in My Views oh rajahamsa do not doubt if this is SAA since she's always lost in my thoughts it may appear that she's like a statue and not giving reactions be very Vigilant she's always thinking of me but yes she may be momentarily happy because she may have observed auspicious Omens to say that only good things will happen to her because remember this is very very important trata has clearly informed in sundarakandam that I have seen you SAA along with Rama and lakshana taking a beautiful Chariot driven by made of ivory driven by horses having the sound of a an elephant everything auspicious went well with that particular dream so
+
+[[5:49]] here Rama makes it a point to say that SAA has heard such officious Omens then he continues
+
+[[6:24]] now she may also be in a confused state rajahamsa do do not mistake her because what she may be doing is she may have taken the remaining Jewell on her body after having thrown some of them at you vanaras she may have the remaining jewelry she'll put it on that particular place and she may be conversing with them oh you K oh you meala well you were all so beautifully adored on me because my husband ramachandra adored them on me now where is he she may be talking to the jewellry do not get confused because she will be in a very disturbed state so you should be the one who should give good words of consoling words convincing words telling her that she has to
+
+[[7:12]] sustain keep the Atma in her body because I am coming then he says now Rama says he rajahamsa you may be wondering sir rajahamsa may be telling Rama sir your dear CA your beloved wife is now in Lanka Lanka is full of rakshasas she is in an upam filled with demones maybe her character is also changed maybe her uh wisdom and power would have also changed do not doubt rajahamsa I will give you three examples imagine that I take beautiful gems sudam IND beautiful gems and those gems are being laid on the floor of a beautiful house it will shine well but if I'm taking to the house of a person who's very inferior when I say inferior because of his character because of his
+
+[[8:42]] qualities will the gems lose their precious nature just because they are in the House of a person who doesn't have a good character the gem St she remain a gem whether SAA is in her place which is janabi mtila patnam or dasar Sam which which is aodha or in the forest or in Lanka her character will not change next example he gives an there is a wish yielding creeper tree called asata oh you know for sure rajahamsa it is a wish shielding creeper it is a wish shielding tree just because the sapling of it is planted amidst a forest that is infested with poisonous herbs doesn't change the nature of the that particular par it will still continue being a wish shielding tree it
+
+[[9:34]] will still continue holding that fragments it will still continue being respected by people similarly she's she's she's says the Lord is chint shielding
+
+[[10:12]] shielding shielding shielding with a good fragrance all of it is there in Sia just because she is seated am amongst the rases that nature will not change
+
+[[10:35]] the third example which vedika gives us imagine that is a very learned poet very good in poetry because of his extreme expertise in poetry and understanding his poverty at home somebody says I will pay you, rupees come along with me and sing a few Praises about the king here he has 27 children he has to feed them protect them he goes and sings a few lines about that particular King that King could be a useless king or a useful King that we don't know he sings Praises about that King at the end of it somebody says since you have sung about that King you are not a great poet that can never happen his poetic skills his debating skills his composing skills
+
+[[11:15]] will not go the downside or downturn just because he has sung a few words in Praise about a useless King similarly like a PO who sings a few lines in Praise about a king after having sung about the Lord doesn't lose the credibility nor the talent of composing poetry like the gems which are laid on the floor and on the walls of a mansion which may not be owned by a superior but an inferior person with very poor character and bad qualities just because of that the gems do not lose their greatness similarly a wish shielding Pam or or a Kal doesn't lose its wish shielding ability just because it is found amidst the forest which is infested with poisonous shrubs similarly
+
+[[12:05]] is my rajahamsa then the bird asked what should I tell her tell her that chudamani is with me tell her that I'm coming to rescue her what if she's worried tell her that when Hanuman has come so brightfully here even I will go back and convey to Rama do not worry until I come please please keep thinking about the victory that I'm going to have in the yudam this is what you have to tell hamsa when hamsa heard this hamsa was extremely happy and it asked Rama I'm going to do so much for you what is the uh biggest gift that you're going to give towards me because you have conveyed this message of mine to my beloved oh rajahamsa you shall never be separated from your wife
+
+[[13:25]] this is the biggest Palam that you have now you may All Be Wondering in a yudha where valmiki has gone in a certain way why should vant desika do a U-turn describe Rama's feelings to Sia send hamsa as a messenger because hamsa denotes an achara gik says in the telug language the great kabag without a good achara you will never be able to accomplish quintessential knowledge hamsa denotes a bird the bird denotes an achara called the param so an achara is extremely important to bring the paramatma and jivatma together similarly to bring mat and pachra together Mayu we need an achar called hamsa so hamsa is essentially an allegorical depiction of an achara so vant desika
+
+[[14:22]] does a det and then comes back to yudham now where is Rama Rama is in bellari what did he do he sent the message of ashas to Sia through whom through the messenger called hamsa did the hamsa go yes but what happened to Rama after that he had to bring the entire van army with sug Ang Nala jamban to the south of India that is when they all started marching towards the place today which we rever as tulani or or from which he's going to construct something but before he could construct a passage from bharatam to Lanka somebody extremely devoted to Rama comes and seeks refuge in Rama who is he I'll give you a clue he is a citizen of a neighboring country whether he should be
+
+[[15:17]] accepted or not a million dooll question let us answer that in the next episode dear astia reader I'm happy to be authoring a two-part book book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.aa.org g/ books namaskaram

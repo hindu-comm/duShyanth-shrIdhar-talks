@@ -1,0 +1,45 @@
++++
+title = "Ep 205 | Sundara Kandam | May the Vānara I have now seen, bring good things to me."
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=4_QXM8Rw8jM)
+Duration: 15:35
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] um foreign foreign
+
+[[1:47]] words were to come true that is if Rama wins over ravana if ravana goes in the southern Direction which is yamadasha if vivishana rules and brings good Administration and good times to Lanka in such a scenario Sita said I shall give Asylum to these rakshasis threes both Rama and lakshmana will not harm themes so I will give to that this is what Sita is sure but that on one side when trijata retired to bed Sita was not very sure if such things would happen because this is there is no source of Hope no Ray of Hope that is coming from Rama's side so she plans to commit suicide so she radies herself she uses her long braid that is to tie her neck and then tie the
+
+[[2:47]] branch of the shimshupa tree and hang from it she thinks of the party with him and the different austerities and vratam that she had performed which had not fructify them that's it she says even a messenger who should convey a well-taught judgment or a decision is not here that said she also now thinks that it is high time that I commit suicide on the other hand Hanuman who now thinks is it right for me to speak in sanskritam because sanskritam is the language for the scholarly people if I speak in sanskritam she may be shell shocked should I be speaking in a language which is that of a commoner of manushya Basha a madhura Basha like maybe a Tamil like
+
+[[3:37]] maybe a prakritam like maybe a Pali with this thought in mind Hanuman says what should I do now should I jump and tell her that is what kamban conveyed very effectively should I touch her if I touch her she may feel offended if I stop her from doing this how do I stop if I tell her in sanskritam she may again feel the shock how do I convey this decision that is when Hanuman feels I shall now recite the name of Rama and sing his praises the only way to control or mitigate the situation is to bring ramanamam here foreign
+
+[[4:53]] foreign
+
+[[5:44]] that is when Hanuman thinks now I narrate the great legacy of Rama who was born to dasharata who was very affectionate to his brothers who learned at one point in time he even abandoned the riches in the Kingdom that he had he came along with Sita Mata and lakshmana to the forest he blessed so many rishis he gave then Peace by annihilating the demonia forces that is when Sita Mata was kidnapped by ravana and brought to Lanka Rama who was very upset see this is where from which Sita wishes to hear Rama was very upset he had a memorandum of understanding with sugriva he killed Wali he made sugriva the king he sent monkeys in different directions he took every initiative to
+
+[[6:38]] fetch his beloved Sita back in the southern Direction crossing the Waters of the ocean in this beautiful deepam of Lanka is seated Atop The Tree he said as he said Sita spotted Hanuman because he says the monkey is seated at the top now Sita has to spot here is the shlokum let us
+
+[[7:16]] here the commentator says she saw who is that she the one who just now thought about committing suicide that lady saw which means she had stopped that act of committing suicide because she had the urge to commit suicide the moment she heard the greatness of Rama she wanted to stop so here Sita does mention that she had the urge to commit suicide but the word is sa which is that Sada commentator says that lady who wanted to commit suicide who had suicidal thoughts were stopped so that act was stopped so that lady who had the thought of committing suicide that lady was stopped that lady who was extremely worried as to what happened after uh Rama ran
+
+[[8:08]] behind maharisha did he come back did he know that I was kidnapped has he taken any steps that lady who was worried that lady who was also worried if ravana would come anytime because he has just left the place he may come anytime that lady so that sa that lady that lady who is that lady who had just committed uh who wanted to commit suicide but who had stopped that lady who was extremely worried about what had happened to Rama after running behind the gem started golden deer who was maricha that lady who was extremely worried if ravana would come into the ashokavanam again then that lady who was extremely Afflicted from that very moment ravana
+
+[[8:51]] had kidnapped her that's SAR that Sita periak since she says that she has to bend her neck she has to check but she has not been moving in any direction all these days imagine for days together she is being fixated in one position she has not been moving left she is me not being turning right she has not been turning up she's not been turning down so her neck and head which is fixated in one direction that Sita now she thinks if women from different directions have been trying to stop her because it is often said a woman can only understand what an other woman is going through so she was wondering if she as a woman who's undergoing so much
+
+[[9:36]] of mental turmoil the other women were cognizant of it and they were trying to convince of her next the word is urduam so the shloka says she didn't have the habit of moving this way or that way because for weeks she has been fixated in One Direction now she checks left right to check if the women of different directions were trying to off give us support then she turns up why because she is thinking maybe the wives of the celestials are trying to console me or convince me so she's trying to check if somebody from the up is trying to console her then she looks to the bhoomi down why because she knows that she is born of Earth she was found on Earth so she was often
+
+[[10:22]] treated as a daughter of Earth maybe Mother Earth who was extremely saddened by looking her daughter sita's position is trying to give through an ethereal boy so she looks down a PE again she looks up as she looks up meaning shamana she saw one person who is that person that person's form was akin to his thoughts very pure spotless and pristine she saw very clearly how did she see why did she see the word scene is mentioned because as mentioned in many of my previous episodes mahalakshmi's eye glances are treated very very sacred yes yes
+
+[[11:25]] her eye glasses are very important so it is said that was seen whom did she see a man who was very pristine like his thoughts was his form who was he the secretary the minister to the leader of monkeys Minister shisha in particular who was he treated as the son of vayu batata majum so when she saw the yellow monkey because uh Vana rajati especially Hanuman is treated as pingaadi they have the shades of yellow so when she saw Hanuman who is yellow Feud seated amidst the branches it was looking he was looking like the Rising Sun which means there is sign of hope maybe the sishya is Astro as his Guru his Guru is Surya so the sishya Hanuman
+
+[[12:25]] must have also been as radiant 10 as powerful as his acharya so he looked like the Sun so she saw Sun she saw a ray of Hope in Hanuman that is when she thinks I've been told she thinks I've been told that it is very not so auspicious to dream of a monkey
+
+[[13:04]] but it's not so auspicious to see that in a dream then she convinces maybe this is not a dream this is reality only dream to see a monkey is bad maybe in reality it is good she convinces herself and then she thinks maybe I've been thinking about Rama for so many days and weeks together maybe my mind itself is trying to answer and there is nobody in reality then she says
+
+[[13:40]] whatever we wish to see only we will see maybe I wish to see Rama that is why I'm seeing somebody who's uttering the name of Rama maybe this is not true then she again after these so many contradicting statements whether it is dream whether it is reality to see a monkey in the dream is good whether to see the monkey in the reality is good all these different scenarios she concludes whatever be it I have to face it and let that be good with this array of positivity in her Sita is hoping to see and hear somebody very positive the truth is she is going to meet somebody who is extremely devoted probably more devoted than her future sons even lava and Kusha wouldn't have
+
+[[14:27]] had this much devotion what Hanuman will showcase to Sita Mata from now on we are now going to see one of the most beautiful meetings before we saw Rama and Hanuman meet in kishkinda condom in sundara we are seeing Sita and Hanuman meet that was a beautiful meeting this is more beautiful we are going to see the mother and the sun meet in the next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[15:03]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www dot deshikadaya.org books namaskar

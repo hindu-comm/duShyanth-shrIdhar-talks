@@ -1,0 +1,39 @@
++++
+title = "Ep 226 | Yuddha Kandam | 'Paramātmā became the Hamsa! Do you know' asks Rama!"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=YMSMEpYsjqY)
+Duration: 15:55
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] um foreign foreign as to what Sita may be thinking if Hanuman has reached bharatadesham or not whether he would have effectively conveyed the message to Rama or not and what will be her State now to give ashwasam to Sita to tell her don't worry Sita your mind I shall come and fight the demons and rescue you from Lanka pradesham Rama wanted to give this message Hanuman has already done the job of being a duta he cannot send Hanuman again Hanuman will also get tired that is when he saw and spotted a Raja Hamsa he said oh you Raja hamsa with the Hue of a full moon you've been staying in the waters of the manasa overlay by the foothills of the
+
+[[2:35]] kailash White your gate reminds me of sita's gate your presence your motive is what was seen in sita's Zari in her sari your voice which is so shrill and nectarine like is how her voice used to be it your voice your gate or you yourself as can you please carry the message what I have for Sita hey Raja Hamsa but the Raja hamsa being the Indian bird didn't want to reply immediately that is when Rama uses his knowledge of the scriptures very tactically he says
+
+[[3:53]] he says I'll give you three reasons why you have to go then remember that to that Lord who gave rise to Brahma narayana from narayana comes Brahma and for the Lord's son Brahma who is like what is his vahanam it is hamsa it is
+
+[[4:36]] one point in time had lost memory of the knowledge that he had gained he had gained shastric knowledge from the Lord at one point in time he forgot to remind Brahma and give up of the knowledge that was lost by Brahma you know what avataram the Lord takes he takes the Incarnation of Hamsa
+
+[[5:24]] even the lord loves your category of birds he became the hamsa to do Brahma and remember okay the Lord to do punar upadition came as Hamsa his son Brahma has the vahanam of Hamsa same is the case with brahma's wife which is Saraswati Saraswati is the daughter-in-law to the Lord so one of the poets called muthu Swami dikshitar in the South Indian tradition in a composition in samskritam says this foreign foreign
+
+[[7:05]] so Rama effectively says be the Lord who came as samsa or his son Brahma or his daughter-in-law their entire family have subscribed only to your channel hamsa so why can't you take my message that is when the hamsa said see remember you should know the map of bharata desam above bharatam you have a strip of Nepal above Nepal is the southern part of Tibet where there is so the bird has taken traveled this far why has it traveled this is where our acharyas are so cognizant of geography and zoology birds are generally migratory in nature and birds which live in snow-clad regions generally migrate because whenever they need to have some sun
+
+[[8:04]] around them some Sons race they migrate we have known and seen many many migratory Birds coming from the Arctic and the Scandinavian countries right down till the African continent similarly this bird has migrated from manasa sarovar kailasham and has come all the way till Karnataka as it goes further south it is just going to get hot but Rama has to give some nice positive optimistic things for the birds as incentives to fly so he says
+
+[[9:04]] he says you may have not seen it in the northern part where you come from when you go further south you will see beautiful Hills filled with Sandalwood trees that smell is so intoxicating
+
+[[9:36]] Ali and but in ashtapadi Jai Deva says that for the man or the woman whose head and heels love with the other person and they are separated the smell of Sandalwood is also not so good it seems it will be obnoxious so Rama says for me that Sandalwood smell may not be good now because I'm separated from Sita but for you it will be good you go further south oyu hamsa you will love the south of India so he was the big Pro officer for the South Indian tourism so he says you go further south you will never want to go back to kailash everything if you go south will be good Sandalwood trees on one side the smell of the clubs on the other side the smell
+
+[[10:52]] of cardamom on the other side the breeze that comes from the Malaya paravatham everything will be good you go further south he says you will find many rivers on either sides they would have thrown pearls so you will find pearls on all sides Asmat Preeti and above that oh you Raja hamsa when you cross bharatism and you go further south you're going to find the dwell of my Dynasty called Sita in Lanka what better thing you want but there is only one fault if you go south that's that country where you are going is ruled by a Tyrant King called as ravana except that everything else is positive you want please go travel South that is when
+
+[[11:47]] the bird would have asked a route see generally we have control systems if you go into a flight the pilot the co-pilot whoever is going to take care of taking the flight forward they have a control system so they will have a call from the main office that tells them which is the way to be guided now the bird is clueless it has never traveled to Lanka now Rama has to give the guidance has Rama traveled no so Rama says bird you go to Lanka now lung the bird will ask in return sir when you travel last how was the weather Rama wouldn't know he has never traveled but one thing Hanuman has given such a beautiful depiction of how he left Bharat adesham and went to
+
+[[12:28]] Lanka and how he came back from Lanka to bharatham so he has given a clear heads up on which direction to take that is why Rama now says I have not traveled hamsa but my dear Hanuman has traveled with the first-hand experience that I have from his travelogue I can tell you which path to take Mama yes
+
+[[13:10]] uh he says there are two different routes that you can take to Lanka one is the Western route the next is the Eastern route Rama says the Western rule he says the Western route which goes through the southern part of Kerala and the southern part of Tamil Nadu and then crossing the oceans and then reaching Lanka is a easier one but in that place you will feel the constant spell of rains it is a shorter one nice one but full of rings if you get drenched you may get sinus or migraine so I am worried about your health Raja hamsa don't take the Western route then the rajahams asked which route should I take it take the Eastern route so essentially
+
+[[14:08]] you have to cross bellary and then cross that region which is the border of Karnataka and Andhra you've got two states Karnataka the beautiful state of Karnataka where kannada language is spoken the beautiful States today we have split them into two Telangana and Andhra where you have Telugu bhasha spoken so vedanta says oh you take the Eastern drought because you will cross that border of Karnataka Andhra and then you'll go slowly further south when you cross the border of Karnataka and Andhra that time Rama tells hamsa bird you wouldn't know which language you're listening whether it is kannada or Telugu because they will be speaking
+
+[[14:50]] a mixture of both so they will be singing you take the Eastern route because I have a reason for it Raja hamsa asked reason sir can you tell me the reason that I will tell you hamsai only the next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024. [[15:23]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

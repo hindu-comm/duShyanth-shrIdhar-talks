@@ -1,0 +1,43 @@
++++
+title = "Ep 127 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 39 Shloka 1 - 3 | Eng | Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=dRlcjhkLqVI)
+Duration: 16:33
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] Sandal shad. MTur. [[1:14]] Sakures. Oh. [[1:45]] Oh, Krishna. [[2:11]] Now Guruphagyam Janana Namaskar. to all the aastikas. We have seen how Bhagavan was born in the very premises of Matura J to Devaki and Vasuva had to be shifted for safety. So while Bhagavan had commanded that Yoga Maya should be born as the daughter to Nandanda Gopa and Yeshoda, he also said that this child has to be exchanged. So Vasuva left Matura taking the child in a basket. Above him was Adhisa and it was pouring and with the words of Vedantika we get to know that Garuda was also flying at alla. So over over this panagaha was a shyo uh Garuda who was flying. So they
+
+[[3:08]] they had to cross the waters. What was the effect of crossing the waters? Please remember that it was pouring. So there was flooding all over and uh Yamuna was crossing its danger mark. So were the flooding waters of Yamuna. Now what happened to Bhagavan? Here is the shloka.
+
+[[3:49]] I am. This person who had come in the clan of Yadu, this great Yadava, he took you. He set out on a mission carrying you. So he says by carrying you he saw river Khalindi because there was Kalindi that was Khalinda is a parvatam. It is a beautiful mountain. [[4:21]] From the mountain of Khalinda comes a river. So she is referred to as Kalindi. Kalindi is also known as Yamuna. The sister to Yama. So the sister to Yama called as Yamuna who comes from says that he saw that river. So the waters that were coming in this river were rising so high. The waves were going so high.
+
+[[5:06]] However, despite so much of waters just lashing till the sky, it it it came very close to Vasuva. It touched his neck level because if it crosses his head, he will get submerged. But the waves were lashing in such a way as it came close to Krishna as if their waves only intent was to touch the extending feet of Krishna. So if Krishna's feet were coming out of the basket, Yamuna waters would come and lash at those feet. So he says at that very instant it looked what a flood it is on one side. It is flooding. Either sides of the banks were getting breached, uh trees were falling, it was just catastrophe there. But on the other side when the same flooding
+
+[[6:04]] waters were coming towards Vasuva, they ensured that he was not drowned and Vasuva Vasuva Vasuva had that child of Vasuva called Krishna who seated over his head. When the waters came close, it looked as if those waters were slowly lashing to get association with Krishna's feet. So what a wonder says Batrial Indrajala means it is magic. So it appeared as if it was just magical to witness this particular incident where the waters of Yuna wanted to touch Krishna's feet. See this is where we need to understand that in comparison to Godavari in Rama when Godavari was asked by Rama where is Godavari it seems she didn't open her mouth because she was worried what if
+
+[[6:57]] Rahana gets to know that I've helped Rama and he will cause harm to me unlike Godari's yamuna she said let kamsa do whatever he wants let him assume that I have had an association with Krishna but I will have so yamuna stands stands as a river extraordinaire for having assisted Bhagavan in this particular avatar. Then he continues
+
+[[7:43]] So he says entering now he has crossed the Yamuna waters. He has reached Gokulam. How did he find the way to that house? Today we have a yantram called GPS. In our yantram we have installed GPS, right? That will show us the way. But what is the way out here? This is where Vanta desa states that the village deities idols were held at the corner of every street. They all had the swords. So that idol had that sword. The moment the doors inanimate doors could open. Even these statues who generally looked not so movable their uh swords that they held turned like this and became the arrow marks. So as these aromomas were released vasuva could spot the way to nand gopa's
+
+[[8:37]] houseup finally he entered nand gopa's house where the doors of this house were also open see remember the doors of the jail were open now the doors of this house were open there he saw any women folk especially the women of the goalam they were all asleep. So those at that point in time where where should he go and spot Yeshoda? That is where he heard the cry of a girl child because Yoga Maya had said that I shall incarnate when she had said this child had to be exchanged. She will find a way for that. So he could listen to the cry of the girl child. So to that girl child who was crying gently Then he placed Krishna placed his son Vasuva Krishna next to Yeshoda and took
+
+[[9:47]] that girl child from there he took that child kapatakanyam a deceptive girl child because she's yoga maya what she's going to do later in Kamsa's assembly is unknown to vasuva himself so he says vahan tpa Thereby he carried the girl child left his boy next to Yeshoda and came the same way like how he entered Gokulam. He exited Gokulam. He took the waters of Yamuna which by then the floodwaters had receded and then he crossed Yamuna reached Matura entered the jail then fettered himself with the little girl in his hands. Then what happened?
+
+[[10:58]] artim that king of bohojas who was kamsa got extremely distressed. He was so very distressed because all these years he has been killing the sixth child. Six children born to dwaki and vasuva. The seventh was informed as a miscarriage to him. So it was always a tense mind as to when will the cause of death of me be born because the asharid had said the one whom you're sporting in your chariot her eighth gam will be your mara he has been waiting when will that gam happen he is extremely distressed that artimanjap nidra So the news was conveyed to the distressed king the king of Bhjas called Kamsa. What varta was convert conveyed raak shapita that a girl child
+
+[[12:03]] is born. Who is this girl child? That is where Batri says she is your sister Bhagavan because so paras Maharashi Vishnu Purana states when the Nami rose it began was this girl child born so Krishna's born on Ashtami this girl child on Rohini she is regarded as yoga mayahati so she's treated as a sister to Krishna Anuja Rabaka with that sound that is coming of the crying of this girl child who is your sister. So those soldiers who were guarding this particular jail premises suddenly they arose. They were disturbed by this cry of this girl child.
+
+[[12:53]] They went and informed of this delivery of dwaki of a girl child to kamsa vimukta chikotur all his hairdresses vimukta. So it was not tied because he rose from his sleep. It was all disheveled. It was not tied together. So this unckempt hair, the dish hair, all with with all of this, he took his sword and started rushing towards the jail premises. It appeared as though he's very very displeased.
+
+[[13:36]] So he saw your sister. Hey Krishna of Guru your sister Parvatini um duraati she was born in the hands right now don't think that this is not their child for now it is vasuva's child as per kamsa so that girl child was lying in the hands so this man comes rushing with his anger with his displeasure with his wrath with his jealousy take all these bad virtues that a human should not possess which is found Kamsa he came with that sword to kill that girl child.
+
+[[14:12]] So it was a very tense scenario because whether it is their child or somebody else's child theaki and basuva will take every effort to protect that child given that status within the jail premises. Kamsa wanted to bring an end to the cause of the death. So he had assumed that this girl child is the cause of the death. Let us see what happens to that girl child whether the child is affected or not in the next episode. Life is a learning. Everyday is a learning. So why stop? We are very happy to present Rama parikha rap 20125.
+
+[[14:48]] This is being organized by our trust dishadaya. It is an online examination. All that you have to do is to read the book Ramayan volume 1 that I've authored and two register for the exam. It is happening on the 22nd of June 2025. exciting prices and the biggest prize is reading the Ramayana and answering the questions. Age no bar, geography, no bar. So why stop? Register soon.
+
+[[15:29]] Namaskar. Fore! Foreign! Foreign!
+
+[[16:06]] N you're n you're n you're n you're n you're n you're n you're n you're n you're a n

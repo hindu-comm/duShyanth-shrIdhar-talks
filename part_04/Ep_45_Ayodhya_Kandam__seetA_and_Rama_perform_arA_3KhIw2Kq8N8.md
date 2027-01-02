@@ -1,0 +1,47 @@
++++
+title = "Ep 45  Ayodhya Kandam | Seetā and Rama perform Arādhanā to their family deity! Who is that"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=3KhIw2Kq8N8)
+Duration: 17:13
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra maduram madam Raad
+
+[[1:24]] basar Mah this one verse is filled with such meaning that the commentators of ramayana are in loss of words as to how to describe this words further
+
+[[2:07]] says along with bhata who had lovingly left his kingdom aodha to reach his maternal home along with his beloved unclea along with his younger brother the blemishless one he left who is the sh n the one who had one over Laura later just not that he had one over enemies that could be an impediment to says biki B had left it was at that point in time dasar cites bata's absence as the reason to rahma that is coronation must happen at the earliest why because he says people are very indecisive humans are very indecisive Bata could have been extremely affectionate towards you but probably if I inform him of your coronation I wouldn't know how he would
+
+[[3:21]] react so Rama stays M when dashara says so hence bharata's absence was one reason so added to it is KK Raja not invited while all this is happening on one side we all will be having questions sir bhata shat lakman all this is fine but where is bharata's wife mandavi where is chat's wife shti we never hear about them why should this be such a male dominated gram why aren we hearing about them I don't have to give you an answer I will read out the lines of the Great right honorable vs shasa shastri who says Mandi and Shakti are not mentioned if the poet did not think it necessary to say anything about them I suppose it is reasonable on our part to pay no
+
+[[4:15]] attention to them we cannot help it let us suppose that everything was all right with them this is his sarcasm laid answer which is the truth as well if biki hasn't mentioned about them let us think they were fine why should we now K mariki why isn't he mentioned about Mand and as the poet the compiler he has the license to pick and choose incidents that he wishes to highlight and not to highlight that said why was r m now only all our sufferings is because of the sins that we have committed to our society and to our fellow human beings simple this mistake is called aaram and apar could be of many types and it could be performed in a second
+
+[[5:09]] see to AC punum you may have to AC punum for many many many many jmas together all that punum that I have is the acude pum of my thousand jmas but all this can be vanished in one act of mine where I cause problem to another person here is one of the verses of a great poet calleda who states in just a second this human being is able to is capable enough to remove all the ranu the great Jag States
+
+[[6:02]] we are capable of Performing by abusing the Lord paramatma by abusing the bhagavat the devotees who serve paramatma by causing disturbances amongst our friend Circle there are many many other types of that we are capable of Performing so only if dasar performs such apar when he see a bad result what is a bad result Rama to go to Forest why should Rama go to the forest to keep up his words given to the celestials that he will Vanquish raana and other antisocial elements in the battle so to kill raana and the other demons Rama has to walk in the forest to walk in the forest he has to leave aodha to leave aodha dasara has to order him to leave aodha to order so
+
+[[6:50]] something bad which dashara hadn't preempted should happen for that he has to perform aaram which is to blame Bata that is why Rama stayed m even though he was witnessed to his father's mistake he stayed M second well bata's absence Bata being accused this is the reason but why was K's father that is bhat's maternal grandfather not invited to the because here goes the
+
+[[7:30]] long back dashar had promised K's family that though she was not the first wife to him the child born of K shall be ruling aodha this was the promise commitment he had given in haste so after the birth of his sons he realized that all his love was for Rama the eldest of his sons and that was the rule that the endless son has to rule so if Kai maternal House people be it her father brother they had come they would be questioning theara of the promise that he had made so he was worried if I call them and they ask me what answer will I have it is better that I shall not call them at all the best way to address a problem is not inviting the
+
+[[8:15]] problem at all correct so he said let me not invite them so that is why he didn't invite now Rama was told that he shall be the higher apparent after listening to this instruction and decision made by his father he goes to the rangas Swami Temple remember in the state of Tamil Nadu you come across this beautiful holy town called as
+
+[[9:01]] so you see Lord rangan lying in amidst the tributaries of cavi in the island of Shang beautiful Temple the largest functioning temple in the world Anor what is a non-functioning temple sangam is a functioning Temple you see such a large premises filled with exquisite architecture of the days of the Chola the Pala the pandas the Vijay naras then the nayakas and even the HOAs so the Lord that you see in the state of Tamil Nadu was earlier in utar Pradesh so this was this Temple was in utar Pradesh and in that Temple Rama's mother kosala was offering her obediences to the Lord while Rama wanted to inform her of this decision valmiki says after pranayama she was doing
+
+[[9:56]] aradana to Lord rang known as after Rama informed his beloved mother Matata my father dashar has planned to make me the higher apparent immediately she blesses her son may you live for many many years R now Rama goes to basishta his K purohita and purohita says
+
+[[10:40]] ra take proper bath take that along with SAA after your ceremonial bath wear the best of clothes and walk into the man for yourik also also St Rama along with SIA after the ceremonial bath both of you have to performed perform rituals that Isam to your K bagavant to your family D called rang in this Temple Rama nods his head and along with SAA reaches the temple and performs aradam here goes the statement along with his beloved wife who is that beloved wife ji all these names are applicable to that one woman but Miki doesn't say that Rama went with SIA or VII or janaki or or or or nothing he says V the one with large ice so satha is
+
+[[11:56]] called as a woman with large ice the commentator asks why instead of calling SAA by other names he should call her vishalakshi because Sia has gone with Rama to do aradam to rangan Swami the kulam of the kings of Haku now Sia wanted to see who is more handsome the one who is reclining rang or the one who's performing Arad which is her husband Rama she was checking at rata and her husband ram ranata ram she was surprised for a moment while she was looking at rangan she thought rangan is handsome with those eyes she would look at Ram R looked even more handsome then she would look back to ranata he would look much much more handsome so with
+
+[[12:42]] this element of surprise that was kind of tormenting her her eyes became large so valmiki saidah one meaning the second meaning is she was surprised this man is doing aradam to himself Rama is Nayana rang is also narayana is doing to means n is performing to himself what element of surprise third it is a very mundane on a lighter ve when you do
+
+[[13:57]] distress so that is G so it's so this has to be done to rangas Swami who has to do it so it is custom in our Hindu satat Dharma rituals that when you do aradan to rang Swami any da as for aama you do harti I've told you previously it is harti not arti when you do harti you keep deepam on your in your hand and do the harti to the Lord as you do harti you have to create some good auspicious music so you have ganta the bell in your hand and as you ring the bell you do harati so if you see this harati this hand has to go like this and this hand has to keep shaking if you have proper practice this will go around this will ring like this so as you do this this
+
+[[15:01]] has to go but if you don't have practice this will start shaking and the bell will start going around now satha wanted to check if her husband is capable enough to do aradam to the Lord so while she witnessed her husband this is the first time she's sing her husband doad to her K family lady rang Swami Rama was extremely professional harti went around Bell was shaking she thought I thought that my husband is just smart very good to look at very good in archery even in doing Pita's job he's doing very well so her eyes became large going further one of the achas called who lived thousand years before inang States
+
+[[16:08]] he says that those flowers which were used by Rama and sa and aodha while they were doing Arad to ranganatha is still found at the feet of ranata in Tamil Nadu so this aradam was performed let us see what happens after the Arad dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ray of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with ww w.
+
+[[17:01]] d.org g/ books namaskaram

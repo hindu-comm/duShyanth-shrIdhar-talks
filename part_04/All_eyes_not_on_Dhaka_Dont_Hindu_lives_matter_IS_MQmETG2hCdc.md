@@ -1,0 +1,21 @@
++++
+title = "All eyes not on Dhaka? Don't Hindu lives matter? ISKCON that feeds millions is ter*rist org?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=MQmETG2hCdc)
+Duration: 4:08
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] uh namaskaram zaka namaskar to my fellow panelists uh if we believe that what we are seeing right in front of our eyes is very recent we are wrong Anand did mention about the percentage of Hindus from 1930 so it's a story of 1930 to 2024 so it is ethnic cleansing which is happening right in front of our eyes one of the panelists will say that we should not use such words it is ethnic cleansing and nothing but ethnic cleansing because secularism has always been a one day traffic zaka and it is always expect that Hindus have to be secular Point number one point number two come by the 15th century bti poet chaitan mahu who was born in the
+
+[[0:41]] undivided Bengal 20th century saw shria prup who did Human Service by beginning Ison iscon feeds millions of people across bhat and in other countries just because they feed if they are called a terrorist organization so be so today we have reached a situation where isan is called a terrorist organization and here where Brothers oasi Brothers say p minute they are made mlas and MPS probably the mobs in Bangladesh have taken this P minute Bak of OI Brothers very seriously and my last point I have immense respect for Sanju G she knows how much how much I respect him but but when she says that one fine morning uh this is we cannot do it for the last 100
+
+[[1:23]] years there's been an ethnic cleansing what happened to the Hindus from 33 30% to the 8% are they ning balls do they go vanish in thin air so I think decision has to be taken and one last point zaka when Indian cricketers take their knee for saying black lives matter when Bollywood actors say all eyes on Rafa why AR all eyes on daa now yeah that's my question Fair Point why why are all eyes not on Dhaka I think it's an absolutely Fair Point panelist uh very quickly uh Indian cricketers take the knee uh saying black lives matter yes all predominant actors of the Bollywood said all eyes on Rafa today inclusive of the political parties and actors and
+
+[[2:06]] cricketers have nothing to say about the Hindus where there's an ethnic cleansing that is happening I'm sure it may seem like a strongly worded statement but if this is the situation that is going to continue Hindus will go for an Extinction there from 33% they've been reduced to 8% and uh with respect to EVMS uh I I'm not a political person as long as any party be it BJP Congress or any Regional party as long as they think that EVMS make them win they will keep failing it is the people who make them win or lose yantam evm is just a yantam it's just a box it's absolutely the people's mandate whether you win or lose you accept that's how you have to
+
+[[2:46]] proceed and uh last of all uh if uh I feel so sorry for uh the Hindus and uh the Bangladesh country um Dei because uh when when an organization like Ison why Ison is so dear to the Bengal region is because in the 15th century you had chaitan Maha pru in the Bengal speaking region yes in the 20th century you had sha prup from the Bengal speaking region and isan feeds millions of children across Bharat and other countries and today that is being called a terrorist organization and there and that is the state the Hindus are in uh it is very sad I think India immaterial of what Congress feels or thinks and what their leader feels or thinks Indian government
+
+[[3:30]] should step up and do every possible action to make Bangladesh hurt the place where it hurts the most yes I I think Duan you you speak from the heart and that is why you know when you say something like this you had a pertinent question to one of the respected panelists you ask why are you naming America and why not the Hindus because the moment the word Hindu comes then you'll have to deal with the fanatic Islamic mobs who have been attacking them so those words can't come in a debate so it has to stop with America and secularism has always been a oneway traffic Hindus should always remain secular others should not

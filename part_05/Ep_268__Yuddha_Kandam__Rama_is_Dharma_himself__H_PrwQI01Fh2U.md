@@ -1,0 +1,41 @@
++++
+title = "Ep 268 | Yuddha Kandam | Rama is Dharma himself. He is also the most learned among Maharishis"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=PrwQI01Fh2U)
+Duration: 15:24
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] maduram madam Raad
+
+[[1:28]] basar
+
+[[1:48]] Mah as much as we are discussing the nuances in valmiki's shat ramayanam we have also had the unique opportunity to discuss the importance of those names in Shri Vishnu sahasra Nama that talks about Shri aatar though Vish sahasra has occurred in the dwap Yuga was rendered by vishara to yudish the presence of Krishna there are a lot of Naas that talk about the essence of ramayanam and ratar that's it we didn't discuss the quintessence of certain
+
+[[2:48]] Nas so as much as we discussed about so we discussed about Rama's qualities Rama's Supreme Powers Rama's ability to be even being commanded by his devotees Rama showing the path to his devotees Rama during shatar excelling all the devatas in their powers and showing that he is the Supreme we have discussed there is one beautiful n it is the 44 the Lord as ra is referred to asaha we may be wondering sir DH sham can indicate religion Dharma sham can indicate philosophy kdam can indicate righteousness kdam can indicate charity in such a scenario how do we understand DH as the Lord himself will be a pertinent question here the commentator
+
+[[4:05]] the famed commentator of the commentary called States what do here mean why is referred to as Dharma there are two connotations one is able to Grant the material Pleasures the that people desire do we have examples yes while Ra was leaving from aodha to the forest because he was ordained to be in the forest for 14 years at that point in time he gives away the cows that he has to a brah called so receives all the cast for trata receiving the C was as if he was receiving the entire Raj because his livelihood will be based on the C so whatever the devotee desires that is being given here it is the case of C let us go to Raj sug for instance did not
+
+[[5:21]] want Raj but when he was asked by his ministers to take care of the kingdom in the absence of Vali because Vali was a at that point in time sug took the kingdom but when Vali came back he was not ready to listen to sugriva's reasons he had admonished him he excommunicated him by withholding sugriva's wife called Roma so Rah was the one who came to sugriva's rescue thereby helping him fight W kill Vali and restore the Raj to sugba rest rest sua's wife Rua to sugriva so there is a granting of theal well if we take for instance vibish whom we have discussed in detail vibish did not come with the intent to get laraj he wanted to be a recipient of R's
+
+[[6:20]] Grace thereby attaining more sh at the end of that birth no doubt but he received Raj in return When the Swami commands his Dasa or sisha to take the rajam denying that will also Paramount to uh disobeying the commands of one Swami so he took that Raj so there was a Raj granted to Vish Raj granted to sua C granted toata all these instances prove that Rama does Grant the material Pleasures that we desire at the same time those who can give us material desire for example I want to build a house I need Lo to build that house I need money I go to a bank I pledge all my documents they give me money then somebody may end up saying see you are saying Rama gives Raj even
+
+[[7:19]] this bank is giving you the money to construct the house isn't the bank equal to Rama can be a question but Rama doesn't stop in giving only the IAL Pleasures he also gives that Mo from which there is no return there is no return from that loc how does he grant that to you must remember jatu is a recipient of R's love Grace and wam so J you gotam by the grace of Rama so there are beautiful instances in the ramayana that prove that Rama gives material Pleasures as as well as and both are given by since he stands at that juncture that gives both both for this word and the above he is called so is referred to as himself dharm well he is Dharma himself
+
+[[8:28]] what is the next n the next Nama says what does mean the previous this
+
+[[8:57]] is the one who understands tharma very well so much so that he is the best how amongst the people who have understood Dharma very well for example I say I run very well then people will ask compared to whom then I will say compared to my grandfather my grandmother my mother my father my ageold and I run better I run better alone will not determine my position and see compared to these people I run well but what if I say that amongst the best Runners of the world who have participated in Olympics Asian Asia Games and so on amongst those Runners I am the best so there is a difference if I say I am the best amongst the people who are in my family
+
+[[9:49]] it is different from I am I am the best amongst the best Runners of the world so Raa was a person who was cognizant of Dharma not amidst people who were confused about Dharma he was coocent and the best in understanding Dharma amidst people who had understood Dharma very well the commentator says so he is the one who said to have understood Dharma amid Mara and V who are these people when we understand raish we will
+
+[[10:55]] understand this will come in ra so there were many Ries maharishis great brah Garis who were a part of dashara council advisory Council and there were also people who guided Rama in the right direction let us take visha visha was the kagu he was the one who gave the name Rama to Rah he is the one who G gave all the underage Rama and his brothers Le at the same time basishta is the work though he may have granted knowledge to Rama at many many occasions if he wants to understand the nuances of Dharma well he will go to Rama same is the case with vadea same is the case with shatan same is the case with gut same is the case with jabali if you remember in
+
+[[11:46]] aodha in chraa when bhata comes asking Rama to get back to aodha Rama says I will not come at that point Jabar who supposed to be a brahi very learned comes and says what is the use of Performing sham what is the use of Performing rituals for one's forefathers they are dead once they are dead there is no relationship between them and us we don't have to perform you don't have to keep up your father's words head back to aoda when Jabar said this though he was a brahi though he was a Mahari Brahma admonished him told him that you cannot talk against any of the aphorisms or the injunctions mentioned in the shast same is the case here even for Maranda who Maranda
+
+[[12:40]] Maranda was once the Earth devote of Lord Shiva sakshat DTI later he became a devote of Vishnu who Saka so he has taken the best from both words that is d if he would have any doubts would refer to Rama why because Rama is referred to as the personification of Dharma since he's the personification of Dharma he's called Dharma remember fruits have sugar in it but imagine I'm taking sugar and making one small ball it is a sugar ball similarly everybody has tham in us that all D put together that one shape that one form is RA says so he Dharma personification that personification of Dharma called ra will teach to these Mah though he may be like a student to
+
+[[13:48]] these Ries when there are situations where there are doubts in dma he will end up teaching about Dharma to them since he is the most learned amongst the dhas he since he is the one who clears the doubts for even Mahari on Dharma he is called Dharma so the earlier Nama was dhaha is Dharma himself next is dharm he Dharma he teaches Dharma to people who have doubts in Dharma how beautiful are these namas but we have the next Nama which is all the more beautiful I was telling you that he grants m but where does the JMA go after leaving the body if it has to get mam there is an what is it more to the next episode dear astia reader I'm happy to
+
+[[14:42]] be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

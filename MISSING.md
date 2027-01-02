@@ -1,6 +1,6 @@
 # Missing Transcripts — DuShyanth Sridhar Talks दुष्यन्त-श्रीधर-भाषणानि
 
-Videos/episodes lacking reliable YouTube transcripts (**2590** missing out of **3923** total; **1333** archived).
+Videos/episodes lacking reliable YouTube transcripts (**2231** missing out of **3923** total; **1692** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@Ramayanaforus
@@ -10,13 +10,13 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Garbled / hallucinated ASR | 137 |
-| Misdetected caption language | 55 |
-| Not fetched | 2391 |
+| Garbled / hallucinated ASR | 153 |
+| Misdetected caption language | 76 |
+| Not fetched | 1994 |
 | Too short / stub caption | 1 |
-| Transcripts disabled on YouTube | 6 |
+| Transcripts disabled on YouTube | 7 |
 
-## Garbled / hallucinated ASR (137)
+## Garbled / hallucinated ASR (153)
 
 - [ ] `yrdkITi9N_g` | - | 2:13:10 | [तिरुक्कुऱळ् मुऴङ्गुम् सऩादऩम् Part 1 | Sri Dushyanth Sridhar with Anahita & Apoorva](https://www.youtube.com/watch?v=yrdkITi9N_g) — ta: repeated token 'பகவன'
 - [ ] `USuNq-LOAnc` | - | 9:05:18 | [64 ARTS on Deepawali with U Ve Dushyanth Sridhar](https://www.youtube.com/watch?v=USuNq-LOAnc) — en: repeated token 'dh'
@@ -73,6 +73,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `zx7HdLbd9BU` | - | 2:28:05 | [‘Day 2 : Narayaneeyam - Essence of Bhagavatam’ | Tamizh Upanyasam | SAHASRA BHOJANA MAHA YAGNAM](https://www.youtube.com/watch?v=zx7HdLbd9BU) — ta: repeated token 'நாராயண'
 - [ ] `THQHpiTtc4M` | - | 2:32:42 | [‘Day 1 : Narayaneeyam - Essence of Bhagavatam’ | Tamizh Upanyasam | SAHASRA BHOJANA MAHA YAGNAM](https://www.youtube.com/watch?v=THQHpiTtc4M) — ta: repeated token 'நாராய'
 - [ ] `2DULzVObhHk` | - | 1:40:03 | [Prabandha Sara Bodhani - E Lesson 06 | Dushyanth Sridhar](https://www.youtube.com/watch?v=2DULzVObhHk) — en: noise/foreign ratio 72%
+- [ ] `eLM8w0zi6-g` | - | 1:16:58 | [Prabandha Sara Bodhani - E Lesson 05 | Dushyanth Sridhar](https://www.youtube.com/watch?v=eLM8w0zi6-g) — en: noise/foreign ratio 84%
 - [ ] `Ncq3tUdoP0A` | - | 1:26:42 | [Prabandha Sara Bodhani - E Lesson 02 | Dushyanth Sridhar](https://www.youtube.com/watch?v=Ncq3tUdoP0A) — en: noise/foreign ratio 60%
 - [ ] `30l2xMn-Gpg` | - | 49:59 | [वडक्कैयुम् तॆऱ्कैयुम् इणैक्कुम् रामायणम्! | Ramayana Rahasyangal 3 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=30l2xMn-Gpg) — ta: repeated token 'ச'
 - [ ] `u1_taUh4uT0` | - | 21:50 | [Part 125 | Paduka Sahasram | Vedanta Desika | Shlokas 415 - 420 | Tamil Discourse| Dushyanth Sridhar](https://www.youtube.com/watch?v=u1_taUh4uT0) — ta: repeated token 'நீ'
@@ -85,6 +86,8 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `iS-Ct-qu56g` | - | 16:48 | [Ep 116 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 35 Shloka 3 & 4 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=iS-Ct-qu56g) — en: repeated token 'n'
 - [ ] `lX1jp5tcXlQ` | - | 17:08 | [Ep 115 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 35 Shloka 1 & 2 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=lX1jp5tcXlQ) — en: repeated token 'n'
 - [ ] `izKH32aDNXc` | - | 17:39 | [Ep 114 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 9 & 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=izKH32aDNXc) — en: repeated token 'n'
+- [ ] `CFcKVQXAmgU` | - | 17:56 | [Ep 111 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 3 & 4 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=CFcKVQXAmgU) — en: repeated token 'n'
+- [ ] `n9NGicKZgfo` | - | 17:28 | [Ep 110 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 1 & 2 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=n9NGicKZgfo) — en: repeated token 'n'
 - [ ] `AeSOlE6zVUk` | - | 17:13 | [Ep 105 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 31 Shloka 7 - 10 |Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=AeSOlE6zVUk) — en: repeated token 'n'
 - [ ] `OCDGKOZRkls` | - | 36:03 | [Part 82 | Paduka Sahasram | Vedanta Desika | Shlokas 251 - 253 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=OCDGKOZRkls) — ta: repeated token 'ஜீ'
 - [ ] `_of5yURS648` | - | 16:49 | [Ep 102 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 30 Shloka 7 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=_of5yURS648) — en: repeated token 'n'
@@ -93,6 +96,8 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `Jj-KHO4-m34` | - | 16:30 | [Ep 98 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 29 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=Jj-KHO4-m34) — en: repeated token 'n'
 - [ ] `WB3i5AIwMpI` | - | 16:04 | [Ep 97 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 28 Shloka 7 - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=WB3i5AIwMpI) — en: repeated token 'n'
 - [ ] `7BShIIJQ4P4` | - | 16:15 | [Ep 96 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 28 Shloka 4,5,6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7BShIIJQ4P4) — en: repeated token 'n'
+- [ ] `4mZjffm-JV8` | - | 16:36 | [Ep 94 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 8 - 11 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=4mZjffm-JV8) — en: repeated token 'n'
+- [ ] `7UjVJcGKQ8Q` | - | 16:20 | [Ep 93 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 4 - 7 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7UjVJcGKQ8Q) — en: repeated token 'n'
 - [ ] `MO8dz5fvCQo` | - | 16:39 | [Ep 91 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 26 Shloka 7 - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=MO8dz5fvCQo) — en: repeated token 'n'
 - [ ] `lu9o3B59h2Q` | - | 17:04 | [Ep 90 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 26 Shloka 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=lu9o3B59h2Q) — en: repeated token 'n'
 - [ ] `QX7lYC9-V30` | - | 16:10 | [Ep 89 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 26 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=QX7lYC9-V30) — en: repeated token 'n'
@@ -103,6 +108,9 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `8_uqpJhBJW8` | - | 16:05 | [Ep 80 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 23 Shloka 8 - 11 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=8_uqpJhBJW8) — en: repeated token 'n'
 - [ ] `b5cOMHw_Lx8` | - | 16:18 | [Ep 79 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 23 Shloka 4,5 & 6 | Eng |Dushyanth Sridhar](https://www.youtube.com/watch?v=b5cOMHw_Lx8) — en: repeated token 'n'
 - [ ] `TULh69727_0` | - | 16:45 | [Ep 78 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 23 Shloka 1,2 & 3 | Eng |Dushyanth Sridhar](https://www.youtube.com/watch?v=TULh69727_0) — en: repeated token 'n'
+- [ ] `7_wYop6oC5s` | - | 16:01 | [Ep 77 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 22 Shloka 5 - 11 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7_wYop6oC5s) — en: repeated token 'n'
+- [ ] `FI0_e1-wmVI` | - | 16:32 | [Ep 76 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 22 Shloka 1 - 4 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=FI0_e1-wmVI) — en: repeated token 'n'
+- [ ] `7dJvzuQn3rY` | - | 16:37 | [Ep 75 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 21 Shloka 6 - 12 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7dJvzuQn3rY) — en: repeated token 'n'
 - [ ] `zHVh0lM30v0` | - | 16:25 | [Ep 72 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 20 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=zHVh0lM30v0) — en: repeated token 'n'
 - [ ] `aLd2QdaXFkg` | - | 15:25 | [Ep 71 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 19 Shloka 6 - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=aLd2QdaXFkg) — en: repeated token 'n'
 - [ ] `b9qmGj29M4E` | - | 17:03 | [Ep 70 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 19 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=b9qmGj29M4E) — en: repeated token 'n'
@@ -112,6 +120,8 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `r6aIYWAGoTI` | - | 16:19 | [Ep 64 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 16 Shloka 6 - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=r6aIYWAGoTI) — en: repeated token 'n'
 - [ ] `mbP33oaxsm0` | - | 16:48 | [Ep 63 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 16 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=mbP33oaxsm0) — en: repeated token 'n'
 - [ ] `_pH8ndYdgJU` | - | 16:32 | [Ep 62 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 15 Shloka 7,8,9 & 10 Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=_pH8ndYdgJU) — en: repeated token 'n'
+- [ ] `8xYv8BWl4p8` | - | 15:47 | [Ep 60 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 15 Shloka 1,2 & 3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=8xYv8BWl4p8) — en: repeated token 'n'
+- [ ] `BMfTDPUaEno` | - | 16:33 | [Ep 59 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 14 Shloka 6  - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=BMfTDPUaEno) — en: repeated token 'n'
 - [ ] `eYIygXpnsQY` | - | 15:04 | [Ep 56 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 13 Shloka 4,5 & 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=eYIygXpnsQY) — en: repeated token 'n'
 - [ ] `SWn-Y1stkGU` | - | 16:21 | [Ep 55 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 13 Shloka 1,2 & 3 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=SWn-Y1stkGU) — en: repeated token 'n'
 - [ ] `NK5LPDM6uWM` | - | 16:43 | [Ep 53 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 12 Shloka 4,5,6 & 7 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=NK5LPDM6uWM) — en: repeated token 'n'
@@ -138,6 +148,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `WMEAJY33i9U` | - | 16:11 | [Ep 25 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 4 | Shloka 6,7 & 8 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=WMEAJY33i9U) — en: repeated token 'n'
 - [ ] `RmTNAb1O9NQ` | - | 16:25 | [Ep 24 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 4 | Shloka 3,4 & 5 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=RmTNAb1O9NQ) — en: repeated token 'n'
 - [ ] `xZfClrW5G-A` | - | 16:48 | [Ep 23 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 4 | Shloka 1 & 2 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=xZfClrW5G-A) — en: repeated token 'n'
+- [ ] `seQP_3mspK4` | - | 14:47 | [Ep 22 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 3 | Shloka 9 & 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=seQP_3mspK4) — en: repeated token 'n'
 - [ ] `QyJmofGYxXE` | - | 15:35 | [Ep 19 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 3 | Shloka 1,2 & 3 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=QyJmofGYxXE) — en: repeated token 'n'
 - [ ] `GbpEASjWImE` | - | 16:50 | [Ep 15 | Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 2 | Shloka 3 & 4 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=GbpEASjWImE) — en: repeated token 'n'
 - [ ] `bWUNGEOEDHk` | - | 16:18 | [Ep 14 | Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 2 | Shloka 1 & 2 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=bWUNGEOEDHk) — en: repeated token 'n'
@@ -151,12 +162,17 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `Ied_uMcYZPg` | - | 16:16 | [Ep 05 | Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Introduction | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=Ied_uMcYZPg) — en: repeated token 'n'
 - [ ] `zsLL8txQYr4` | - | 16:20 | [Ep 03 | Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Introduction | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=zsLL8txQYr4) — en: repeated token 'n'
 - [ ] `1BmAWlTy590` | - | 15:58 | [Ep 02 | Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Introduction | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=1BmAWlTy590) — en: repeated token 'n'
+- [ ] `UbK8o2Yj_jw` | - | 15:54 | [Ep 01 | Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Introduction | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=UbK8o2Yj_jw) — en: repeated token 'n'
 - [ ] `FgI_ahjqX10` | - | 1:22:59 | [T.S.Balakrishna Sastrigal Award of Excellence on Sri Dushyanth Sridhar by TSB Family @TheSbkhanthan](https://www.youtube.com/watch?v=FgI_ahjqX10) — en: repeated token 'for'
 - [ ] `mH4Uv2Tp9gk` | - | 1:54:05 | [Muthuswamy Dikshitar  - A Genius Vaggeyakkara | Discourse on 'guru-guhAnanda' by Dushyanth Sridhar](https://www.youtube.com/watch?v=mH4Uv2Tp9gk) — ta: repeated token 'ஒன்னு'
 - [ ] `23loyYFq66M` | - | 25:31 | [Śrīrāmajayam (Saṅgīta Nṛtya) event by @AnahitaApoorva & Pranauti for 'Rāmāyaṇam' book release!](https://www.youtube.com/watch?v=23loyYFq66M) — kn: repeated token 'ರಾಮ'
 - [ ] `Jj_98t6MMQg` | - | 20:36 | ['Pariṣvaṅga Paṭṭābhiṣeka' (an excerpt) from @AnithaGuhasBharathanjali for 'Rāmāyaṇam' book release!](https://www.youtube.com/watch?v=Jj_98t6MMQg) — ta: repeated token 'രാം'
+- [ ] `14ApYdC9gaI` | - | 2:29:09 | [Harikatha | Sri Krishna Leela Tarangini (Narayana Teerta) by Dushyanth Sridhar with @AnahitaApoorva](https://www.youtube.com/watch?v=14ApYdC9gaI) — ta: repeated token 'మధుసూదన'
+- [ ] `cekwzaa6SC8` | - | 5:19 | [#AgrePashyami Dance Production | Guest 10 | B.Srinivasan, MD- @VikatanTVGroup | Address in Tamizh](https://www.youtube.com/watch?v=cekwzaa6SC8) — en: noise/foreign ratio 57%
+- [ ] `q6IiEKU_5hk` | - | 5:07 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Roshan](https://www.youtube.com/watch?v=q6IiEKU_5hk) — en: noise/foreign ratio 50%
+- [ ] `J0j9KNtSoFI` | - | 1:15:35 | [How much #Hindu #SanatanaDharma (Vedic) has the #Tamizh Culture been? with @RangarajPandeyOffical](https://www.youtube.com/watch?v=J0j9KNtSoFI) — en: noise/foreign ratio 35%
 
-## Misdetected caption language (55)
+## Misdetected caption language (76)
 
 - [ ] `IBxmK-iNp9c` | - | 21:58 | [Part 173 | Paduka Sahasram | Vedanta Desika| Shlokas 566 - 568 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=IBxmK-iNp9c) — available=[ta]
 - [ ] `8dlTvn1Xq7c` | - | 13:04 | [Part 172 | Paduka Sahasram | Vedanta Desika| Shlokas 562 - 565 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=8dlTvn1Xq7c) — available=[ta]
@@ -199,11 +215,17 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `nK_fLYA-VsQ` | - | 1:11:40 | [Appreciation of Ancient Indian Architecture AEP BSB LEVEL 1 e-CLASS 19 | Dushyanth Sridhar](https://www.youtube.com/watch?v=nK_fLYA-VsQ) — available=[hi]
 - [ ] `3rJfKmP_k4Y` | - | 1:13:25 | [Appreciation of Ancient Indian Architecture | AEP BSB LEVEL 1 e-CLASS 15 | Dushyanth Sridhar](https://www.youtube.com/watch?v=3rJfKmP_k4Y) — available=[hi]
 - [ ] `aH2Cd_2sUsg` | - | 1:52 | [‘HANUMAN CHALISA’ for our BORDERS from the #BayArea on a WEEK DAY 🙏🏽](https://www.youtube.com/watch?v=aH2Cd_2sUsg) — available=[hi]
+- [ ] `-YeTLzMOslM` | - | 4:05 | [WAQF amendments necessary? India is still secular? for @NewsGlitz](https://www.youtube.com/watch?v=-YeTLzMOslM) — available=[ko]
+- [ ] `ar67p_fkTdg` | - | 1:28 | [Is this the land of 'Periyar' (पॆरियार्) asked the anchor! FULL interview in @IBCTamil YT channel](https://www.youtube.com/watch?v=ar67p_fkTdg) — available=[ko]
 - [ ] `EJbfz949s-M` | - | 3:19 | [Trailer is HERE! For FULL Interview with Devendran, watch in @NewsGlitz channel | Dushyanth Sridhar](https://www.youtube.com/watch?v=EJbfz949s-M) — available=[ko]
+- [ ] `cIxBYCPdqM4` | - | 15:11 | [Ep 247 Yuddha Kandam | 'To anyone who seeks asylum, I shall provide' declares Rama' | Ramayana](https://www.youtube.com/watch?v=cIxBYCPdqM4) — available=[hi]
 - [ ] `WwA8PMgenv8` | - | 15:14 | [Ep 241 Yuddha Kandam | 'He is a traitor. He has deserted his brother boycott Vibheeshana' | Ramayana](https://www.youtube.com/watch?v=WwA8PMgenv8) — available=[hi]
 - [ ] `W9Z_D2fSccA` | - | 15:10 | [Ep 236 Yuddha Kandam | 'When the time of death is near, words of wisdom will never reach your ears'](https://www.youtube.com/watch?v=W9Z_D2fSccA) — available=[hi]
 - [ ] `AftaYy_6xUw` | - | 1:32:50 | [Śākuntalam (Sanskrit) FULL Movie | Payal | Shubham | Dir: Dushyanth Sridhar | Pro: DS & KT Srinivas](https://www.youtube.com/watch?v=AftaYy_6xUw) — available=[hi]
+- [ ] `jWpJBPiqlbE` | - | 16:17 | [Ep 58 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 14 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=jWpJBPiqlbE) — available=[te]
 - [ ] `ZZADaSE_-mQ` | - | 2:34 | [My FIRST हिन्दी podcast for @HyperQuest  Topic - मोक्ष के लिए कौन सा मार्ग चुनें ? Dushyanth Sridhar](https://www.youtube.com/watch?v=ZZADaSE_-mQ) — available=[hi]
+- [ ] `BH4CiDLU-YI` | - | 13:05 | [108 Divyadesam DD 2 Uraiyur | Dushyanth Sridhar](https://www.youtube.com/watch?v=BH4CiDLU-YI) — available=[hi]
+- [ ] `S4zwUpMGLSU` | - | 18:17 | [108 Divyadesam DD 1 Srirangam | Dushyanth Sridhar](https://www.youtube.com/watch?v=S4zwUpMGLSU) — available=[ar]
 - [ ] `GT_ZGKuFEpQ` | - | 12:29 | ['Pravachana Vachaspati' title on Sri Dushyanth Sridhar | Blessings by Sri VSK Swami & Nalli Chettiar](https://www.youtube.com/watch?v=GT_ZGKuFEpQ) — available=[ar]
 - [ ] `9HZND0Sa9yw` | - | 28:17 | [Interview in 'HINDI' by Sri Dushyanth Sridhar for @ETVBHARAT on 'RAMAYANAM (Vol 1)' @harpercollins](https://www.youtube.com/watch?v=9HZND0Sa9yw) — available=[hi]
 - [ ] `0xq5odppcBs` | - | 4:35 | [SUDARSHANA ASHTAKAM by Sri Vedanta Desika | Kṣīrajā & Kṣitijā (Desika Daya Sisyas) | Srivatsan Swami](https://www.youtube.com/watch?v=0xq5odppcBs) — available=[id]
@@ -213,181 +235,29 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `2eZAebtqeiQ` | - | 2:59 | [NYASA DASAKAM by Sri Vedanta Desika | Kṣīrajā & Kṣitijā (Desika Daya Sisyas) | Srivatsan Swami](https://www.youtube.com/watch?v=2eZAebtqeiQ) — available=[hi]
 - [ ] `IHXXoRdSSWE` | - | 14:39 | [Introduction to Gopala Vimshati | श्री कोबालविंसदि | Dushyanth Sridhar](https://www.youtube.com/watch?v=IHXXoRdSSWE) — available=[hi]
 - [ ] `vaVqRHWenQM` | - | 4:36 | [Stone-pelting in Ganesha Chaturthi processions. What could be the ROOT-CAUSE? @RepublicWorld](https://www.youtube.com/watch?v=vaVqRHWenQM) — available=[hi]
+- [ ] `lI4XIZI1FJc` | - | 1:38 | [When #astikas gathered in #Sydney on a Wednesday evening....for Sri Dushyanth Sridhar's discourse...](https://www.youtube.com/watch?v=lI4XIZI1FJc) — available=[id]
+- [ ] `wyzlawJhSpg` | - | 0:45 | [When Sri #Krishna was born in #Melbourne and was welcomed by the #Astikas in style!](https://www.youtube.com/watch?v=wyzlawJhSpg) — available=[mr]
+- [ ] `8uPbtUXMzvo` | - | 0:17 | [On a SUNDAY morning in #Dubai was a discourse....😀](https://www.youtube.com/watch?v=8uPbtUXMzvo) — available=[ar]
+- [ ] `lgnOlW0FLb4` | - | 2:06:12 | [Harikatha (Discourse) Prahlada Bhakti Vijayam (Tyagaraja) by Dushyanth Sridhar with @AnahitaApoorva](https://www.youtube.com/watch?v=lgnOlW0FLb4) — available=[ar]
+- [ ] `6H9uD02RAkA` | - | 2:33 | [Blessings by Kambavaridhi Ilangai Sri Jeyaraj Ayya (Tamil) on Sri Dushyanth Sridhar at #Hosur](https://www.youtube.com/watch?v=6H9uD02RAkA) — available=[id]
+- [ ] `V-QjwA_4-qE` | - | 1:03 | [#DesikaDaya organises #desikastotraparayanam on 25-Dec in #Chennai (Astika Samaj) All are welcome!](https://www.youtube.com/watch?v=V-QjwA_4-qE) — available=[hi]
+- [ ] `k3VfZ-KKUig` | - | 1:08:00 | [Upanyasam | Sundara Kandam | Navaratri | Desika Daya Sishyas Ft Rishi, Sarvesh, Srivardhan & Avyukth](https://www.youtube.com/watch?v=k3VfZ-KKUig) — available=[hi]
+- [ ] `YmhCMoMa8g8` | - | 5:23 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Srivardhan](https://www.youtube.com/watch?v=YmhCMoMa8g8) — available=[hi]
+- [ ] `YcaBvbuGiIY` | - | 4:49 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Rudhran](https://www.youtube.com/watch?v=YcaBvbuGiIY) — available=[hi]
+- [ ] `yepoqmWuP1U` | - | 4:47 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Srichharan](https://www.youtube.com/watch?v=yepoqmWuP1U) — available=[hi]
+- [ ] `_fQ9v_pSd9M` | - | 5:06 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Darsan](https://www.youtube.com/watch?v=_fQ9v_pSd9M) — available=[hi]
+- [ ] `vChTkIZKeTo` | - | 5:27 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Avyukth](https://www.youtube.com/watch?v=vChTkIZKeTo) — available=[th]
+- [ ] `nZynVE4QNLg` | - | 5:05 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Arun Venkat](https://www.youtube.com/watch?v=nZynVE4QNLg) — available=[hi]
+- [ ] `rx8-QO4yKSg` | - | 5:35 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Rishi](https://www.youtube.com/watch?v=rx8-QO4yKSg) — available=[hi]
+- [ ] `E8YX2-XK69k` | - | 5:24 | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Sarvesh](https://www.youtube.com/watch?v=E8YX2-XK69k) — available=[hi]
 
-## Not fetched (2391)
+## Not fetched (1994)
 
 - [ ] `gq4yFFDHG5Q` | - | - | [Part 174 | Paduka Sahasram | Vedanta Desika| Shlokas 569 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=gq4yFFDHG5Q) — Raw caption JSON not fetched
-- [ ] `WBAUzi27ywg` | - | - | [विष्णु सहस्रनामम् एऩ् सॊल्लप्पट्टदु? | Dushyanth | Vishnu Sahasranamam | Thanks @GuruChanakyaa](https://www.youtube.com/watch?v=WBAUzi27ywg) — Raw caption JSON not fetched
-- [ ] `p7WUngM5El8` | - | - | [Navaratri Day 6 | Vanjulavalli Thayar | Nachiyar Koil | Dushyanth Sridhar | Ramya Ramnarayan](https://www.youtube.com/watch?v=p7WUngM5El8) — Raw caption JSON not fetched
-- [ ] `xGlkb8NSpYY` | - | - | [108 Divyadesam DD 93 Thiruvananthapuram | Dushyanth Sridhar](https://www.youtube.com/watch?v=xGlkb8NSpYY) — Raw caption JSON not fetched
-- [ ] `4s-zqRU9_lA` | - | - | [Navaratri Day 5 | Ranganayaki Thayar | Srirangam | Dushyanth Sridhar | Ramya Ramnarayan](https://www.youtube.com/watch?v=4s-zqRU9_lA) — Raw caption JSON not fetched
-- [ ] `1cPbI4QntxE` | - | - | [तमिऴिलिरुन्दु तोऩ्ऱियदा कऩ्ऩडम्? Dushyanth Sridhar | Rangaraj Pandey | Thanks @GuruChanakyaa](https://www.youtube.com/watch?v=1cPbI4QntxE) — Raw caption JSON not fetched
-- [ ] `bDF4OZwHCNA` | - | - | [Navaratri Day 4 | Bhumadevi Thayar | Oppiliappan Koil | Dushyanth Sridhar | Ramya Ramnarayan](https://www.youtube.com/watch?v=bDF4OZwHCNA) — Raw caption JSON not fetched
-- [ ] `ArkGFY7TFHs` | - | - | [Navaratri Day 3 | Senjulakshmi Thayar | Ahobilam | Dushyanth Sridhar   Ramya Ramnarayan](https://www.youtube.com/watch?v=ArkGFY7TFHs) — Raw caption JSON not fetched
-- [ ] `q3IWwAJPgkc` | - | - | [108 Divyadesam DD 92 Thiruvallavazh | Dushyanth Sridhar](https://www.youtube.com/watch?v=q3IWwAJPgkc) — Raw caption JSON not fetched
-- [ ] `E72jarjh70Q` | - | - | [Navaratri Day 2 | Rakhuma Bai | Pandharpur | Dushyanth Sridhar | Ramya Ramnarayan](https://www.youtube.com/watch?v=E72jarjh70Q) — Raw caption JSON not fetched
-- [ ] `RAGLoD0HKgU` | - | - | [सिवऩुक्कुम् मुरुगरुक्कुम् इरामायणत्तिल् ऎऩ्ऩ तॊडर्बु? | Ramayana Rahasyangal 6 | Dushyanth Sridhar](https://www.youtube.com/watch?v=RAGLoD0HKgU) — Raw caption JSON not fetched
-- [ ] `eLM8w0zi6-g` | - | - | [Prabandha Sara Bodhani - E Lesson 05 | Dushyanth Sridhar](https://www.youtube.com/watch?v=eLM8w0zi6-g) — Raw caption JSON not fetched
-- [ ] `cP85rCoccA8` | - | - | [Ep 214 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 86 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=cP85rCoccA8) — Raw caption JSON not fetched
-- [ ] `xP2-71BnznE` | - | - | [108 Divyadesam DD 70 Ashtabhujakaram | Dushyanth Sridhar](https://www.youtube.com/watch?v=xP2-71BnznE) — Raw caption JSON not fetched
-- [ ] `6VM1e9lMbNs` | - | - | [Ep 213 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 85 Shloka 6 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=6VM1e9lMbNs) — Raw caption JSON not fetched
-- [ ] `MCXAI2sryJ0` | - | - | [Part 1 | नारायणीयत्तिल् रामायणम् | Dushyanth Sridhar Upanyasam | Kovai | Courtesy:  @DheiveegamTV](https://www.youtube.com/watch?v=MCXAI2sryJ0) — Raw caption JSON not fetched
-- [ ] `uC9nzFVdgiI` | - | - | [Ep 267 Yuddha Kandam | Rama has won over Bramha, Siva, Indra, Varuna, Vayu, Agni, Yama, how?](https://www.youtube.com/watch?v=uC9nzFVdgiI) — Raw caption JSON not fetched
-- [ ] `nL5zP_MF_QI` | - | - | [Ep 129 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 39 Shloka 7 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=nL5zP_MF_QI) — Raw caption JSON not fetched
-- [ ] `XCY2zS4rOSE` | - | - | [Introduction to Vedas | Bhu Suktam Part 1 | Dushyanth Sridhar](https://www.youtube.com/watch?v=XCY2zS4rOSE) — Raw caption JSON not fetched
-- [ ] `ghm5mNFiXGg` | - | - | [Ep 266 Yuddha Kandam | He is commanded by his devotees | 'Bhadrachala Rāmadās' is an example](https://www.youtube.com/watch?v=ghm5mNFiXGg) — Raw caption JSON not fetched
-- [ ] `Aa8iu1RZoVI` | - | - | [Ep 128 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 39 Shloka 4 - 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=Aa8iu1RZoVI) — Raw caption JSON not fetched
-- [ ] `I95xFqhn0-w` | - | - | [Ep 265 Yuddha Kandam | He steals our eyes and minds. So, he is 'Rama', But why 'virāma'? | Ramayana](https://www.youtube.com/watch?v=I95xFqhn0-w) — Raw caption JSON not fetched
-- [ ] `dRlcjhkLqVI` | - | - | [Ep 127 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 39 Shloka 1 - 3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=dRlcjhkLqVI) — Raw caption JSON not fetched
-- [ ] `9qEf3zX4lXc` | - | - | [Part 89 | Paduka Sahasram | Vedanta Desika | Shlokas 278 - 280 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=9qEf3zX4lXc) — Raw caption JSON not fetched
-- [ ] `jKufprhukeo` | - | - | [Introduction to Vedas | Sri Suktam Part 3 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=jKufprhukeo) — Raw caption JSON not fetched
-- [ ] `y2GrXsGTzHQ` | - | - | [Ep 264 Yuddha Kandam | He has beautiful eyes that bestow auspiciousness  Hence, 'Subheekshana'!](https://www.youtube.com/watch?v=y2GrXsGTzHQ) — Raw caption JSON not fetched
-- [ ] `BhyGu2YtZoQ` | - | - | [Ep 126 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 38 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=BhyGu2YtZoQ) — Raw caption JSON not fetched
-- [ ] `ci9ofaumAQw` | - | - | [Dry Fruit Kheer Ft @YogambalSundar & Dushyanth Sridhar | Sweet Special | Tamizh Book Release!](https://www.youtube.com/watch?v=ci9ofaumAQw) — Raw caption JSON not fetched
-- [ ] `-YeTLzMOslM` | - | - | [WAQF amendments necessary? India is still secular? for @NewsGlitz](https://www.youtube.com/watch?v=-YeTLzMOslM) — Raw caption JSON not fetched
-- [ ] `CMjzHg78aNM` | - | - | [Ep 263 Yuddha Kandam | Rama is the 'Tushta' which means he is accessible to all classes | Ramayana](https://www.youtube.com/watch?v=CMjzHg78aNM) — Raw caption JSON not fetched
-- [ ] `3QUBCdVrtc8` | - | - | [Ep 125 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 38 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=3QUBCdVrtc8) — Raw caption JSON not fetched
-- [ ] `RER7iKAt360` | - | - | [Ep 262 Yuddha Kandam | '10x10x10=1000' did you get the equation? Asks Shiva! | Ramayana](https://www.youtube.com/watch?v=RER7iKAt360) — Raw caption JSON not fetched
-- [ ] `Nz5VYNVxh1Q` | - | - | [Ep 124 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 37 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=Nz5VYNVxh1Q) — Raw caption JSON not fetched
-- [ ] `bKD_KOM4ue0` | - | - | [Part 88 | Paduka Sahasram | Vedanta Desika | Shlokas 270 - 277 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=bKD_KOM4ue0) — Raw caption JSON not fetched
-- [ ] `qjhzqwE1zHA` | - | - | [Ep 261 Yuddha Kandam | 'Rama's is the essence of Vishnu Sahasranama.  How? Asks Parvathi.](https://www.youtube.com/watch?v=qjhzqwE1zHA) — Raw caption JSON not fetched
-- [ ] `zXr95r9PPkc` | - | - | [Ep 123 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 37 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=zXr95r9PPkc) — Raw caption JSON not fetched
-- [ ] `MP5OPy4vh1I` | - | - | [108 Divyadesam DD 49 Thirumohoor | Dushyanth Sridhar](https://www.youtube.com/watch?v=MP5OPy4vh1I) — Raw caption JSON not fetched
-- [ ] `_Rxk3SlNJPE` | - | - | [Introduction to Vedas | Sri Suktam Part 2 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=_Rxk3SlNJPE) — Raw caption JSON not fetched
-- [ ] `J25xqRMBuI8` | - | - | [Ep 260 Yuddha Kandam | An energized Rama leaves for fighting Ravana. Is Aditya Hrudayam ancient?](https://www.youtube.com/watch?v=J25xqRMBuI8) — Raw caption JSON not fetched
-- [ ] `yZ_fwswYUXs` | - | - | [Ep 122 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 36 Shloka 8 - 11 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=yZ_fwswYUXs) — Raw caption JSON not fetched
-- [ ] `4i4gVqr0u7I` | - | - | [Ep 259 Yuddha Kandam | 'He comes in the lineage of Marichi, Kashyapa, Aditi. Know him as Divakara'](https://www.youtube.com/watch?v=4i4gVqr0u7I) — Raw caption JSON not fetched
-- [ ] `rF1t2G-WnrU` | - | - | [Ep 121 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 36 Shloka 4 - 7 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=rF1t2G-WnrU) — Raw caption JSON not fetched
-- [ ] `OoL6J4yYNFE` | - | - | [Day 3 | Part 2 | सुन्दर काण्डम् | Sundara Kandam | Tamizh Discourse | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=OoL6J4yYNFE) — Raw caption JSON not fetched
-- [ ] `ar67p_fkTdg` | - | - | [Is this the land of 'Periyar' (पॆरियार्) asked the anchor! FULL interview in @IBCTamil YT channel](https://www.youtube.com/watch?v=ar67p_fkTdg) — Raw caption JSON not fetched
 - [ ] `zP8bZVGD0_o` | - | - | [Ep 258 Yuddha Kandam | 'He is Manu, Soma, Ashwini Kumara, Prana and more’ | Ramayana](https://www.youtube.com/watch?v=zP8bZVGD0_o) — Raw caption JSON not fetched
-- [ ] `KiejtFMMrm0` | - | - | [Ep 249 Yuddha Kandam | 'Go fetch my bow and fire emitting arrows, I will teach the ocean a lesson'](https://www.youtube.com/watch?v=KiejtFMMrm0) — Raw caption JSON not fetched
-- [ ] `CFcKVQXAmgU` | - | - | [Ep 111 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 3 & 4 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=CFcKVQXAmgU) — Raw caption JSON not fetched
-- [ ] `CXVxHyu1ImE` | - | - | [Ep 248 Yuddha Kandam | Rama surrendered to the ocean king for permission  Did he relent?](https://www.youtube.com/watch?v=CXVxHyu1ImE) — Raw caption JSON not fetched
-- [ ] `n9NGicKZgfo` | - | - | [Ep 110 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 34 Shloka 1 & 2 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=n9NGicKZgfo) — Raw caption JSON not fetched
-- [ ] `HGuQyRlqv_U` | - | - | [Part 84 | Paduka Sahasram | Vedanta Desika | Shlokas 259 - 261 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=HGuQyRlqv_U) — Raw caption JSON not fetched
-- [ ] `uHoK2phFBO4` | - | - | [Introduction to Vedas | Part 1 | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=uHoK2phFBO4) — Raw caption JSON not fetched
-- [ ] `cIxBYCPdqM4` | - | - | [Ep 247 Yuddha Kandam | 'To anyone who seeks asylum, I shall provide' declares Rama' | Ramayana](https://www.youtube.com/watch?v=cIxBYCPdqM4) — Raw caption JSON not fetched
-- [ ] `188ItzMskxo` | - | - | [Ep 109 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 33 Shloka 6 - 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=188ItzMskxo) — Raw caption JSON not fetched
-- [ ] `tvKETB6COBY` | - | - | [108 Divyadesam DD 45 Thirupullani | Dushyanth Sridhar](https://www.youtube.com/watch?v=tvKETB6COBY) — Raw caption JSON not fetched
-- [ ] `Y0bAWo5inzE` | - | - | [#Podcast with RJ Sri #RajeshGowda (@Rajeshreveals) #Kannada (कन्नड) on #SrimadRamayanam](https://www.youtube.com/watch?v=Y0bAWo5inzE) — Raw caption JSON not fetched
-- [ ] `7BuzbVqWt1U` | - | - | [Ep 246 Yuddha Kandam | 'Hunter birds' - 'Tiger bear brāmhana' - 'Shibi birds' and more! | Ramayana](https://www.youtube.com/watch?v=7BuzbVqWt1U) — Raw caption JSON not fetched
-- [ ] `W9ajVX9PqwM` | - | - | [Ep 95 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 28 Shloka 1,2,3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=W9ajVX9PqwM) — Raw caption JSON not fetched
-- [ ] `nPInKHNL5Q4` | - | - | [Ep 232 Yuddha Kandam | 'Don't grieve like a common man, Trust in a Vanara, Victory is Sure'](https://www.youtube.com/watch?v=nPInKHNL5Q4) — Raw caption JSON not fetched
-- [ ] `4mZjffm-JV8` | - | - | [Ep 94 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 8 - 11 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=4mZjffm-JV8) — Raw caption JSON not fetched
-- [ ] `pPhF1gU2xqA` | - | - | [Ep 231 Yuddha Kandam | 'Inform Seetā, your Rama is coming soon' roared Rama | Ramayana](https://www.youtube.com/watch?v=pPhF1gU2xqA) — Raw caption JSON not fetched
-- [ ] `7UjVJcGKQ8Q` | - | - | [Ep 93 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 4 - 7 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7UjVJcGKQ8Q) — Raw caption JSON not fetched
-- [ ] `vnbZ4Q_Erkw` | - | - | [108 Divyadesam DD 39 Thiruvellakkulam | Dushyanth Sridhar](https://www.youtube.com/watch?v=vnbZ4Q_Erkw) — Raw caption JSON not fetched
-- [ ] `bkeGo_4E7KQ` | - | - | [Ep 230 Yuddha Kandam | 'O Hamsa! You will spot a priceless gem below the Simshupa tree' says Rama!](https://www.youtube.com/watch?v=bkeGo_4E7KQ) — Raw caption JSON not fetched
-- [ ] `wn7g-v9NHA4` | - | - | [Ep 92 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 27 Shloka 1,2,3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=wn7g-v9NHA4) — Raw caption JSON not fetched
-- [ ] `jaX9lo4mXro` | - | - | [Ep 229 Yuddha Kandam | The fire that has burnt Lanka is the 'sorrow caused by separation' fire!](https://www.youtube.com/watch?v=jaX9lo4mXro) — Raw caption JSON not fetched
-- [ ] `wj7uU3FIz1o` | - | - | [Ep 216 Sundara Kandam | If he doesn't come here in a month, he can assume 'I am dead' | Ramayana](https://www.youtube.com/watch?v=wj7uU3FIz1o) — Raw caption JSON not fetched
-- [ ] `7_wYop6oC5s` | - | - | [Ep 77 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 22 Shloka 5 - 11 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7_wYop6oC5s) — Raw caption JSON not fetched
-- [ ] `k3kMlusskwA` | - | - | [Critical Analysis of Purana | Class 3 |  Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=k3kMlusskwA) — Raw caption JSON not fetched
-- [ ] `koqWTbOrA6w` | - | - | [Ep 215 Sundara Kandam | 'With no one to protect, the crow sought asylum in Rama's feet'](https://www.youtube.com/watch?v=koqWTbOrA6w) — Raw caption JSON not fetched
-- [ ] `FI0_e1-wmVI` | - | - | [Ep 76 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 22 Shloka 1 - 4 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=FI0_e1-wmVI) — Raw caption JSON not fetched
-- [ ] `3Rbo6rfxUdk` | - | - | [Ep 214 Sundara Kandam | 'Even Indra abandoned his son', but why? | Ramayana](https://www.youtube.com/watch?v=3Rbo6rfxUdk) — Raw caption JSON not fetched
-- [ ] `7dJvzuQn3rY` | - | - | [Ep 75 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 21 Shloka 6 - 12 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=7dJvzuQn3rY) — Raw caption JSON not fetched
-- [ ] `JeFWehKW0js` | - | - | [Harikatha on ‘Thirumangai Azhwar’ by Sri Dushyanth Sridhar with Anahita Apoorva](https://www.youtube.com/watch?v=JeFWehKW0js) — Raw caption JSON not fetched
-- [ ] `XjYJhibct8c` | - | - | [Ep 213 Sundara Kandam | The criminal was a crow, But what was the crime? | Ramayana](https://www.youtube.com/watch?v=XjYJhibct8c) — Raw caption JSON not fetched
-- [ ] `5oZmeHx3GY8` | - | - | [Ep 74 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 21 Shloka 1 - 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=5oZmeHx3GY8) — Raw caption JSON not fetched
-- [ ] `Hot7ggdHsrA` | - | - | [Ep 61 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 15 Shloka 4,5 & 6 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=Hot7ggdHsrA) — Raw caption JSON not fetched
-- [ ] `j2IJtQ8o_RY` | - | - | [Harikatha on ‘Nammazhwarum Madhurakavi Azhwarum’ by Sri Dushyanth with Anahita Apoorva](https://www.youtube.com/watch?v=j2IJtQ8o_RY) — Raw caption JSON not fetched
-- [ ] `aO-DIY1AfbY` | - | - | [Ep 199 Sundara Kandam | Don't you listen to your ministers’ advice? Seetā rebukes Ravana! | Ramayana](https://www.youtube.com/watch?v=aO-DIY1AfbY) — Raw caption JSON not fetched
-- [ ] `8xYv8BWl4p8` | - | - | [Ep 60 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 15 Shloka 1,2 & 3 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=8xYv8BWl4p8) — Raw caption JSON not fetched
-- [ ] `tZ_TanPLR40` | - | - | [108 Divyadesam DD 28 Thiruvali Thirunagari | Dushyanth Sridhar](https://www.youtube.com/watch?v=tZ_TanPLR40) — Raw caption JSON not fetched
-- [ ] `cMmg1Pnh7l4` | - | - | [Ep 198 Sundara Kandam | 'Divert your attention from me onto your wives' Seetā advises Ravana!](https://www.youtube.com/watch?v=cMmg1Pnh7l4) — Raw caption JSON not fetched
-- [ ] `BMfTDPUaEno` | - | - | [Ep 59 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 14 Shloka 6  - 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=BMfTDPUaEno) — Raw caption JSON not fetched
-- [ ] `LjQLaOwSKR4` | - | - | [Ep 197 Sundara Kandam | 'This blade of grass is to construct your hut'   Seetā mocks at Ravana!](https://www.youtube.com/watch?v=LjQLaOwSKR4) — Raw caption JSON not fetched
-- [ ] `jWpJBPiqlbE` | - | - | [Ep 58 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 14 Shloka 1 - 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=jWpJBPiqlbE) — Raw caption JSON not fetched
-- [ ] `2mR6SpcjLDc` | - | - | [108 Divyadesam DD 27 Thiruchitrakoodam | Dushyanth Sridhar](https://www.youtube.com/watch?v=2mR6SpcjLDc) — Raw caption JSON not fetched
-- [ ] `IrGiNTm_Flw` | - | - | [Ep 196 Sundara Kandam | My Rama is a lion while you Ravana are a jackal, where is the comparison?](https://www.youtube.com/watch?v=IrGiNTm_Flw) — Raw caption JSON not fetched
-- [ ] `buwzpceTfX8` | - | - | [Ep 57 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 13 Shloka 7,8,9 &10 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=buwzpceTfX8) — Raw caption JSON not fetched
-- [ ] `9ZrZFeatPd0` | - | - | [108 Divyadesam DD 26 Thalai Sanga Nanmathiyam | Dushyanth Sridhar](https://www.youtube.com/watch?v=9ZrZFeatPd0) — Raw caption JSON not fetched
-- [ ] `C5hXsNZRKM4` | - | - | [108 Divyadesam DD 22 Therazhundur | Dushyanth Sridhar](https://www.youtube.com/watch?v=C5hXsNZRKM4) — Raw caption JSON not fetched
-- [ ] `c_ZVPwrM49I` | - | - | [Ep 177 Sundara Kandam | 'I am extremely hungry, Be my food' roared Surasa to Hanuman | Ramayana](https://www.youtube.com/watch?v=c_ZVPwrM49I) — Raw caption JSON not fetched
-- [ ] `gtrftERORt4` | - | - | [Ep 38 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 7 Shloka 9 & 10 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=gtrftERORt4) — Raw caption JSON not fetched
-- [ ] `t1pYEDaWaYI` | - | - | [Ep 176 Sundara Kandam | 'Ocean is grateful to Ikshwaku race while I am to your father' - Mainaka!](https://www.youtube.com/watch?v=t1pYEDaWaYI) — Raw caption JSON not fetched
-- [ ] `seQP_3mspK4` | - | - | [Ep 22 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 3 | Shloka 9 & 10 | Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=seQP_3mspK4) — Raw caption JSON not fetched
-- [ ] `LTKJnDL-SZ0` | - | - | [Ep 160 Kishkindha Kandam | Even if Vali was wrong was it right for Rama to shoot while in hiding !](https://www.youtube.com/watch?v=LTKJnDL-SZ0) — Raw caption JSON not fetched
-- [ ] `FSKpXoNaIKA` | - | - | [Ep 21 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 3 | Shloka 6,7 & 8 |Eng| Dushyanth Sridhar](https://www.youtube.com/watch?v=FSKpXoNaIKA) — Raw caption JSON not fetched
-- [ ] `BOCCesoEIik` | - | - | [108 Divyadesam DD 14 Thirucherai | Dushyanth Sridhar](https://www.youtube.com/watch?v=BOCCesoEIik) — Raw caption JSON not fetched
-- [ ] `9ALY-xD0YGQ` | - | - | [Ep 159 Kishkindha Kandam | 'I have committed mistakes  You have done the right thing' says Vali](https://www.youtube.com/watch?v=9ALY-xD0YGQ) — Raw caption JSON not fetched
-- [ ] `IoTrkqiRDzM` | - | - | [Ep 20 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Daśhakaṃ 3 | Shloka 4 & 5 | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=IoTrkqiRDzM) — Raw caption JSON not fetched
-- [ ] `SjTTuYNHhfw` | - | - | [Ep 158 Kishkindha Kandam | 'As a representative of Bharata, I have every right to question you'](https://www.youtube.com/watch?v=SjTTuYNHhfw) — Raw caption JSON not fetched
-- [ ] `UbK8o2Yj_jw` | - | - | [Ep 01 | Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Introduction | Eng | Dushyanth Sridhar](https://www.youtube.com/watch?v=UbK8o2Yj_jw) — Raw caption JSON not fetched
-- [ ] `Ai9b7qV3HA0` | - | - | [Ep 139 Aranya Kandam | Sabari offers herself to blazing fire while Rama Lakshmana watch her in awe](https://www.youtube.com/watch?v=Ai9b7qV3HA0) — Raw caption JSON not fetched
-- [ ] `jDzxvrHVYd0` | - | - | [108 Divyadesam DD 9 Kapisthalam Krishnaranya Kshetram | Dushyanth Sridhar](https://www.youtube.com/watch?v=jDzxvrHVYd0) — Raw caption JSON not fetched
-- [ ] `C0ZFPbbqsos` | - | - | [Ep 138 Aranya Kandam | 'My penance has borne fruit by seeing you' Sabari exclaims!](https://www.youtube.com/watch?v=C0ZFPbbqsos) — Raw caption JSON not fetched
-- [ ] `j_GGSqLdGjo` | - | - | [Ep 137 Aranya Kandam | 'Make friendship with Sugreeva' suggests a dying Kabandha](https://www.youtube.com/watch?v=j_GGSqLdGjo) — Raw caption JSON not fetched
-- [ ] `-nUJ0gcouZk` | - | - | [Ep 136 Aranya Kandam | Who performed the final rites for Jatayu, A scavenger entitled for this](https://www.youtube.com/watch?v=-nUJ0gcouZk) — Raw caption JSON not fetched
-- [ ] `AT1803w31oQ` | - | - | [Ep 135 Aranya Kandam | 'May your atma reach Vaikuntam' orders Rama, But can a human grant Moksha](https://www.youtube.com/watch?v=AT1803w31oQ) — Raw caption JSON not fetched
-- [ ] `1HygcvxuYP0` | - | - | [Dasavataras, Sudarshana Chakra & Tirupati Laddo | Kannada कन्नड podcast with @hamsavasishta](https://www.youtube.com/watch?v=1HygcvxuYP0) — Raw caption JSON not fetched
-- [ ] `ratEIBt8H_s` | - | - | [Ep 134 Aranya Kandam | 'Godavari lost her fame and regained it much later’, but when!](https://www.youtube.com/watch?v=ratEIBt8H_s) — Raw caption JSON not fetched
-- [ ] `pWRAZzlj3tw` | - | - | [108 Divyadesam DD 8 Thirukkoodalur | Dushyanth Sridhar](https://www.youtube.com/watch?v=pWRAZzlj3tw) — Raw caption JSON not fetched
-- [ ] `GEO4Gqn4jLU` | - | - | [Ep 133 Aranya Kandam | Rama and Lakshmana run to the spot,  Find Sita missing!](https://www.youtube.com/watch?v=GEO4Gqn4jLU) — Raw caption JSON not fetched
-- [ ] `Az_SRXQrIns` | - | - | [Ep 132 Aranya Kandam | Ravana pulled Sita by her hair, Bramha exclaims 'OPERATION SUCCESSFUL'](https://www.youtube.com/watch?v=Az_SRXQrIns) — Raw caption JSON not fetched
-- [ ] `62gjdXAmN_M` | - | - | [108 Divyadesam DD 7 Thirukkandiyur | Dushyanth Sridhar](https://www.youtube.com/watch?v=62gjdXAmN_M) — Raw caption JSON not fetched
-- [ ] `qfmz2GertuA` | - | - | [Ep 131 Aranya Kandam | Why didn't Vedavati's curse work on Ravana, Why didn't he die](https://www.youtube.com/watch?v=qfmz2GertuA) — Raw caption JSON not fetched
-- [ ] `rYrXlUkEUnQ` | - | - | [Ep 130 Aranya Kandam | 'Ravana holds Seetā by her hair & thighs' and carries her](https://www.youtube.com/watch?v=rYrXlUkEUnQ) — Raw caption JSON not fetched
-- [ ] `Fh_OXNEcRCI` | - | - | [Ep 129 Aranya Kandam | 'May the forest deities protect you' cries Lakshmana! | Dushyanth Sridhar](https://www.youtube.com/watch?v=Fh_OXNEcRCI) — Raw caption JSON not fetched
-- [ ] `Vfe--Iwu7ko` | - | - | [108 Divyadesam DD 6 Thirupper Nagar Appakudathan | Dushyanth Sridhar](https://www.youtube.com/watch?v=Vfe--Iwu7ko) — Raw caption JSON not fetched
-- [ ] `hNWYjwwrbQU` | - | - | [Ep 128 Aranya Kandam | 'You are an enemy in the disguise of a friend', Seetā abuses Lakshmana](https://www.youtube.com/watch?v=hNWYjwwrbQU) — Raw caption JSON not fetched
-- [ ] `KEroKldasTo` | - | - | [Ep 127 Aranya Kandam | Rama ran behind the deer, But for how long | Dushaynth Sridhar](https://www.youtube.com/watch?v=KEroKldasTo) — Raw caption JSON not fetched
-- [ ] `MQmETG2hCdc` | - | - | [All eyes not on Dhaka? Don't Hindu lives matter? ISKCON that feeds millions is ter*rist org?](https://www.youtube.com/watch?v=MQmETG2hCdc) — Raw caption JSON not fetched
-- [ ] `rWGNrCzwYG4` | - | - | [108 Divyadesam DD 5 Thiru Anbil | Dushyanth Sridhar](https://www.youtube.com/watch?v=rWGNrCzwYG4) — Raw caption JSON not fetched
-- [ ] `vMutGicLUbk` | - | - | [Ep 126 Aranya Kandam | 'This deer is surely Māreecha, I sense danger' warns Lakshmana](https://www.youtube.com/watch?v=vMutGicLUbk) — Raw caption JSON not fetched
-- [ ] `X6DALosyiRo` | - | - | [108 Divyadesam DD 4 Thiruvellarai | Dushyanth Sridhar](https://www.youtube.com/watch?v=X6DALosyiRo) — Raw caption JSON not fetched
-- [ ] `Dgmd7-WqzCg` | - | - | [Ep 125 Aranya Kandam | I shall die at the hands of Rama today, like how you will tomorrow](https://www.youtube.com/watch?v=Dgmd7-WqzCg) — Raw caption JSON not fetched
-- [ ] `HwpCHWYxR0Q` | - | - | [Ep 124 Aranya Kandam | He forgot about everything and everybody but, not of Seetā!](https://www.youtube.com/watch?v=HwpCHWYxR0Q) — Raw caption JSON not fetched
-- [ ] `YVUIDGChYxI` | - | - | [Ep 123 Aranya Kandam | 'Rama can never be won in a battle, even by you, Ravana' warns Akampana](https://www.youtube.com/watch?v=YVUIDGChYxI) — Raw caption JSON not fetched
-- [ ] `Od_fsY3-jQc` | - | - | [108 Divyadesam DD 3 Uthamar Kovil | Dushyanth Sridhar](https://www.youtube.com/watch?v=Od_fsY3-jQc) — Raw caption JSON not fetched
-- [ ] `EdWET1q5LtM` | - | - | [Ep 122 Aranya Kandam | 'Sita embraced Rama'   that embrace was, is and will be matchless!](https://www.youtube.com/watch?v=EdWET1q5LtM) — Raw caption JSON not fetched
-- [ ] `BH4CiDLU-YI` | - | - | [108 Divyadesam DD 2 Uraiyur | Dushyanth Sridhar](https://www.youtube.com/watch?v=BH4CiDLU-YI) — Raw caption JSON not fetched
-- [ ] `m-DOxsNaBB0` | - | - | [Ep 121 Aranya Kandam | '14,000 Ramas fought 14,000 demons', How was the battle? Dushyanth Sridhar](https://www.youtube.com/watch?v=m-DOxsNaBB0) — Raw caption JSON not fetched
-- [ ] `LjZY-1vZpvk` | - | - | [Ep 120 Aranya Kandam | 'How will Rama single handedly fight the demons '   the rishis wonder!](https://www.youtube.com/watch?v=LjZY-1vZpvk) — Raw caption JSON not fetched
-- [ ] `S4zwUpMGLSU` | - | - | [108 Divyadesam DD 1 Srirangam | Dushyanth Sridhar](https://www.youtube.com/watch?v=S4zwUpMGLSU) — Raw caption JSON not fetched
-- [ ] `0u5Q3B8GWJE` | - | - | [Ep 119 Aranya Kandam | 'Go and fight the brothers, bring me their blood' insists Soorpanakhā!](https://www.youtube.com/watch?v=0u5Q3B8GWJE) — Raw caption JSON not fetched
 - [ ] `pMNOteiHzMA` | - | - | [Ep 118 Aranya Kandam | 'I will eat up Sita! roars Soorpanakhā! | Dushyanth Sridhar](https://www.youtube.com/watch?v=pMNOteiHzMA) — Raw caption JSON not fetched
 - [ ] `NwdXV4OaW88` | - | - | [Ep 117 Aranya Kandam | 'Go to my brother who is without a wife' says Rama! | Dushyanth Sridhar](https://www.youtube.com/watch?v=NwdXV4OaW88) — Raw caption JSON not fetched
 - [ ] `lVF06rHbxZc` | - | - | [Ep 116 Aranya Kandam | 'I am the best,  You are the best.  Let us marry' – Soorpanakhā’s proposal!](https://www.youtube.com/watch?v=lVF06rHbxZc) — Raw caption JSON not fetched
-- [ ] `twweFT0VoI0` | - | - | [तिरुप्पुगऴिल् इरामायणम् | Thiruppugazhil Ramayanam | Sri Dushyanth Sridhar | Tamizh Upanyasam](https://www.youtube.com/watch?v=twweFT0VoI0) — Raw caption JSON not fetched
-- [ ] `SKXyfh0czrM` | - | - | [Ep 115 Aranya Kandam | Soorpanakhā ENTRY! | Ramayana | Dushyanth Sridhar](https://www.youtube.com/watch?v=SKXyfh0czrM) — Raw caption JSON not fetched
-- [ ] `DGhTxjHUb-Q` | - | - | [Ep 114 Aranya Kandam | Even the elephants couldn't withstand the cold, How will Bharata?](https://www.youtube.com/watch?v=DGhTxjHUb-Q) — Raw caption JSON not fetched
-- [ ] `BKcqjEDw4jI` | - | - | [Ep 113 Aranya Kandam | 'I haven't lost my father, but you have!' says Rama to Lakshmana, huh](https://www.youtube.com/watch?v=BKcqjEDw4jI) — Raw caption JSON not fetched
-- [ ] `GuqFv56ADXI` | - | - | [Ep 112 Aranya Kandam | 'I am Aruna's son, I am Sampathi's brother  My name is Jatayu' | Ramayana](https://www.youtube.com/watch?v=GuqFv56ADXI) — Raw caption JSON not fetched
-- [ ] `PLc3JMIT2i8` | - | - | [Ep 111 Aranya Kandam | 'Which Rama has come' asked Agastya! This is ignorance or arrogance](https://www.youtube.com/watch?v=PLc3JMIT2i8) — Raw caption JSON not fetched
-- [ ] `QhZDV-GDvCg` | - | - | [Ep 110 Aranya Kandam | Were Brāmhanas consuming meat in the past | Myth or truth? Dushyanth Sridhar](https://www.youtube.com/watch?v=QhZDV-GDvCg) — Raw caption JSON not fetched
-- [ ] `VstqQ6BuAo4` | - | - | [Ep 109 Aranya Kandam | 'May Vātāpi be digested', said Agastya as he caressed his tummy!](https://www.youtube.com/watch?v=VstqQ6BuAo4) — Raw caption JSON not fetched
-- [ ] `0vQOZW5FPOc` | - | - | [Ep 108 Aranya Kandam | ‘Sita narrates the story of a rishi turning into a warrior ’ But why?](https://www.youtube.com/watch?v=0vQOZW5FPOc) — Raw caption JSON not fetched
-- [ ] `davTnUO6o8E` | - | - | [Ep 107 Aranya Kandam | 'I didn't recognize you earlier Rama  Forgive me' cries Viradha!](https://www.youtube.com/watch?v=davTnUO6o8E) — Raw caption JSON not fetched
-- [ ] `K6hWo25y7y8` | - | - | [Ep 106 Aranya Kandam | 'My mother must be happy to see me suffer' Rama laments! Are you surprised](https://www.youtube.com/watch?v=K6hWo25y7y8) — Raw caption JSON not fetched
-- [ ] `GkocnixmOKY` | - | - | [Val-Covey: English Talk on '7 Habits (Stephen Covey) as seen by Valmiki in Sri Rama' @thewmggroup](https://www.youtube.com/watch?v=GkocnixmOKY) — Raw caption JSON not fetched
-- [ ] `kX_GMVP9unU` | - | - | [श्री कोबालविंसदि (Gopala Vimshati) by Swami Vedanta Desika | P1 | Upanyasam by Dushyanth Sridhar](https://www.youtube.com/watch?v=kX_GMVP9unU) — Raw caption JSON not fetched
-- [ ] `5q_wLOT0gr8` | - | - | [Ep 81 Ayodhya Kandam | 'Chitrakuta! Heaven on earth' | Dushyanth Sridhar](https://www.youtube.com/watch?v=5q_wLOT0gr8) — Raw caption JSON not fetched
-- [ ] `AD-LI1SCAnk` | - | - | [Paramatma: The Divine listener of Vishnu Sahasranamam | Krishan | #dushyanthsridhar](https://www.youtube.com/watch?v=AD-LI1SCAnk) — Raw caption JSON not fetched
-- [ ] `Uvl4oFDleL8` | - | - | [Ep 80 Ayodhya Kandam | Rama wakes up Lakshmana wait! Didn't Lakshmana not sleep for 14 years](https://www.youtube.com/watch?v=Uvl4oFDleL8) — Raw caption JSON not fetched
-- [ ] `U-dPI_lLkvU` | - | - | [Ep 79 Ayodhya Kandam | All went around in circles 'that night' except Rama and Seetā  But why?](https://www.youtube.com/watch?v=U-dPI_lLkvU) — Raw caption JSON not fetched
-- [ ] `-WYvvLwmCP4` | - | - | [Ep 78 Ayodhya Kandam | "You are my best friend, Guha' a moment to cherish for friendship!](https://www.youtube.com/watch?v=-WYvvLwmCP4) — Raw caption JSON not fetched
-- [ ] `zO3ry1B_2TQ` | - | - | [Ep 77  Ayodhya Kandam | Rama Sita Lakshman or the reverse  In which order did the trio walk](https://www.youtube.com/watch?v=zO3ry1B_2TQ) — Raw caption JSON not fetched
-- [ ] `R9-5mMMI9F0` | - | - | ['Govardhana Giridhari' (कोवर्दऩ किरिदारि) | Discourse in तमिऴ् | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=R9-5mMMI9F0) — Raw caption JSON not fetched
-- [ ] `m7k5fngZEIQ` | - | - | [Ep 48  Ayodhya Kandam  | What reason justified Manthara's vengeance on Rama | Dushyanth Sridhar](https://www.youtube.com/watch?v=m7k5fngZEIQ) — Raw caption JSON not fetched
-- [ ] `afO3a9rd89g` | - | - | [Ep 47 Ayodhya Kandam | Was Kausalyā and Kaikayi's love for Rama anyway different!  Dushyanth Sridhar](https://www.youtube.com/watch?v=afO3a9rd89g) — Raw caption JSON not fetched
-- [ ] `Hi0j72hyeAg` | - | - | [Ep 46  Ayodhya Kandam | Manthara enters Ayodhya! She throws a pearl necklace gifted to her! Why](https://www.youtube.com/watch?v=Hi0j72hyeAg) — Raw caption JSON not fetched
-- [ ] `O-BYxLupL6c` | - | - | [Vishnu Sahasranamam - SOLVES our problems' English talk by Sri Dushyanth Sridhar for @aradhanatalks](https://www.youtube.com/watch?v=O-BYxLupL6c) — Raw caption JSON not fetched
-- [ ] `3KhIw2Kq8N8` | - | - | [Ep 45  Ayodhya Kandam | Seetā and Rama perform Arādhanā to their family deity! Who is that](https://www.youtube.com/watch?v=3KhIw2Kq8N8) — Raw caption JSON not fetched
-- [ ] `6vye3iZ6rH0` | - | - | [Ep 44  Ayodhya Kandam | Bharata had left to his maternal home | Why did Shatrugna go with him?](https://www.youtube.com/watch?v=6vye3iZ6rH0) — Raw caption JSON not fetched
-- [ ] `RcVe_5BbUNM` | - | - | [Ep 22 | Bala Kandam | What was Dasharatha's worry in sending Rama with Vishwamitra?](https://www.youtube.com/watch?v=RcVe_5BbUNM) — Raw caption JSON not fetched
-- [ ] `XkBW9U-h4WY` | - | - | [Part  12 | 108 तिव्य तेसङ्गळ् | पाण्डिय नाट्टु तिव्य तेसङ्गळ् | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=XkBW9U-h4WY) — Raw caption JSON not fetched
-- [ ] `augtS_7EOVE` | - | - | [Ep 21 | Bala Kandam  What was Rama's age while he left with Vishwamitra](https://www.youtube.com/watch?v=augtS_7EOVE) — Raw caption JSON not fetched
-- [ ] `fWNa6rJb5Rg` | - | - | [Part  11 | 108 तिव्य तेसङ्गळ् | नडुनाट्टु तिव्य तेसङ्गळ् | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=fWNa6rJb5Rg) — Raw caption JSON not fetched
-- [ ] `Je2ZLynuF1k` | - | - | [Ep 20 | Bala Kandam | Vishwamitra asked for Rama  Did he know Rama was Paramātmā](https://www.youtube.com/watch?v=Je2ZLynuF1k) — Raw caption JSON not fetched
-- [ ] `_U3ukzt-S8I` | - | - | [Part  10 | 108 तिव्य तेसङ्गळ् | सोऴनाट्टु तिव्य तेसङ्गळ् | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=_U3ukzt-S8I) — Raw caption JSON not fetched
-- [ ] `EQ_I560lgn0` | - | - | [Ep 19 | Bala Kandam | Vishwamitra abandoned his daughter  Did he invent the Gayatri Mantra](https://www.youtube.com/watch?v=EQ_I560lgn0) — Raw caption JSON not fetched
-- [ ] `fM7UHbTIeME` | - | - | [Book release function of 'Rāmāyaṇam (Vol 1)' by Sri Dushyanth Sridhar for HarperCollins](https://www.youtube.com/watch?v=fM7UHbTIeME) — Raw caption JSON not fetched
-- [ ] `2nPXQLJPVio` | - | - | [Exclusive Interview on 'Rāmāyaṇam (Vol 1)' with Rahul & Anand for @cnnnews18](https://www.youtube.com/watch?v=2nPXQLJPVio) — Raw caption JSON not fetched
-- [ ] `evdt3mMWKY4` | - | - | [Rāmāyaṇam book-release at NGS (Chennai) on 22-June'24 in the presence of 8 'Guests of Honour'](https://www.youtube.com/watch?v=evdt3mMWKY4) — Raw caption JSON not fetched
-- [ ] `n0yaB5ZmtOE` | - | - | [Purusha suktam invoked in Puranas | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=n0yaB5ZmtOE) — Raw caption JSON not fetched
 - [ ] `1XtM37z9zcs` | - | - | [How Did Brahma turn the Curse into a Blessing? | Dushyanth Sridhar](https://www.youtube.com/watch?v=1XtM37z9zcs) — Raw caption JSON not fetched
 - [ ] `WB0Oucogp2E` | - | - | [Purusha Suktham Echoes Through All Vedas | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=WB0Oucogp2E) — Raw caption JSON not fetched
 - [ ] `MjaRPZXQmAI` | - | - | [Episode - 02 | Sri Suktam with Dushyanth Sridhar | Part - 1 | English](https://www.youtube.com/watch?v=MjaRPZXQmAI) — Raw caption JSON not fetched
@@ -396,43 +266,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `QpClZklsT0k` | - | - | [Episode - 13 | Purusha Suktam with Dushyanth Sridhar | Part - 1 | English Lecture](https://www.youtube.com/watch?v=QpClZklsT0k) — Raw caption JSON not fetched
 - [ ] `nlh8ZgI6PcE` | - | - | [Part 3 | Sundara Kanda Upanyasam in तमिऴ् by Sri Dushyanth Sridhar for  @sastrasatsangh1605](https://www.youtube.com/watch?v=nlh8ZgI6PcE) — Raw caption JSON not fetched
 - [ ] `0z33-Npe4FE` | - | - | [Part 2 | Sundara Kanda Upanyasam in तमिऴ् by Sri Dushyanth Sridhar for @sastrasatsangh1605](https://www.youtube.com/watch?v=0z33-Npe4FE) — Raw caption JSON not fetched
-- [ ] `iOSZsWlNiKY` | - | - | [Part 1 | Sundara Kanda Upanyasam in तमिऴ् by Sri Dushyanth Sridhar for @sastrasatsangh1605](https://www.youtube.com/watch?v=iOSZsWlNiKY) — Raw caption JSON not fetched
-- [ ] `0LKogOYVFOI` | - | - | [Part 3 | "रामायणत्तिल् 18 रहस्यङ्गळ्" | 18 Secrets in the 'RAMAYANA' Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=0LKogOYVFOI) — Raw caption JSON not fetched
-- [ ] `VauF0mlKxUs` | - | - | [Ramayanam (P1) in English for @harpercollins releases on 22-Jun'24 in Chennai. Need your blessings!](https://www.youtube.com/watch?v=VauF0mlKxUs) — Raw caption JSON not fetched
-- [ ] `WHc_nRLIz5k` | - | - | [Part 2 | "रामायणत्तिल् 18 रहस्यङ्गळ्" | 18 Secrets in the 'RAMAYANA' Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=WHc_nRLIz5k) — Raw caption JSON not fetched
-- [ ] `c5g_XoQOdK0` | - | - | [Part 1 | "रामायणत्तिल् 18 रहस्यङ्गळ्" | 18 Secrets in the 'RAMAYANA' Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=c5g_XoQOdK0) — Raw caption JSON not fetched
-- [ ] `Bn_f0XSOpzo` | - | - | [Lord Ram comes in the lineage called the Suryavaṃsa.. | Ram Lalla's 'Surya Tilak'](https://www.youtube.com/watch?v=Bn_f0XSOpzo) — Raw caption JSON not fetched
-- [ ] `fp3RAw6NyEk` | - | - | [Did Valmiki actually compose Ramayana, as it happened | Bala Kandam  - Epi - 2](https://www.youtube.com/watch?v=fp3RAw6NyEk) — Raw caption JSON not fetched
-- [ ] `14ApYdC9gaI` | - | - | [Harikatha | Sri Krishna Leela Tarangini (Narayana Teerta) by Dushyanth Sridhar with @AnahitaApoorva](https://www.youtube.com/watch?v=14ApYdC9gaI) — Raw caption JSON not fetched
-- [ ] `ZIcY4A0xG6g` | - | - | [Have you heard of a river called Ramayana and an ocean called Rama | Bala Kadam - EPI 1](https://www.youtube.com/watch?v=ZIcY4A0xG6g) — Raw caption JSON not fetched
-- [ ] `MN1sk_3exSo` | - | - | [Harikatha on Gita Govindam (Astapadi) Dushyanth Sridhar with @AnahitaApoorva](https://www.youtube.com/watch?v=MN1sk_3exSo) — Raw caption JSON not fetched
-- [ ] `FJHCr99yaCk` | - | - | [Harikatha on SriRamaCharitra Manjari (#raghavendraswami) Dushyanth Sridhar @Sivasri_Skandaprasad](https://www.youtube.com/watch?v=FJHCr99yaCk) — Raw caption JSON not fetched
-- [ ] `SH3ZAepFo8Y` | - | - | [तमिऴर्गळुक्कुम् रामायणत्तुक्कुम् उळ्ळ तॊडर्बु ऎऩ्ऩ ? | Dushyanth Sridhar](https://www.youtube.com/watch?v=SH3ZAepFo8Y) — Raw caption JSON not fetched
-- [ ] `S_MlntTdDEY` | - | - | [Dharma shall protect those who protect Dharma | Purusha Suktam with Dushyanth Sridhar](https://www.youtube.com/watch?v=S_MlntTdDEY) — Raw caption JSON not fetched
-- [ ] `vrKeGSqQP-M` | - | - | [To receive notifications on the RAMAYANA book (English) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=vrKeGSqQP-M) — Raw caption JSON not fetched
-- [ ] `x0VW3vOEE38` | - | - | [पुराणङ्गळ् मूलम् वेदत्तै कऱ्ऱु कॊडुक्क वेण्डुम् |  उबऩ्यासम् - 6 | Dushyanth Sridhar](https://www.youtube.com/watch?v=x0VW3vOEE38) — Raw caption JSON not fetched
-- [ ] `N42ECZsoCAE` | - | - | [वेदाच्चार्यर्गळ् उरैक्कुम् पुरुष सुक्तत्तिऩ् पॆरुमैगळ्! उबऩ्यासम् - 5 | Dushyanth Sridhar](https://www.youtube.com/watch?v=N42ECZsoCAE) — Raw caption JSON not fetched
-- [ ] `fgzzKDhicZs` | - | - | [Brahminical hegemony changed (to accept the award)? EVR & Sri Rama on the same stage? with @NDTV](https://www.youtube.com/watch?v=fgzzKDhicZs) — Raw caption JSON not fetched
-- [ ] `_88AuUTwClM` | - | - | [कण्णाग कण् कॊडुप्पवर् ऎम् पॆरुमाऩ् | उबऩ्यासम् - 4 | Dushyanth Sridhar](https://www.youtube.com/watch?v=_88AuUTwClM) — Raw caption JSON not fetched
-- [ ] `q_MoT8n-GwI` | - | - | [21 Discourses in 21 Days across #Australia & #NewZealand by Sri DUSHYANTH SRIDHAR - Super tour!](https://www.youtube.com/watch?v=q_MoT8n-GwI) — Raw caption JSON not fetched
-- [ ] `5dpeDBUPDI0` | - | - | [पुरुष सूक्तम् केट्टाल् निऩैत्तदु नडक्कुमा ? ऎप्पडि ? उबऩ्यासम् - 3 | Dushyanth Sridhar](https://www.youtube.com/watch?v=5dpeDBUPDI0) — Raw caption JSON not fetched
-- [ ] `lI4XIZI1FJc` | - | - | [When #astikas gathered in #Sydney on a Wednesday evening....for Sri Dushyanth Sridhar's discourse...](https://www.youtube.com/watch?v=lI4XIZI1FJc) — Raw caption JSON not fetched
-- [ ] `galzns4KUvs` | - | - | [वेदम् ऎल्लोरुक्कुम् पलऩ् कॊडुक्कुम् | उबऩ्यासम् - 2 | Dushyanth Sridhar](https://www.youtube.com/watch?v=galzns4KUvs) — Raw caption JSON not fetched
-- [ ] `3XYmkHxHkNg` | - | - | [Vedas Behind the Ramayana 🙏Episode - 12 | Purusha Suktam with Dushyanth Sridhar](https://www.youtube.com/watch?v=3XYmkHxHkNg) — Raw caption JSON not fetched
-- [ ] `wyzlawJhSpg` | - | - | [When Sri #Krishna was born in #Melbourne and was welcomed by the #Astikas in style!](https://www.youtube.com/watch?v=wyzlawJhSpg) — Raw caption JSON not fetched
-- [ ] `C3VL9VOokSY` | - | - | [पुरुष सूक्तत्तिऩ् पॆरुमैगळ्  | उबऩ्यासम् - 1 💯 | Dushyanth Sridhar](https://www.youtube.com/watch?v=C3VL9VOokSY) — Raw caption JSON not fetched
-- [ ] `ssmViMWJNWs` | - | - | [Episode - 11 Purusha Suktam with Dushyanth Sridhar | Part - 3 | English Lecture](https://www.youtube.com/watch?v=ssmViMWJNWs) — Raw caption JSON not fetched
-- [ ] `uPSniJfW9io` | - | - | [Episode - 10 Purusha Suktam with Dushyanth Sridhar | Part - 3 | English Lecture](https://www.youtube.com/watch?v=uPSniJfW9io) — Raw caption JSON not fetched
-- [ ] `D8yfFU25Vgs` | - | - | [Episode - 9 Purusha Suktam with Dushyanth Sridhar | English Lecture](https://www.youtube.com/watch?v=D8yfFU25Vgs) — Raw caption JSON not fetched
-- [ ] `8uPbtUXMzvo` | - | - | [On a SUNDAY morning in #Dubai was a discourse....😀](https://www.youtube.com/watch?v=8uPbtUXMzvo) — Raw caption JSON not fetched
-- [ ] `lgnOlW0FLb4` | - | - | [Harikatha (Discourse) Prahlada Bhakti Vijayam (Tyagaraja) by Dushyanth Sridhar with @AnahitaApoorva](https://www.youtube.com/watch?v=lgnOlW0FLb4) — Raw caption JSON not fetched
-- [ ] `Gd6mM724jZc` | - | - | ["Who is #SwamiNarayan? What does BAPS mandir in #AbuDhabi mean to us?" Dushyanth on @indiatoday](https://www.youtube.com/watch?v=Gd6mM724jZc) — Raw caption JSON not fetched
-- [ ] `BDOvtdjKpPY` | - | - | [Harikatha (Discourse) on Purandaradasa Charitram by Dushyanth Sridhar with @AnahitaApoorva](https://www.youtube.com/watch?v=BDOvtdjKpPY) — Raw caption JSON not fetched
-- [ ] `h68vDegzR-Y` | - | - | [Thanks to Sri K Annamalai & Sri J Sai Deepak for the words of appreciation & wishes](https://www.youtube.com/watch?v=h68vDegzR-Y) — Raw caption JSON not fetched
-- [ ] `AgISVFvZEyk` | - | - | [Harikatha (Discourse) on Bhadrachala Ramadasa Charitram by Dushyanth Sridhar with @CarnaticTwinsArchanaAarathi](https://www.youtube.com/watch?v=AgISVFvZEyk) — Raw caption JSON not fetched
-- [ ] `6NdIQlk2UUg` | - | - | [Harikatha (Discourse) on Tulasidas Charitram by Dushyanth Sridhar with @AnahitaApoorva in #Tamil](https://www.youtube.com/watch?v=6NdIQlk2UUg) — Raw caption JSON not fetched
-- [ ] `fCeHdD4aSv4` | - | - | [#HanumanChalisa | An excerpt from our #Harikatha on #Tulasidas Charitram with @AnahitaApoorva](https://www.youtube.com/watch?v=fCeHdD4aSv4) — Raw caption JSON not fetched
-- [ ] `uRBWgREyVOg` | - | - | [Watch ‎@svbc2tamil  every day at 8 AM from tmrw | Vedatthin Suvai Payan](https://www.youtube.com/watch?v=uRBWgREyVOg) — Raw caption JSON not fetched
 - [ ] `OAjkMDzyksk` | - | - | [English Lecture on #Bharat - An amalgam of knowledge & arts for @strsastrauniversity Thanjavur](https://www.youtube.com/watch?v=OAjkMDzyksk) — Raw caption JSON not fetched
 - [ ] `FNGYvuxh6f0` | - | - | [Harikatha on 'ChandrayAn' for @Ragamalikatv (MMU 2023) | Dushyanth Sridhar with @AnahitaApoorva](https://www.youtube.com/watch?v=FNGYvuxh6f0) — Raw caption JSON not fetched
 - [ ] `K5y8dE7wfGo` | - | - | [Rama's name is recited in #Kashi. After #Ayodhya, it is now #Gyanvapi - For @TimesNow](https://www.youtube.com/watch?v=K5y8dE7wfGo) — Raw caption JSON not fetched
@@ -441,83 +274,12 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `nZ06g6xRrAY` | - | - | [What is #pranapratishta? Is it mandated for North Temple? Dushyanth Sridhar @PuthiyaThalaimuraiTV](https://www.youtube.com/watch?v=nZ06g6xRrAY) — Raw caption JSON not fetched
 - [ ] `YaEQBXtyRkI` | - | - | ["Why was 22-Jan chosen for the #pranapratishta in Ayodhya?" | Dushyanth Sridhar @News18Tamilnadu](https://www.youtube.com/watch?v=YaEQBXtyRkI) — Raw caption JSON not fetched
 - [ ] `T8nLOgz2gkM` | - | - | ["Importance of Ayodhya & Srirangam" | Dushyanth Sridhar in @NewsFirstKannada](https://www.youtube.com/watch?v=T8nLOgz2gkM) — Raw caption JSON not fetched
-- [ ] `laowDTG16ng` | - | - | [Vedanta Desika's 'Raghuveera Gadyam' recited in Bengaluru for @srjbtkshetra | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=laowDTG16ng) — Raw caption JSON not fetched
-- [ ] `aD6_PzkBEY0` | - | - | [Part 8 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=aD6_PzkBEY0) — Raw caption JSON not fetched
-- [ ] `isTiH1noqas` | - | - | [Desika Daya Sishyas | Roshan, Srivardhan, Sricharan, Sarvesh | Tamizh Discourses | SUDARSAN T.Nagar](https://www.youtube.com/watch?v=isTiH1noqas) — Raw caption JSON not fetched
-- [ ] `mpYsbxlPQy0` | - | - | [PM Modi visits #Srirangam & #Guruvayur. What is the message? Religion or/and politics? @indiatoday](https://www.youtube.com/watch?v=mpYsbxlPQy0) — Raw caption JSON not fetched
-- [ ] `3CPkWBdXf6w` | - | - | [Part 7 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=3CPkWBdXf6w) — Raw caption JSON not fetched
-- [ ] `GYg4QTd2AOs` | - | - | [Part 6 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=GYg4QTd2AOs) — Raw caption JSON not fetched
-- [ ] `mKN9FrSuUpQ` | - | - | [Part 5 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=mKN9FrSuUpQ) — Raw caption JSON not fetched
-- [ ] `VhoPxGsZ_Oo` | - | - | [FINAL | आण्डाळ् तिरुक्कल्याणम् | Dushyanth Sridhar, DD Sishyas Ft  @NatyaSankalpaa @AnahitaApoorva](https://www.youtube.com/watch?v=VhoPxGsZ_Oo) — Raw caption JSON not fetched
-- [ ] `70jYysJVe1M` | - | - | [Ep 292 | Yuddha Kandam | 'The DAY of Rama Pattabhisheka' - May auspiciousness touch each one of you](https://www.youtube.com/watch?v=70jYysJVe1M) — Raw caption JSON not fetched
-- [ ] `rYMHHaUvmKo` | - | - | [P30 | वङ्गक् कडल् कडैन्द | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=rYMHHaUvmKo) — Raw caption JSON not fetched
-- [ ] `xq3KbXccu4U` | - | - | [P29 | सिऱ्ऱञ् जिऱुगाले | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=xq3KbXccu4U) — Raw caption JSON not fetched
-- [ ] `U3SWWYsv5bw` | - | - | [Ep 291 | Yuddha Kandam | 'If you wish to marry someone please do' Rama said to Seeta](https://www.youtube.com/watch?v=U3SWWYsv5bw) — Raw caption JSON not fetched
-- [ ] `NgulJFUd_dY` | - | - | [Ep 290 | Yuddha Kandam | Who hasn't committed mistakes?](https://www.youtube.com/watch?v=NgulJFUd_dY) — Raw caption JSON not fetched
-- [ ] `Dg06KPSMwis` | - | - | [P28 | कऱवैगळ् पिऩ्सॆऩ्ऱु | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=Dg06KPSMwis) — Raw caption JSON not fetched
-- [ ] `n35vkQYVjqA` | - | - | [P27 | कूडारै वॆल्लुम् | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=n35vkQYVjqA) — Raw caption JSON not fetched
-- [ ] `Y1eFZFrY8kA` | - | - | [Ep 289 | Yuddha Kandam | 'He is Paramatma (Narayana)' exclaims Mandodari](https://www.youtube.com/watch?v=Y1eFZFrY8kA) — Raw caption JSON not fetched
-- [ ] `NtpbgEcpAY8` | - | - | [P26 | माले! मणिवण्णा! | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=NtpbgEcpAY8) — Raw caption JSON not fetched
-- [ ] `xqWaWdcuauQ` | - | - | [Ep 288 | Yuddha Kandam | Mandodari comes with her hair open to rebuke, but ends up praising him](https://www.youtube.com/watch?v=xqWaWdcuauQ) — Raw caption JSON not fetched
-- [ ] `qP1Ni-hT6Og` | - | - | [Ep 287 | Yuddha Kandam | Four shlokas of Gayatri Ramayana](https://www.youtube.com/watch?v=qP1Ni-hT6Og) — Raw caption JSON not fetched
-- [ ] `N_40GE8vso4` | - | - | [P25 | ऒरुत्ति मगऩाय्प् पिऱन्दु | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=N_40GE8vso4) — Raw caption JSON not fetched
-- [ ] `ov-W1iwECbc` | - | - | [P24 | अऩ्ऱिव्वुलगमळन्दाय् | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=ov-W1iwECbc) — Raw caption JSON not fetched
-- [ ] `5riN3FXg2G8` | - | - | [Ep 286 | Yuddha Kandam | Four shlokas of Gayatri Ramayana](https://www.youtube.com/watch?v=5riN3FXg2G8) — Raw caption JSON not fetched
-- [ ] `r-1lLmMwau0` | - | - | [Harikatha on Chandrayaan by Dushyanth Sridhar &  ‎@AnahitaApoorva  for ‎@Ragamalikatv](https://www.youtube.com/watch?v=r-1lLmMwau0) — Raw caption JSON not fetched
-- [ ] `nEoL1C3pR8w` | - | - | [P23 | मारि मुलैमुऴञ्जिल् | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=nEoL1C3pR8w) — Raw caption JSON not fetched
-- [ ] `A-tAV6iidmg` | - | - | [Ep 285 | Yuddha Kandam | Four shlokas of Gayatri Ramayana](https://www.youtube.com/watch?v=A-tAV6iidmg) — Raw caption JSON not fetched
-- [ ] `vnIo9ivsb44` | - | - | [P22 | अङ्गण्मा ञालत्तु | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=vnIo9ivsb44) — Raw caption JSON not fetched
-- [ ] `mqUHw5ad8ss` | - | - | [Ep 284 | Yuddha Kandam | Four shlokas of Gayatri Ramayana](https://www.youtube.com/watch?v=mqUHw5ad8ss) — Raw caption JSON not fetched
-- [ ] `e5FDDQABjgo` | - | - | [P21 | एऱ्ऱ कलङ्गळ् | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=e5FDDQABjgo) — Raw caption JSON not fetched
-- [ ] `VvtpJ0NU0hw` | - | - | [Ep 283 | Yuddha Kandam | Four shlokas of Gayatri Ramayana](https://www.youtube.com/watch?v=VvtpJ0NU0hw) — Raw caption JSON not fetched
-- [ ] `lwy17nJlgCY` | - | - | [Ep 282 | Yuddha Kandam | Four shlokas of Gayatri Ramayana](https://www.youtube.com/watch?v=lwy17nJlgCY) — Raw caption JSON not fetched
-- [ ] `D4VSo9kKl2Q` | - | - | [P20 | मुप्पत्तु मूवर् | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=D4VSo9kKl2Q) — Raw caption JSON not fetched
-- [ ] `rfjKJIRD4nc` | - | - | [P19 | कुत्तु विळक्कॆरिय | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=rfjKJIRD4nc) — Raw caption JSON not fetched
-- [ ] `ML1PqCQBuqc` | - | - | [Ep 281 | Yuddha Kandam | What is Gayatri Ramayana? A well-guarded secret](https://www.youtube.com/watch?v=ML1PqCQBuqc) — Raw caption JSON not fetched
-- [ ] `r3bR2mdnaqY` | - | - | [P18 | उन्दुमद कळिऱ्ऱऩ् | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=r3bR2mdnaqY) — Raw caption JSON not fetched
-- [ ] `LMDQ-hX8rko` | - | - | [Ep 280 | Yuddha Kandam | Rama is commanded by his devotees. Rama gives himself to his devotees.](https://www.youtube.com/watch?v=LMDQ-hX8rko) — Raw caption JSON not fetched
-- [ ] `21i75TfKbcs` | - | - | ["Valmiki Airport is the apt name. Sabari & Guha are honored too" Dushyanth to @TimesNow](https://www.youtube.com/watch?v=21i75TfKbcs) — Raw caption JSON not fetched
-- [ ] `E2svJEOQU6s` | - | - | [P17 | अम्बरमे तण्णीरे | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=E2svJEOQU6s) — Raw caption JSON not fetched
-- [ ] `BQ1KJk_blEY` | - | - | [Ep 279 | Yuddha Kandam | Rama wins Hanuman through love. Rama wins Māreecha through power.](https://www.youtube.com/watch?v=BQ1KJk_blEY) — Raw caption JSON not fetched
-- [ ] `MtEmlQyNJ2c` | - | - | [Ep 278 | Yuddha Kandam | Rama is the 'SOMA' and 'AMRITA'. He also grants moksha to his devotees.](https://www.youtube.com/watch?v=MtEmlQyNJ2c) — Raw caption JSON not fetched
 - [ ] `RWY87rLrYzU` | - | - | [P16 | नायगऩाय् निऩ्ऱ | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=RWY87rLrYzU) — Raw caption JSON not fetched
 - [ ] `htvI7wzve68` | - | - | [Ep 277 | Yuddha Kandam | Rama performed many yagnas and gave charity. He drank the soma juice too.](https://www.youtube.com/watch?v=htvI7wzve68) — Raw caption JSON not fetched
 - [ ] `_cPOx-Fo0x0` | - | - | [P15 | ऎल्ले इळङ्गिळिये | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=_cPOx-Fo0x0) — Raw caption JSON not fetched
 - [ ] `Fw0lc4P1wts` | - | - | [P14 | उङ्गळ् पुऴैक्कडै | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=Fw0lc4P1wts) — Raw caption JSON not fetched
 - [ ] `m49Ymc_RrKs` | - | - | [Ep 276 | Yuddha Kandam | Rama heads back to Vaikunta taking the entire 'Ayodhya' along. Possible?](https://www.youtube.com/watch?v=m49Ymc_RrKs) — Raw caption JSON not fetched
 - [ ] `r0BXu1czwKY` | - | - | [Ep 275 | Yuddha Kandam | He is Sudarshana for his form is attractive.](https://www.youtube.com/watch?v=r0BXu1czwKY) — Raw caption JSON not fetched
-- [ ] `YQliU-TkjxU` | - | - | [P13 | पुळ्ळिऩ्वाय् कीण्डाऩै | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=YQliU-TkjxU) — Raw caption JSON not fetched
-- [ ] `urJsC-AAA9k` | - | - | [Ep 274 | Yuddha Kandam | Rama is like the ocean; Rama is like the season.](https://www.youtube.com/watch?v=urJsC-AAA9k) — Raw caption JSON not fetched
-- [ ] `WEdxuGBMD2g` | - | - | [P12 | कऩैत्तिळङ् गऱ्ऱॆरुमै | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=WEdxuGBMD2g) — Raw caption JSON not fetched
-- [ ] `MY_ZrHx84zQ` | - | - | [Ep 273 | Yuddha Kandam | Rama pervades the hearts of his devotees & reaches out to them. Hence Vāyu?](https://www.youtube.com/watch?v=MY_ZrHx84zQ) — Raw caption JSON not fetched
-- [ ] `WXkYPzK2Tlc` | - | - | [P11 | कऱ्ऱुक् कऱवैक्कणङ्गळ् | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=WXkYPzK2Tlc) — Raw caption JSON not fetched
-- [ ] `9X-1DK6AErg` | - | - | [P10 | नोऱ्ऱुच् चुवर्क्कम् | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=9X-1DK6AErg) — Raw caption JSON not fetched
-- [ ] `mjJnY6POIao` | - | - | [Ep 272 | Yuddha Kandam | Rama is called Hiranyagarbha & Shatrugna. Do these names mean somebody?](https://www.youtube.com/watch?v=mjJnY6POIao) — Raw caption JSON not fetched
-- [ ] `UcylUzY7x-U` | - | - | [Ep 271 | Yuddha Kandam | Rama is respected by the universe. He has ever-lasting reputation.](https://www.youtube.com/watch?v=UcylUzY7x-U) — Raw caption JSON not fetched
-- [ ] `55GfnGeBUC8` | - | - | [P9 | तूमणि माडत्तु | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=55GfnGeBUC8) — Raw caption JSON not fetched
-- [ ] `Gr6NSq66Oco` | - | - | [P8 | कीऴ्वाऩम् वॆळ्ळॆऩ्ऱु | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=Gr6NSq66Oco) — Raw caption JSON not fetched
-- [ ] `Jhc3dgQjjkU` | - | - | [Ep 270 | Yuddha Kandam | Rama is the 'prana' and the rejuvenating concoction for all](https://www.youtube.com/watch?v=Jhc3dgQjjkU) — Raw caption JSON not fetched
-- [ ] `rTmFzNOAuls` | - | - | [P7 | कीसुगीसु ऎऩ्ऱु | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=rTmFzNOAuls) — Raw caption JSON not fetched
-- [ ] `uKpIKoHJMKM` | - | - | [Ep 269 | Yuddha Kandam | As 'Vaikunta' he removes obstacles on the devotees' path](https://www.youtube.com/watch?v=uKpIKoHJMKM) — Raw caption JSON not fetched
-- [ ] `Z4F_HP4ujp0` | - | - | [P6 | पुळ्ळुम् सिलम्बिऩ | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=Z4F_HP4ujp0) — Raw caption JSON not fetched
-- [ ] `PrwQI01Fh2U` | - | - | [Ep 268 | Yuddha Kandam | Rama is Dharma himself. He is also the most learned among Maharishis](https://www.youtube.com/watch?v=PrwQI01Fh2U) — Raw caption JSON not fetched
-- [ ] `lBq-ldgWO1E` | - | - | [Ep 267 | Yuddha Kandam | Rama has won over Bramha, Siva, Indra, Varuna, Vayu, Agni, Yama, how?](https://www.youtube.com/watch?v=lBq-ldgWO1E) — Raw caption JSON not fetched
-- [ ] `XbWvztvDmrs` | - | - | [P5 | मायऩै मऩ्ऩु | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=XbWvztvDmrs) — Raw caption JSON not fetched
-- [ ] `5_kyR6HgLcw` | - | - | ["SITA - RAMA daampatya::compatibility" | English Talk by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=5_kyR6HgLcw) — Raw caption JSON not fetched
-- [ ] `Mr24muCO27A` | - | - | [P4 | आऴिमऴैक् कण्णा | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=Mr24muCO27A) — Raw caption JSON not fetched
-- [ ] `QwpPm6rmjAk` | - | - | [Ep 266 | Yuddha Kandam | He is commanded by his devotees. 'Bhadrachala Rāmadās' is an example.](https://www.youtube.com/watch?v=QwpPm6rmjAk) — Raw caption JSON not fetched
-- [ ] `YqFDq6eM2DY` | - | - | ["GARUDA - the fervent servant to NARAYANA" | English Talk by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=YqFDq6eM2DY) — Raw caption JSON not fetched
-- [ ] `ooTW_rpQ_jk` | - | - | [Ep 265 | Yuddha Kandam | He steals our eyes and minds. So, he is 'Rama', But why 'virāma'?](https://www.youtube.com/watch?v=ooTW_rpQ_jk) — Raw caption JSON not fetched
-- [ ] `DFqxCaSm7B0` | - | - | [P3 | ओङ्गि उलगळन्द उत्तमऩ् | Dushyanth Sridhar Ft.Aishwarya, Desika Daya Sishyas &  @AnahitaApoorva](https://www.youtube.com/watch?v=DFqxCaSm7B0) — Raw caption JSON not fetched
-- [ ] `ZAPmoJUaRNs` | - | - | [उरैयाडल् | Interview of Dushyanth Sridhar with @RangarajPandeyOffical for @ChanakyaaTV](https://www.youtube.com/watch?v=ZAPmoJUaRNs) — Raw caption JSON not fetched
-- [ ] `09MOkRAM5aw` | - | - | ['Sri Chandrasekarendra Saraswathi National Eminence Award 2023' to Dushyanth Sridhar | @SriSankara](https://www.youtube.com/watch?v=09MOkRAM5aw) — Raw caption JSON not fetched
-- [ ] `mpF_uxZR9RA` | - | - | [P2 | वैयत्तु वाऴ्वीर्गाळ् | Dushyanth Sridhar Ft.Sathvikaa, Desika Daya Sishyas & @AnahitaApoorva](https://www.youtube.com/watch?v=mpF_uxZR9RA) — Raw caption JSON not fetched
-- [ ] `ravtkyCcSEU` | - | - | [Ep 264 | Yuddha Kandam | He has beautiful eyes that bestow auspiciousness. Hence, 'Subheekshana'!](https://www.youtube.com/watch?v=ravtkyCcSEU) — Raw caption JSON not fetched
-- [ ] `u_J3bKU64KM` | - | - | [Ep 263 | Yuddha Kandam | Rama is the 'Tushta' which means he is accessible to all classes](https://www.youtube.com/watch?v=u_J3bKU64KM) — Raw caption JSON not fetched
-- [ ] `iAh_xuOkYCs` | - | - | [P1 | मार्गऴित् तिङ्गळ् | Dushyanth Sridhar Ft.Smrithi, Desika Daya Sishyas &@AnahitaApoorva](https://www.youtube.com/watch?v=iAh_xuOkYCs) — Raw caption JSON not fetched
-- [ ] `h5nDMzOCwgg` | - | - | [Ep 262 | Yuddha Kandam | '10x10x10=1000' did you get the equation? Asks Shiva!](https://www.youtube.com/watch?v=h5nDMzOCwgg) — Raw caption JSON not fetched
-- [ ] `7HpU1FFeBXs` | - | - | [Intro | तिरुप्पावै अवतारिगै | Dushyanth Sridhar, DD Sishyas Ft @NatyaSankalpaa & @AnahitaApoorva](https://www.youtube.com/watch?v=7HpU1FFeBXs) — Raw caption JSON not fetched
-- [ ] `oUIsrOEZAQ0` | - | - | ["Rama & Krishna are NOT MYTH for us. Don't you dare call our scriptures 'MYTHOLOGY'"@RepublicWorld](https://www.youtube.com/watch?v=oUIsrOEZAQ0) — Raw caption JSON not fetched
 - [ ] `NALHnr7Srd0` | - | - | [Ep 261 | Yuddha Kandam | 'Rama's is the essence of Vishnu Sahasranama. How? Asks Parvathi](https://www.youtube.com/watch?v=NALHnr7Srd0) — Raw caption JSON not fetched
 - [ ] `rPeS6gLMjsQ` | - | - | [Ep 260 | Yuddha Kandam | An energized Rama leaves for fighting Ravana. Is Aditya Hrudayam ancient?](https://www.youtube.com/watch?v=rPeS6gLMjsQ) — Raw caption JSON not fetched
 - [ ] `h1zUjf_rAck` | - | - | [Ep 259 | Yuddha Kandam | 'He comes in the lineage of Marichi, Kashyapa, Aditi. Know him as Divakara'](https://www.youtube.com/watch?v=h1zUjf_rAck) — Raw caption JSON not fetched
@@ -531,133 +293,11 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `fzymIMMUj9w` | - | - | [#AgrePashyami Dance Production | Guest 13 | Suchitra Ella, Bharat Biotech | English](https://www.youtube.com/watch?v=fzymIMMUj9w) — Raw caption JSON not fetched
 - [ ] `ls_PNgTxU00` | - | - | [#AgrePashyami Dance Production | Guest 12 | Prof Dr Anand Ranganathan | English](https://www.youtube.com/watch?v=ls_PNgTxU00) — Raw caption JSON not fetched
 - [ ] `daoNJExuvXY` | - | - | [#AgrePashyami Dance Production | Guest 11 | V Vidyavati, Union Ministry of Tourism | English](https://www.youtube.com/watch?v=daoNJExuvXY) — Raw caption JSON not fetched
-- [ ] `u0vJhmIp3no` | - | - | [Ep 252 | Yuddha Kandam | Hanuman carries the Sanjeevani Mountain to help the duo!](https://www.youtube.com/watch?v=u0vJhmIp3no) — Raw caption JSON not fetched
-- [ ] `PoZtjY9cotg` | - | - | [Ep 251 | Yuddha Kandam | 'Why did you do this foolish act, Rama scolds Sugreeva!](https://www.youtube.com/watch?v=PoZtjY9cotg) — Raw caption JSON not fetched
-- [ ] `k-fi4vxItX8` | - | - | [Ep 250 | Yuddha Kandam | The amazing Setu was finally constructed. All of them stood amazed.](https://www.youtube.com/watch?v=k-fi4vxItX8) — Raw caption JSON not fetched
-- [ ] `ONezR3tF6vg` | - | - | [Ep 249 | Yuddha Kandam | 'Go fetch my bow and fire-emitting arrows. I will teach the ocean a lesson'](https://www.youtube.com/watch?v=ONezR3tF6vg) — Raw caption JSON not fetched
-- [ ] `WydILs6F7QE` | - | - | [Ep 248 | Yuddha Kandam | Rama surrendered to the ocean-king for permission. Did he relent?](https://www.youtube.com/watch?v=WydILs6F7QE) — Raw caption JSON not fetched
-- [ ] `6H9uD02RAkA` | - | - | [Blessings by Kambavaridhi Ilangai Sri Jeyaraj Ayya (Tamil) on Sri Dushyanth Sridhar at #Hosur](https://www.youtube.com/watch?v=6H9uD02RAkA) — Raw caption JSON not fetched
-- [ ] `-ypAJWQ9WIc` | - | - | [Ep 247 | Yuddha Kandam | 'To anyone who seeks asylum, I shall provide' declares Rama'](https://www.youtube.com/watch?v=-ypAJWQ9WIc) — Raw caption JSON not fetched
-- [ ] `W-krYXTRNiM` | - | - | ['Satya Prasiddha Vidwat Sundaram' Title by @AnithaGuhasBharathanjali to Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=W-krYXTRNiM) — Raw caption JSON not fetched
-- [ ] `n7QjfrhvHlY` | - | - | [Ep 246 | Yuddha Kandam | 'Hunter-birds' - 'Tiger-bear-brāmhana' - 'Shibi-birds' and more!](https://www.youtube.com/watch?v=n7QjfrhvHlY) — Raw caption JSON not fetched
-- [ ] `umfEPF7AJY4` | - | - | [Ep 245 | Yuddha Kandam | 'There is no emancipation for the sin of not giving asylum to a prapanna'](https://www.youtube.com/watch?v=umfEPF7AJY4) — Raw caption JSON not fetched
-- [ ] `xsSNnUrJu10` | - | - | [Ep 244 | Yuddha Kandam | 'My nails are enough to win over Lanka' roars Rama](https://www.youtube.com/watch?v=xsSNnUrJu10) — Raw caption JSON not fetched
-- [ ] `6Qi5Y1FDUSE` | - | - | [Ep 243 | Yuddha Kandam | 'Even if Vibheeshana has come in disguise of a friend, I can't reject him'](https://www.youtube.com/watch?v=6Qi5Y1FDUSE) — Raw caption JSON not fetched
-- [ ] `yNV0YvtqSSA` | - | - | [Ep 242 | Yuddha Kandam | 'He can't be labelled a 'BAD person' Hanuman asserts!](https://www.youtube.com/watch?v=yNV0YvtqSSA) — Raw caption JSON not fetched
-- [ ] `vYo_ixrI6aY` | - | - | [Ep 241 | Yuddha Kandam | 'He is a traitor. He has deserted his brother boycott Vibheeshana'](https://www.youtube.com/watch?v=vYo_ixrI6aY) — Raw caption JSON not fetched
-- [ ] `5AYI2FrRiEQ` | - | - | [Ep 240 | Yuddha Kandam | Vibheeshana presented his case perfectly well. A lesson to all devotees!](https://www.youtube.com/watch?v=5AYI2FrRiEQ) — Raw caption JSON not fetched
-- [ ] `fzw5bEN6lQM` | - | - | [Part 4 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=fzw5bEN6lQM) — Raw caption JSON not fetched
-- [ ] `bt1HW1iiC08` | - | - | [Ep 239 | Yuddha Kandam | What is Sharanāgathy? Why is Vibheeshana Sharanāgathy, a priceless one?](https://www.youtube.com/watch?v=bt1HW1iiC08) — Raw caption JSON not fetched
-- [ ] `RuIYBxx25hw` | - | - | [Part 3 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=RuIYBxx25hw) — Raw caption JSON not fetched
-- [ ] `SVhsT3vlsag` | - | - | [Ep 238 | Yuddha Kandam | 'Please inform Rama that I have come', pleads Vibhishana to the Vānaras](https://www.youtube.com/watch?v=SVhsT3vlsag) — Raw caption JSON not fetched
-- [ ] `Rh79B1D80XU` | - | - | [CORRECT move by the #NCERT to include #Ramayana & #Mahabharata in our history syllabus @cnnnews18](https://www.youtube.com/watch?v=Rh79B1D80XU) — Raw caption JSON not fetched
-- [ ] `fTimym6d45E` | - | - | [Part 2 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=fTimym6d45E) — Raw caption JSON not fetched
-- [ ] `yaF55EI6q0w` | - | - | [Ep 237 | Yuddha Kandam | Vibheeshana Sharanāgathy - the crest jewel of Ramayana!](https://www.youtube.com/watch?v=yaF55EI6q0w) — Raw caption JSON not fetched
-- [ ] `YzCWeIKtGHU` | - | - | [Part 1 | English Lecture | Purusha Suktam | Sri Dushyanth Sridhar | Bengaluru](https://www.youtube.com/watch?v=YzCWeIKtGHU) — Raw caption JSON not fetched
-- [ ] `2VYRaLdtoVw` | - | - | [Ep 236 | Yuddha Kandam | When the time of death is near, words of wisdom will never reach your ears](https://www.youtube.com/watch?v=2VYRaLdtoVw) — Raw caption JSON not fetched
-- [ ] `N1SsmNwooks` | - | - | [Ep 235 | Yuddha Kandam | 'I can't use violence on Seetā as Bramhā’s curse hangs on my head' - Ravana](https://www.youtube.com/watch?v=N1SsmNwooks) — Raw caption JSON not fetched
-- [ ] `4O72OWLjTkU` | - | - | [Ep 234 | Yuddha Kanda | 'Seetā has brought inauspiciousness, give her back', warns Vibhishana](https://www.youtube.com/watch?v=4O72OWLjTkU) — Raw caption JSON not fetched
-- [ ] `Oy6BVkS-YHQ` | - | - | [Ep 233 | Yuddha Kanda | 'I fear Rama will be able to dry up sea waters to meet Seetā', says Ravana](https://www.youtube.com/watch?v=Oy6BVkS-YHQ) — Raw caption JSON not fetched
-- [ ] `7SCGD7gh4so` | - | - | [Ep 232 | Yuddha Kandam | 'Don't grieve like a common man. Trust in a Vanara, Victory is Sure'](https://www.youtube.com/watch?v=7SCGD7gh4so) — Raw caption JSON not fetched
-- [ ] `7bHGIGXP2DM` | - | - | [Ep 231 | Yuddha Kandam | 'Inform Seetā, your Rama is coming soon' roared Rama](https://www.youtube.com/watch?v=7bHGIGXP2DM) — Raw caption JSON not fetched
-- [ ] `qcBLk0gDccI` | - | - | [Ep 230 | Yuddha Kandam | 'O Hamsa! You will spot a priceless gem below the Simshupa tree' says Rama!](https://www.youtube.com/watch?v=qcBLk0gDccI) — Raw caption JSON not fetched
-- [ ] `HbqLasgnJOg` | - | - | [Ep 229 | Yuddha Kandam | The fire that has burnt Lanka is the 'sorrow-caused-by-separation' fire!](https://www.youtube.com/watch?v=HbqLasgnJOg) — Raw caption JSON not fetched
-- [ ] `V-QjwA_4-qE` | - | - | [#DesikaDaya organises #desikastotraparayanam on 25-Dec in #Chennai (Astika Samaj) All are welcome!](https://www.youtube.com/watch?v=V-QjwA_4-qE) — Raw caption JSON not fetched
-- [ ] `LNU1UorDbB8` | - | - | [Ep 228 | Yuddha Kandam | 'Suvela mountain will look like a Kaleidoscope' says Rama](https://www.youtube.com/watch?v=LNU1UorDbB8) — Raw caption JSON not fetched
-- [ ] `ArQ3fVcL36w` | - | - | [#ramayanaforus should be OUR movement for #sriramajanmabhoomi temple | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ArQ3fVcL36w) — Raw caption JSON not fetched
-- [ ] `ftZOPQEh_d4` | - | - | [Ep 227 | Yuddha Kandam | 'Pay obeisance to the place where my family deity will be coming' says Rama](https://www.youtube.com/watch?v=ftZOPQEh_d4) — Raw caption JSON not fetched
-- [ ] `YMSMEpYsjqY` | - | - | [Ep 226 | Yuddha Kandam | 'Paramātmā became the Hamsa! Do you know' asks Rama!](https://www.youtube.com/watch?v=YMSMEpYsjqY) — Raw caption JSON not fetched
-- [ ] `Zp2KSP5E0Ng` | - | - | [#carnaticmusic #bharatanatyam aren't mere 'art forms'! #sanatanadharma is OUR responsibility](https://www.youtube.com/watch?v=Zp2KSP5E0Ng) — Raw caption JSON not fetched
-- [ ] `gw25LKSH1xo` | - | - | [Ep 225 | Yuddha Kandam | 'Your gait, voice and motif, reminds me of Sita' says Rama!](https://www.youtube.com/watch?v=gw25LKSH1xo) — Raw caption JSON not fetched
-- [ ] `nYVhf16E-LI` | - | - | [Why are Periyar idols not found outside other places of worship? Anti-Hindu they are @cnnnews18](https://www.youtube.com/watch?v=nYVhf16E-LI) — Raw caption JSON not fetched
-- [ ] `weLs9zzdwVs` | - | - | [Ep 224 | Yuddha Kandam | A worried Rama spots a 'white hued' Rajahamsa near the lotus lake!](https://www.youtube.com/watch?v=weLs9zzdwVs) — Raw caption JSON not fetched
-- [ ] `XVFV7JgK6TA` | - | - | [Ep 223 | Sundara Kandam | To Hanuman who said, 'Saw Seetā’, what did Rama present?](https://www.youtube.com/watch?v=XVFV7JgK6TA) — Raw caption JSON not fetched
-- [ ] `a3NOGcajH5o` | - | - | [Ep 222 | Sundara Kandam | Looking at his bruise uncle, Sugreeva exclaimed, 'SEETA spotted'](https://www.youtube.com/watch?v=a3NOGcajH5o) — Raw caption JSON not fetched
 - [ ] `CJQt6Vgqrck` | - | - | [Ep 221 | Sundara Kandam | 'May my austerities help in cooling HANUMA'S tail' prayed Seeta!](https://www.youtube.com/watch?v=CJQt6Vgqrck) — Raw caption JSON not fetched
 - [ ] `9jTchAj16O8` | - | - | [Ep 220 | Sundara Kandam | 'Burn this Vānara's most loved part - his tail' ordered Ravana!](https://www.youtube.com/watch?v=9jTchAj16O8) — Raw caption JSON not fetched
 - [ ] `PDGnkY0SghA` | - | - | [P6 | Gayatri Ramayanam (कायत्री रामायणम्) | Tamizh | Dushyanth Sridhar |  @nama20-theasthikasamaj11](https://www.youtube.com/watch?v=PDGnkY0SghA) — Raw caption JSON not fetched
-- [ ] `Z5ukeso-cZA` | - | - | [Ep 219 | Sundara Kandam | 'I am speaking the truth. I am the messenger of Rama' says Hanuman](https://www.youtube.com/watch?v=Z5ukeso-cZA) — Raw caption JSON not fetched
-- [ ] `S11wwVRS7UI` | - | - | [P5 | Gayatri Ramayanam (कायत्री रामायणम्) | Tamizh | Dushyanth Sridhar |  @nama20-theasthikasamaj11](https://www.youtube.com/watch?v=S11wwVRS7UI) — Raw caption JSON not fetched
-- [ ] `CtW63wQVUTg` | - | - | [Ep 218 | Sundara Kandam | "Who are you and why are you here?" asks Ravana.](https://www.youtube.com/watch?v=CtW63wQVUTg) — Raw caption JSON not fetched
-- [ ] `F-z-qah4CHg` | - | - | [P4 | Gayatri Ramayanam (कायत्री रामायणम्) | Tamizh | Dushyanth Sridhar |  @nama20-theasthikasamaj11](https://www.youtube.com/watch?v=F-z-qah4CHg) — Raw caption JSON not fetched
-- [ ] `kGs8sg9jxIM` | - | - | [Ep 217 | Sundara Kandam | Hanuman was tied by Bramhāstra! But how was this possible?](https://www.youtube.com/watch?v=kGs8sg9jxIM) — Raw caption JSON not fetched
-- [ ] `47BE2W1Tm1U` | - | - | [P3 | Gayatri Ramayanam (कायत्री रामायणम्) | Tamizh | Dushyanth Sridhar |  @nama20-theasthikasamaj11](https://www.youtube.com/watch?v=47BE2W1Tm1U) — Raw caption JSON not fetched
-- [ ] `aJ4j2b-nwEU` | - | - | [Ep 216 | Sundara Kandam | If he doesn't come here in a month, he can assume 'I am dead'.](https://www.youtube.com/watch?v=aJ4j2b-nwEU) — Raw caption JSON not fetched
-- [ ] `SvSRm7SuQs4` | - | - | [P2 | Gayatri Ramayanam (कायत्री रामायणम्) | Tamizh | Dushyanth Sridhar |  @nama20-theasthikasamaj11](https://www.youtube.com/watch?v=SvSRm7SuQs4) — Raw caption JSON not fetched
-- [ ] `8JnwHaiA6a0` | - | - | [Ep 215 | Sundara Kandam | 'With no one to protect, the crow sought asylum in Rama's feet'](https://www.youtube.com/watch?v=8JnwHaiA6a0) — Raw caption JSON not fetched
-- [ ] `tz-n0mAul1Y` | - | - | [P1 | Gayatri Ramayanam (कायत्री रामायणम्) | Tamizh | Dushyanth Sridhar | @nama20-theasthikasamaj11](https://www.youtube.com/watch?v=tz-n0mAul1Y) — Raw caption JSON not fetched
-- [ ] `zVyT7iGdEeY` | - | - | [Ep 214 | Sundara Kandam | 'Even Indra abandoned his son', but why?](https://www.youtube.com/watch?v=zVyT7iGdEeY) — Raw caption JSON not fetched
-- [ ] `hGP8RddLT3s` | - | - | [Ep 213 | Sundara Kandam | The criminal was a crow. But what was the crime?](https://www.youtube.com/watch?v=hGP8RddLT3s) — Raw caption JSON not fetched
-- [ ] `PraA9u_EXxs` | - | - | [Ep 212 | Sundara Kandam | 'Take the Chudāmani' - Seetā hands over the crest jewel to Hanuman!](https://www.youtube.com/watch?v=PraA9u_EXxs) — Raw caption JSON not fetched
-- [ ] `7r_ZjPvN8Us` | - | - | ["How is #jaishreeram communal? Those who call Rama a myth are dimwits!" with @cnnnews18](https://www.youtube.com/watch?v=7r_ZjPvN8Us) — Raw caption JSON not fetched
-- [ ] `ak3jhzqNH9k` | - | - | [Ep 211 | Sundara Kandam | 'I can burn Lanka now, but I won't. Let him come' Seetā.](https://www.youtube.com/watch?v=ak3jhzqNH9k) — Raw caption JSON not fetched
-- [ ] `G-3oVobM_TM` | - | - | [Ep 210 | Sundara Kandam | As she receives the ring, she thinks of the 'LORD' of the ring!](https://www.youtube.com/watch?v=G-3oVobM_TM) — Raw caption JSON not fetched
-- [ ] `-ktTfffxGFg` | - | - | [Ep 209 | Sundara Kandam | 'Here is the ring' - A momentous occasion in SUNDARA kāndam](https://www.youtube.com/watch?v=-ktTfffxGFg) — Raw caption JSON not fetched
-- [ ] `npPensmZbLY` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Rishi](https://www.youtube.com/watch?v=npPensmZbLY) — Raw caption JSON not fetched
-- [ ] `v1IKFoolpA4` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Sarvesh](https://www.youtube.com/watch?v=v1IKFoolpA4) — Raw caption JSON not fetched
-- [ ] `RhdO7n_fZr0` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Roshan](https://www.youtube.com/watch?v=RhdO7n_fZr0) — Raw caption JSON not fetched
-- [ ] `UM3wb7L5HQg` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Srivardhan](https://www.youtube.com/watch?v=UM3wb7L5HQg) — Raw caption JSON not fetched
-- [ ] `1YxX6NR44Ng` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Sricharan](https://www.youtube.com/watch?v=1YxX6NR44Ng) — Raw caption JSON not fetched
-- [ ] `_rdu3ODwxZo` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Arun Venkat](https://www.youtube.com/watch?v=_rdu3ODwxZo) — Raw caption JSON not fetched
-- [ ] `wodt7_-y9eQ` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Darshan](https://www.youtube.com/watch?v=wodt7_-y9eQ) — Raw caption JSON not fetched
-- [ ] `Yun8SrEvZAk` | - | - | [Learnings from 'Vedanta Desika' coffee-table book (Author - DS) | Desika Daya Sishya | Avyukth](https://www.youtube.com/watch?v=Yun8SrEvZAk) — Raw caption JSON not fetched
-- [ ] `uDVd7RNzZmQ` | - | - | [Ep 208 | Sundara Kandam | 'How did the Vānaras strike friendship with Rama?' Seetā doubts](https://www.youtube.com/watch?v=uDVd7RNzZmQ) — Raw caption JSON not fetched
-- [ ] `dlxlBKVvv-s` | - | - | [Ep 207 | Sundara Kandam | Seetā enquires Hanuman about Rama's beauty!](https://www.youtube.com/watch?v=dlxlBKVvv-s) — Raw caption JSON not fetched
-- [ ] `k3VfZ-KKUig` | - | - | [Upanyasam | Sundara Kandam | Navaratri | Desika Daya Sishyas Ft Rishi, Sarvesh, Srivardhan & Avyukth](https://www.youtube.com/watch?v=k3VfZ-KKUig) — Raw caption JSON not fetched
-- [ ] `WzsqvmNyAqY` | - | - | [Ep 206 | Sundara Kandam | 'How is the brother to Rama doing? How is the brother to Lakshmana doing?](https://www.youtube.com/watch?v=WzsqvmNyAqY) — Raw caption JSON not fetched
-- [ ] `4_QXM8Rw8jM` | - | - | [Ep 205 | Sundara Kandam | May the Vānara I have now seen, bring good things to me.](https://www.youtube.com/watch?v=4_QXM8Rw8jM) — Raw caption JSON not fetched
-- [ ] `pN3yOeYD1j0` | - | - | [Ep 204 | Sundara Kandam | Seetā readies to hang herself from the tree branch. SUICIDE!?](https://www.youtube.com/watch?v=pN3yOeYD1j0) — Raw caption JSON not fetched
-- [ ] `r04zbZBTnSc` | - | - | [Ep 203 | Sundara Kandam | Seetā offers to protect the Rakshasis if Trijata's dream were true!](https://www.youtube.com/watch?v=r04zbZBTnSc) — Raw caption JSON not fetched
-- [ ] `foJRXo4E7tg` | - | - | [Ep 202 | Sundara Kandam | 'I saw Ravana bathed in oil and sitting on an ass' says Trijata](https://www.youtube.com/watch?v=foJRXo4E7tg) — Raw caption JSON not fetched
-- [ ] `zW-FJHHGpBo` | - | - | [Ep 201 | Sundara Kandam | 'I saw Seetā dressed in white clothes' exclaims Trijata!](https://www.youtube.com/watch?v=zW-FJHHGpBo) — Raw caption JSON not fetched
-- [ ] `99AdyLZV0ew` | - | - | [Ep 200 | Sundara Kandam | Seetā invokes the blessings of 11 couples. Who are they?](https://www.youtube.com/watch?v=99AdyLZV0ew) — Raw caption JSON not fetched
-- [ ] `nklj9ZWuU6w` | - | - | [Ep 199 | Sundara Kandam | Don't you listen to your ministers’ advice? Seetā rebukes Ravana!](https://www.youtube.com/watch?v=nklj9ZWuU6w) — Raw caption JSON not fetched
-- [ ] `FPKWRJRIAFA` | - | - | [Ep 198 | Sundara Kandam | 'Divert your attention from me onto your wives' Seetā advises Ravana!](https://www.youtube.com/watch?v=FPKWRJRIAFA) — Raw caption JSON not fetched
-- [ ] `Qul9QZNFRZA` | - | - | [Ep 197 | Sundara Kandam | 'This blade of grass is to construct your hut' - Seetā mocks at Ravana!](https://www.youtube.com/watch?v=Qul9QZNFRZA) — Raw caption JSON not fetched
-- [ ] `NbciLT_R4Dc` | - | - | [Ep 196 | Sundara Kandam | My Rama is a lion while you (Ravana) are a jackal, where is the comparison](https://www.youtube.com/watch?v=NbciLT_R4Dc) — Raw caption JSON not fetched
-- [ ] `_j8YoBej_A4` | - | - | [Ep 195 | Sundara Kandam | Seetā plucks a blade of grass and keeps it in the middle, why?](https://www.youtube.com/watch?v=_j8YoBej_A4) — Raw caption JSON not fetched
-- [ ] `-gUHiQRLnRA` | - | - | [Ep 194 | Sundara Kandam | Life-giving 'Seetā' was sitting amidst the poison-like 'Rakshasis'](https://www.youtube.com/watch?v=-gUHiQRLnRA) — Raw caption JSON not fetched
-- [ ] `xtJ9Y2OCGh8` | - | - | [Ep 193 | Sundara Kandam | 'She maintains the calm on her face like river Ganga' exclaims Hanuman!](https://www.youtube.com/watch?v=xtJ9Y2OCGh8) — Raw caption JSON not fetched
-- [ ] `-jfoO_H3qRQ` | - | - | [Ep 192 | Sundara Kandam | This incident of Srirangam is akin to Hanuman's experience!](https://www.youtube.com/watch?v=-jfoO_H3qRQ) — Raw caption JSON not fetched
 - [ ] `s1MDEt9M8KY` | - | - | [Ep 191 | Sundara Kandam | 'Her eye-glances can fetch us pleasantries of this world and even moksha'](https://www.youtube.com/watch?v=s1MDEt9M8KY) — Raw caption JSON not fetched
 - [ ] `PxYXoWYcxUc` | - | - | [#AgrePashyami Dance Production | Welcome Address in Chennai (Show 3)| Dushyanth Sridhar | Eng & Tam](https://www.youtube.com/watch?v=PxYXoWYcxUc) — Raw caption JSON not fetched
-- [ ] `cekwzaa6SC8` | - | - | [#AgrePashyami Dance Production | Guest 10 | B.Srinivasan, MD- @VikatanTVGroup | Address in Tamizh](https://www.youtube.com/watch?v=cekwzaa6SC8) — Raw caption JSON not fetched
-- [ ] `Ih6Ivttk5A4` | - | - | [#AgrePashyami Dance Production | Guest 09 | Sheela Balaji, @AIMforSEVAIndia | Address in English](https://www.youtube.com/watch?v=Ih6Ivttk5A4) — Raw caption JSON not fetched
-- [ ] `sZieqV4zASE` | - | - | [Ep 190 | Sundara Kandam | Rama matches Seetā in terms of qualification, character, age but?](https://www.youtube.com/watch?v=sZieqV4zASE) — Raw caption JSON not fetched
-- [ ] `abBKeOGDoSE` | - | - | [Ep 189 | Sundara Kandam | Isn't sorrow a strong weapon to bring about death in a separated couple?](https://www.youtube.com/watch?v=abBKeOGDoSE) — Raw caption JSON not fetched
-- [ ] `vJAM7zTStJY` | - | - | [Ep 188 | Sundara Kandam | 'Rama has managed to do the impossible' exclaims Hanuman!](https://www.youtube.com/watch?v=vJAM7zTStJY) — Raw caption JSON not fetched
-- [ ] `MthaC5jDQhg` | - | - | [Ep 187 | Sundara Kandam | How did Rama manage to live after being separated from Seetā?](https://www.youtube.com/watch?v=MthaC5jDQhg) — Raw caption JSON not fetched
-- [ ] `gaTa1Po9UFY` | - | - | [Ep 186 | Sundara Kandam | With swollen eyes & a sad face, impoverished Seetā is spotted by Hanuman!](https://www.youtube.com/watch?v=gaTa1Po9UFY) — Raw caption JSON not fetched
-- [ ] `n_hs89mD6aA` | - | - | [Ep 185 | Sundara Kandam | Hanuman prays to Seetā and immediately spots the Ashoka Vana!](https://www.youtube.com/watch?v=n_hs89mD6aA) — Raw caption JSON not fetched
-- [ ] `KlRjJ7wWQTM` | - | - | [Ep 184 | Sundara Kandam | Hanuman wants to commit suicide!](https://www.youtube.com/watch?v=KlRjJ7wWQTM) — Raw caption JSON not fetched
-- [ ] `-YIP8-WQ-FE` | - | - | [#SanatanaDharma is ALL inclusive. True of other religions? Ft Dushyanth & Partha @pondylitfest](https://www.youtube.com/watch?v=-YIP8-WQ-FE) — Raw caption JSON not fetched
-- [ ] `f--_m7fRdeM` | - | - | [Ep 183 | Sundara Kandam | Hanuman kisses his tail and jumps with joy upon seeing Mandodari, but why?](https://www.youtube.com/watch?v=f--_m7fRdeM) — Raw caption JSON not fetched
-- [ ] `LyczuLG3gO8` | - | - | [Ep 182 | Sundara Kandam | Pushpaka Vimana had a beautiful depiction of Lakshmi in it.](https://www.youtube.com/watch?v=LyczuLG3gO8) — Raw caption JSON not fetched
-- [ ] `kbBBdMpsnsw` | - | - | [Ep 181 | Sundara Kandam | Hanuman was excited to spot Vibheeshana’s house that was like a temple](https://www.youtube.com/watch?v=kbBBdMpsnsw) — Raw caption JSON not fetched
-- [ ] `4-BYwoAuGqw` | - | - | [Ep 180 | Sundara Kandam | Lankini, the guard in Lanka blesses Hanuman in his mission!](https://www.youtube.com/watch?v=4-BYwoAuGqw) — Raw caption JSON not fetched
-- [ ] `_9Lq9ZvbYpY` | - | - | [Ep 179 | Sundara Kandam | 'Lanka looks impregnable. How will Rama come to here' wonders Hanuman](https://www.youtube.com/watch?v=_9Lq9ZvbYpY) — Raw caption JSON not fetched
-- [ ] `wMohWlQXi30` | - | - | [Tamizh Culture was 100% in line with Sanatana Dharma (aka HINDUISM) by Dushyanth | @Dinamalardaily](https://www.youtube.com/watch?v=wMohWlQXi30) — Raw caption JSON not fetched
-- [ ] `ArZwavZuF6Y` | - | - | [Ep 178 | Sundara Kandam | 'Somebody is trying to pull me down. Who could this be?' wonders Hanuman](https://www.youtube.com/watch?v=ArZwavZuF6Y) — Raw caption JSON not fetched
-- [ ] `0BbhB86Q0LM` | - | - | [Ep 177 | Sundara Kandam | 'I am extremely hungry. Be my food' roared Surasa to Hanuman](https://www.youtube.com/watch?v=0BbhB86Q0LM) — Raw caption JSON not fetched
-- [ ] `H8246dbIjkI` | - | - | [Ep 176 | Sundara Kandam | 'Ocean is grateful to Ikshwaku race while I am to your father' - Mainaka!](https://www.youtube.com/watch?v=H8246dbIjkI) — Raw caption JSON not fetched
-- [ ] `q6IiEKU_5hk` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Roshan](https://www.youtube.com/watch?v=q6IiEKU_5hk) — Raw caption JSON not fetched
-- [ ] `YmhCMoMa8g8` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Srivardhan](https://www.youtube.com/watch?v=YmhCMoMa8g8) — Raw caption JSON not fetched
-- [ ] `YcaBvbuGiIY` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Rudhran](https://www.youtube.com/watch?v=YcaBvbuGiIY) — Raw caption JSON not fetched
-- [ ] `yepoqmWuP1U` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Srichharan](https://www.youtube.com/watch?v=yepoqmWuP1U) — Raw caption JSON not fetched
-- [ ] `_fQ9v_pSd9M` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Darsan](https://www.youtube.com/watch?v=_fQ9v_pSd9M) — Raw caption JSON not fetched
-- [ ] `1BsxPVpHaVc` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Vishnu](https://www.youtube.com/watch?v=1BsxPVpHaVc) — Raw caption JSON not fetched
-- [ ] `vChTkIZKeTo` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Avyukth](https://www.youtube.com/watch?v=vChTkIZKeTo) — Raw caption JSON not fetched
-- [ ] `nZynVE4QNLg` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Arun Venkat](https://www.youtube.com/watch?v=nZynVE4QNLg) — Raw caption JSON not fetched
-- [ ] `rx8-QO4yKSg` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Rishi](https://www.youtube.com/watch?v=rx8-QO4yKSg) — Raw caption JSON not fetched
-- [ ] `E8YX2-XK69k` | - | - | [Talk on त्वयि रक्षति रक्षकैः किमन्यैः | Vedanta Desika | Desika Daya Sishya | Sarvesh](https://www.youtube.com/watch?v=E8YX2-XK69k) — Raw caption JSON not fetched
-- [ ] `oHSmwEqvduY` | - | - | [Ep 175 | Sundara Kandam | 'Hanuman propelled like a rocket' - the wow moment!](https://www.youtube.com/watch?v=oHSmwEqvduY) — Raw caption JSON not fetched
-- [ ] `zPXNZ4ZECG4` | - | - | [Ep 174 | Sundara Kandam | Hanuman was covered in flowers. Vidyādharas stood amazed & much more!](https://www.youtube.com/watch?v=zPXNZ4ZECG4) — Raw caption JSON not fetched
-- [ ] `Mzoa055zjg8` | - | - | [Ep 173 | Sundara Kandam | Hanuman agrees to go to Lanka & prays to his acharya before his journey](https://www.youtube.com/watch?v=Mzoa055zjg8) — Raw caption JSON not fetched
-- [ ] `30CWGYRE-vc` | - | - | [Ep 172 | Sundara Kandam | Surya inducts Hanuman as his prime disciple!](https://www.youtube.com/watch?v=30CWGYRE-vc) — Raw caption JSON not fetched
-- [ ] `oF8KtmjcgF0` | - | - | [Ep 171 | Sundara Kandam | K. Sundar looks at the rising sun and calls it, a mango!](https://www.youtube.com/watch?v=oF8KtmjcgF0) — Raw caption JSON not fetched
-- [ ] `OmMexgtUjLw` | - | - | [Ep 170 | Sundara Kandam | Vedanta in Sundara Kanda. This is the quintessence; Seekers should grasp](https://www.youtube.com/watch?v=OmMexgtUjLw) — Raw caption JSON not fetched
-- [ ] `7rzgKXvFIXk` | - | - | [What makes #Hinduism 'open to criticism'? Correct to demonize #TipuSultan? @RangarajPandeyOffical](https://www.youtube.com/watch?v=7rzgKXvFIXk) — Raw caption JSON not fetched
-- [ ] `J0j9KNtSoFI` | - | - | [How much #Hindu #SanatanaDharma (Vedic) has the #Tamizh Culture been? with @RangarajPandeyOffical](https://www.youtube.com/watch?v=J0j9KNtSoFI) — Raw caption JSON not fetched
 - [ ] `_LOWcdPBJBI` | - | - | [Ep 169 | Sundara Kandam | Beautiful Seetā, Rama, Lanka & message. Messenger is beautiful too, is it?](https://www.youtube.com/watch?v=_LOWcdPBJBI) — Raw caption JSON not fetched
 - [ ] `6eF9xh6oT4Y` | - | - | [Ep 168 | Sundara Kandam | The two are separated yet it is 'Sundara' (beautiful). Why?](https://www.youtube.com/watch?v=6eF9xh6oT4Y) — Raw caption JSON not fetched
 - [ ] `gijIYJsGUXo` | - | - | [Ep 167 | Kishkindha Kandam | Sampati, a vulture guides the Vanara army while there was no hope left!](https://www.youtube.com/watch?v=gijIYJsGUXo) — Raw caption JSON not fetched
@@ -2612,7 +2252,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 - [ ] `T57zTww-Ydo` | - | 0:58 | [Introduction to Insights on Sanathana Dharma | Spiritual Awakening | Dushyanth Sridhar](https://www.youtube.com/watch?v=T57zTww-Ydo) — en: only 17 real words
 
-## Transcripts disabled on YouTube (6)
+## Transcripts disabled on YouTube (7)
 
 - [ ] `KBXD8qijYD8` | - | 10:07 | [#HanumanChalisa recited by 800+ astikas in #Nanganallur! Goosebumps guaranteed! Bhakti ONLY](https://www.youtube.com/watch?v=KBXD8qijYD8) — TranscriptsDisabled
 - [ ] `piI1UxBFvpY` | - | 12:38 | [शरणागति ऎन्द वयदिल् सॆय्य वेण्डुम्? | Sharanagati | Surrender | Dushyanth Sridhar](https://www.youtube.com/watch?v=piI1UxBFvpY) — TranscriptsDisabled
@@ -2620,4 +2260,5 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `3-oZqVWGSQM` | - | 20:21 | [पॆण्गळुक्कु मोक्षम् उण्डा? | Moksham | Ramanujar | Dushyanth Sridhar](https://www.youtube.com/watch?v=3-oZqVWGSQM) — TranscriptsDisabled
 - [ ] `nO9Hq7c7jgQ` | - | 7:43 | [108 Divyadesam DD 99 Thirukandam Ennum Kadinagar (Devaprayag) | Dushyanth Sridhar](https://www.youtube.com/watch?v=nO9Hq7c7jgQ) — TranscriptsDisabled
 - [ ] `PsWLLTjcPsQ` | - | 1:41 | [108 Divyadesam DD 98 Thirupirithi (Joshimutt) | Dushyanth Sridhar](https://www.youtube.com/watch?v=PsWLLTjcPsQ) — TranscriptsDisabled
+- [ ] `q_MoT8n-GwI` | - | 0:57 | [21 Discourses in 21 Days across #Australia & #NewZealand by Sri DUSHYANTH SRIDHAR - Super tour!](https://www.youtube.com/watch?v=q_MoT8n-GwI) — TranscriptsDisabled
 

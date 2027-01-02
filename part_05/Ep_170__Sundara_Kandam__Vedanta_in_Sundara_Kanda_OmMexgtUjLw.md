@@ -1,0 +1,45 @@
++++
+title = "Ep 170 | Sundara Kandam | Vedanta in Sundara Kanda. This is the quintessence; Seekers should grasp"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=OmMexgtUjLw)
+Duration: 16:43
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] um foreign foreign
+
+[[1:49]] first from the point of vedanta what is mentioned in sundarakandam what is narrated in sundara condom has been studied internalized and has been executed in the form of a beautiful shloka in an allegorical play of the 13th century by Swami SRI vedanta deshika vedanta a polyglot a poet a preceptor who lived in the 13th century in this particular natakam called as sankalpa suryodayam mentions of the vedanta portion in sundarakandam he says foreign
+
+[[3:06]] it talks about three essential elements what attains what and that attains or accepts or receives what in return so the jivatma the paramatma the true nature of the jivatma and paramatma should be known then the means for the jivatma to reach the paramatma should be analyzed upon reaching the paramatma what the jivatma will get as fruit as Palam needs to be analyzed so this is these are the ways in which vedanta is understood but vedanta gets its pramanam from where from The Vedas that which is a repository of all those values that in by Dharma or nyana is Vedas that's it we need to also understand that while discussing the nature the true nature of
+
+[[4:15]] the paramatma and the jivatma how to attain that particular paramatma we need to understand what are the impediments for the jivatma in attaining the paramatma that is when there is another pramana praptus
+
+[[4:45]] the jivatma understand its true nature understand paramatma its true nature the means for the jivatma to reach the paramatma understand the means after attaining the paramatma what the jivatma receives in return as the fruit and what are the impediments what are the obstacles of the laid in the path of the jivatma in attaining the paramata these are the five other elements it is called asyanam so while all this Foundation I have laid we need to check how this vedanta gets translated into sundara condom of ramayanam now Sita is to be treated like a jivatma now you may be wondering sir Sita is Mata maharakshmi mahalakshmi and narayana together the Divine couple is
+
+[[5:39]] what you've been telling time and again as paramatma suddenly you have separated the boat and you're calling Sita as jivatma not acceptable sir now when there is a simile an upama in samskritam we need to understand the concept and leave the other elements that create doubt then and there nowhere I have said Sita whose mahalakshmi is the jivatma for this understanding of Veda the letter let us assume that Sita is in the jivatma's position
+
+[[6:34]] who's listening this each of your bodies is a Pancha bhutika shariram and your respective jivatmas are within that particular material body now you may ask sir is this body helpful to us in a way yes in a way no imagine on the day of eka the sheep which is called harivasaram on the day of harivasaram ekadashi we have all been asked to fast we have to keep we should not consume even a drop of water that's very tough and imagine that day somebody is making some nice vadas next to us so we will get the smell so the nose even if I wish sincerely wish that I have to adhere to the rules of ekadashivratam my nose will become my obstacle because that can
+
+[[7:23]] smell the Vada so well so my nose which is integral to my body becomes a deterrent next imagine I have to see a certain particular scene which is not worthy the watch which is not worth the watch at all so my eyes end up seeing that which is not to be seen my nose ends up smelling what need not be smelt on the day of ikadashi the tongue starts drooling and watering so that also becomes a deterrent the skin so whenever I sense the AC I feel so comfortable so I am mad after Comforts my skin is mad after Comforts so in a way these panchadyan indrias eyes nose ears tongue and skin these five nyanendriyas are in a way obstacles to are attaining the paramatma one
+
+[[8:19]] second let us understand the karmendra suppose some my mother tells go fetch that water I have to walk till that place take that water bottle come back with a smiling face give it to her so I'm deploying my legs I'm deploying my hands and using my face to convey the emotion so these are all karmindrias so the reproductive organs the excretory organs so there are five karmendriyas there are five Nyan indrias so the eyes the ears the nose the tongue the skin legs hands face we have this mouth face right then we have excretory organs reproductive organs all these constitute karmendriyas so we have five gyanendriyas five karmendriyas put together we have
+
+[[9:14]] dashindriyas so the dashindriyas are housed in the body now the jivatma is also within the body whom should the jivat Martin the paramatma but in the process of the jivatma attaining or understanding the paramatma which are the obstacles the dashindriyas so Sita is like the jivatma housed in the material body and the material body in her case is the entire Lanka so the entire Lanka is the material body in that is the jivatma which is equivalent to Sita and for us we have Pancha punch dashindriyas which are deterrents is the deterrent so like how we are the jivatma here Sita is the jivatma like how we have the punch of shariram here Lanka is
+
+[[10:07]] like how we have five karmendriyas five put together the indri as troubling us there we have the ten headed ravana troubling her now to that jivatma called Sita somebody has to assure don't worry paramatma is there to protect you I will convey this wonderful message who is going to take that message Hanuman is going to take that message from home from Rama so Rama is positioned as paramatma for this allegorical example Sita is positioned as jivatma Rama's positioned as paramatma Sita is housed in the material body the panch of shariram called Lanka Rama is housed in bharata desam which is equal into paramapadam or srivaikum so sriva
+
+[[10:55]] paramapada foreign
+
+[[11:16]] Earth and informed the jivatma that the Lord is coming to protect so that person has to cross the bhava sadharam the ocean of we of Baba of life that ocean was crossed by Hanuman so Hanuman takes the message from paramatma Rama to jivatma Sita so who is he hanumatus he is the guru he is the teacher he is the acharya so Hanuman is the acharya who takes the message from paramatma to jivatma and conveys beautifully to see them foreign
+
+[[12:16]] and then Sita suffering in that dashindriya body which is called Lanka so this ocean that lies between Lanka and bharatam is like bhava sindhuna the very ocean of existence life who crossed this effortlessly so Hanuman crossed this effortlessly raja's daughter is Sita now the beauty is Sita is akin to jivatma and this particular Lanka is akin to the body which is
+
+[[13:34]] now while describing Lanka I said it is like the five Buddha conglomerate material body now I also mentioned in the previous episode that Hanuman has been deemed as a kathapatram by all our acharyas especially the Tamil poet kamban says that the Pancha Buddhas are housed in one character called Hanuman but we need to understand how that uh characterization comes across he says in very simple terms of the Pancha bhutas Hanuman is the son of he crossed the ocean ocean waters which is the next element so vayu's Sun airs sun is Hanuman he crossed water using what is the medium space is the medium as the medium so why you Putra Hanuman crossed water jalam using akashem as the
+
+[[14:37]] medium to meet home to meet Sita who is she she is regarded as the daughter of Mother Earth and what did he light up in Lanka fire so why you Putra Hanuman crossed the waters using akashem as the medium to meet Earth's daughter Sita and lit up fire in Lanka so the five elements are housed in one character so this Pancha bhavtika shariram is a deterrent to us the Pancha bhutas rest in Hanuman so these two elements described by vedanta ishika and the Tamil poet kamban has gone into this particular explanation that said sir we know that Hanuman is the greatest friend to sugriva he is an Ardent devotee of Rama a celibate a great grammarian an eloquent speaker all
+
+[[15:27]] this we know sir but how was we born to anjana Devi we have we want to know more about hanuman's birth the circumstances that led to his birth how was his uh her Boyhood like and how did he become so powerful sir can you say more things about Hanuman I will deem it as my biggest bhagyam Fortune to speak about one of the greatest devotees of Prabhu SRI ramachandra who's Hanuman in the next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[16:11]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

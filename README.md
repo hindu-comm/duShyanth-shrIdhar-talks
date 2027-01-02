@@ -3,7 +3,7 @@
 - **YouTube:** https://www.youtube.com/@Ramayanaforus
 - **Archive.org audio:** https://archive.org/details/duShyanth-shrIdhar-talks
 - **Podcast RSS:** https://raw.githubusercontent.com/sanskrit-coders/rss-feeds/auto-built-feeds/ta/shrI-vaiShNavopanyAsAH.rss
-- **Reliable transcripts archived:** **2189** / **3923** (see [MISSING.md](MISSING.md) for **1734** pending ASR)
+- **Reliable transcripts archived:** **2253** / **3923** (see [MISSING.md](MISSING.md) for **1670** pending ASR)
 
 ## Folders
 
@@ -15,6 +15,7 @@
 | `part_04` | 307 |
 | `part_05` | 375 |
 | `part_06` | 267 |
-| `part_07` | 145 |
-| `part_08` | 18 |
+| `part_07` | 146 |
+| `part_08` | 37 |
+| `part_09` | 44 |
 

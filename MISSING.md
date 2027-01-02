@@ -1,6 +1,6 @@
 # Missing Transcripts — DuShyanth Sridhar Talks दुष्यन्त-श्रीधर-भाषणानि
 
-Videos/episodes lacking reliable YouTube transcripts (**1734** missing out of **3923** total; **2189** archived).
+Videos/episodes lacking reliable YouTube transcripts (**1670** missing out of **3923** total; **2253** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@Ramayanaforus
@@ -10,13 +10,13 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Garbled / hallucinated ASR | 241 |
-| Misdetected caption language | 416 |
-| Not fetched | 984 |
+| Garbled / hallucinated ASR | 256 |
+| Misdetected caption language | 436 |
+| Not fetched | 728 |
 | Too short / stub caption | 5 |
-| Transcripts disabled on YouTube | 88 |
+| Transcripts disabled on YouTube | 245 |
 
-## Garbled / hallucinated ASR (241)
+## Garbled / hallucinated ASR (256)
 
 - [ ] `yrdkITi9N_g` | - | 2:13:10 | [तिरुक्कुऱळ् मुऴङ्गुम् सऩादऩम् Part 1 | Sri Dushyanth Sridhar with Anahita & Apoorva](https://www.youtube.com/watch?v=yrdkITi9N_g) — ta: repeated token 'பகவன'
 - [ ] `USuNq-LOAnc` | - | 9:05:18 | [64 ARTS on Deepawali with U Ve Dushyanth Sridhar](https://www.youtube.com/watch?v=USuNq-LOAnc) — en: repeated token 'dh'
@@ -259,8 +259,23 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `igq44KhEXs8` | - | 1:59:05 | [Vedanta Desika 750 'Muni Vahana Bhogam' (Amalanadipiran) by Sri.Dushyanth Sridhar - Day 2](https://www.youtube.com/watch?v=igq44KhEXs8) — en: repeated token 'yada'
 - [ ] `f-UL8PTGN20` | - | 1:31:23 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 084-085)](https://www.youtube.com/watch?v=f-UL8PTGN20) — ta: repeated token 'நாராயண'
 - [ ] `h0x6Y2HWpI4` | - | 2:20:05 | [PURUSHA SUKTAM Part 1/3 - Tamizh Upanyasam by Dushyanth Sridhar](https://www.youtube.com/watch?v=h0x6Y2HWpI4) — en: repeated token 'ha'
+- [ ] `8EJtj5G-HLM` | - | 1:49:35 | [Vedanta Desika 750 'Ramayanaththil Sharanagathy' Day 2 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=8EJtj5G-HLM) — en: repeated token 'for'
+- [ ] `O7u310v5X5Q` | - | 2:29:31 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 009-011)](https://www.youtube.com/watch?v=O7u310v5X5Q) — ta: repeated token 'நாராயண'
+- [ ] `Xtox0LKm1kQ` | - | 2:07:02 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 012-013)](https://www.youtube.com/watch?v=Xtox0LKm1kQ) — ta: repeated token 'நாராயண'
+- [ ] `7NR9RTgMokc` | - | 2:02:33 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 014-015)](https://www.youtube.com/watch?v=7NR9RTgMokc) — en: repeated token 'n'
+- [ ] `ejDJ8uE3MuE` | - | 2:41:31 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 006-008)](https://www.youtube.com/watch?v=ejDJ8uE3MuE) — ta: repeated token 'நாராயண'
+- [ ] `fnGuA777V-E` | - | 2:48:48 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 004-006)](https://www.youtube.com/watch?v=fnGuA777V-E) — ta: repeated token 'நாராயண'
+- [ ] `xbO7UdzvpS8` | - | 2:33:17 | [Harikatha on 'Kshetra Thirukachchi' by Sri.Dushyanth Sridhar & Carnatica Brothers](https://www.youtube.com/watch?v=xbO7UdzvpS8) — ta: repeated token 'த'
+- [ ] `B_YInXwQMaM` | - | 1:43:11 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=B_YInXwQMaM) — ta: repeated token 'ನಾರಾಯಣ'
+- [ ] `LVnXhmt7z0c` | - | 1:56:36 | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 6](https://www.youtube.com/watch?v=LVnXhmt7z0c) — ta: repeated token 'நோ'
+- [ ] `jnI2gGf1nhE` | - | 1:41:43 | [Vedanta Desika 750 'Paduka Sahasram' by Sri.Dushyanth Sridhar at Chicago](https://www.youtube.com/watch?v=jnI2gGf1nhE) — ta: repeated token 'பாதப்பா'
+- [ ] `4IKAmUI13FQ` | - | 2:02:43 | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:53-71)](https://www.youtube.com/watch?v=4IKAmUI13FQ) — en: repeated token 'for'
+- [ ] `P_9iI7drgJM` | - | 2:22:40 | [English Lecture on Ramayana - Day 5 by Sri.Dushyanth Sridhar (Sundara Kandam)](https://www.youtube.com/watch?v=P_9iI7drgJM) — en: repeated token 'of'
+- [ ] `qL9jTY2_2zU` | - | 2:12:47 | [English Lecture on Ramayana - Day 4 by Sri.Dushyanth Sridhar (Sugreeva Pattabhishekam)](https://www.youtube.com/watch?v=qL9jTY2_2zU) — en: repeated token 'n'
+- [ ] `v3iJKgFtTk0` | - | 2:02:09 | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:36-52)](https://www.youtube.com/watch?v=v3iJKgFtTk0) — en: repeated token 'for'
+- [ ] `g9woQdywoKc` | - | 1:30:32 | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 24 - Names 123-133](https://www.youtube.com/watch?v=g9woQdywoKc) — ta: repeated token 'நாராயண'
 
-## Misdetected caption language (416)
+## Misdetected caption language (436)
 
 - [ ] `IBxmK-iNp9c` | - | 21:58 | [Part 173 | Paduka Sahasram | Vedanta Desika| Shlokas 566 - 568 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=IBxmK-iNp9c) — available=[ta]
 - [ ] `8dlTvn1Xq7c` | - | 13:04 | [Part 172 | Paduka Sahasram | Vedanta Desika| Shlokas 562 - 565 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=8dlTvn1Xq7c) — available=[ta]
@@ -599,6 +614,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `Ns57aYkyXxY` | - | 11:49 | [Tiruppavai | Pasuram 06 | Pullum | Dushyanth Sridhar | Anahita & Apoorva | Srilatha](https://www.youtube.com/watch?v=Ns57aYkyXxY) — available=[hi]
 - [ ] `wuBcmW8oI6g` | - | 1:32 | ['Narayaneeya Saptaham' soon! Prabandham e-course registration closes soon!](https://www.youtube.com/watch?v=wuBcmW8oI6g) — available=[hi]
 - [ ] `DGdv8oI92A0` | - | 22:08 | [Dushyanth Sridhar | Rangaraj Pandey | P06 | In what LANGUAGE are the VEDAS?](https://www.youtube.com/watch?v=DGdv8oI92A0) — available=[hi]
+- [ ] `lNgynsiH9jo` | - | 2:03 | [Announcement by Sri Dushyanth Sridhar | Margazhi 2020 | 45 hrs of Bhakti Content | English & Tamil |](https://www.youtube.com/watch?v=lNgynsiH9jo) — available=[hi]
 - [ ] `RwxRoAsFLX0` | - | 1:20:51 | [Smt Vimala Veeraraghavan Memorial Concert | Anahita & Apoorva | Sayee | Akshay](https://www.youtube.com/watch?v=RwxRoAsFLX0) — available=[hi]
 - [ ] `PZzqrmN0PNQ` | - | 25:31 | [Dushyanth Sridhar | Rangaraj Pandey | P05 | 'Vaishnavism' & 'Saivism' come under 'SANATANA DHARMA'?](https://www.youtube.com/watch?v=PZzqrmN0PNQ) — available=[hi]
 - [ ] `QX9vaBLZxoU` | - | 2:55 | ['mAlyadA' Promo | mArgazhi 2020 | English Talks by Dushyanth | Anahita & Apoorva | 26 Dancers](https://www.youtube.com/watch?v=QX9vaBLZxoU) — available=[hi]
@@ -678,54 +694,31 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `3VrdB2FcsnY` | - | 2:13:16 | [Upanyasam on Vishnu Sahasranamam_Part 74_Names 912-926](https://www.youtube.com/watch?v=3VrdB2FcsnY) — available=[hi]
 - [ ] `UjAR9D3yhzA` | - | 1:14:46 | [Upanyasam on 'Mahaperiyava Vaibhavam' by Sri Dushyanth Sridhar in English (Part 2)](https://www.youtube.com/watch?v=UjAR9D3yhzA) — available=[hi]
 - [ ] `MhahBx0CmFk` | - | 51:16 | [Upanyasam on 'Mahaperiyava Vaibhavam' by Sri Dushyanth Sridhar in English (Part 1)](https://www.youtube.com/watch?v=MhahBx0CmFk) — available=[hi]
+- [ ] `7WmeB3YM8r8` | - | 2:58 | ['Vedanta Desika:' Movie Trailer - By Muktha Films](https://www.youtube.com/watch?v=7WmeB3YM8r8) — available=[hi]
+- [ ] `_XTFMmSrWoY` | - | 2:03:38 | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (3/25)](https://www.youtube.com/watch?v=_XTFMmSrWoY) — available=[hi]
+- [ ] `6JMo-ifymAA` | - | 2:33:08 | [Srimad Bhagavata Saptaham - Day 2 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=6JMo-ifymAA) — available=[hi]
+- [ ] `eCIqIAx5UNk` | - | 2:23:21 | [Srimad Bhagavata Saptaham - Day 4 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=eCIqIAx5UNk) — available=[ar]
+- [ ] `6kXmmuUm0ms` | - | 2:26:48 | [Srimad Bhagavata Saptaham - Day 3 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=6kXmmuUm0ms) — available=[hi]
+- [ ] `2Fh1MHmaRcs` | - | 2:27:09 | [Harikatha on 'Kshetra Tirupati' by Sri.Dushyanth Sridhar & Carnatica Brothers](https://www.youtube.com/watch?v=2Fh1MHmaRcs) — available=[ar]
+- [ ] `88EaIktKmaE` | - | 1:54:57 | [Harikatha on 'Gita Govindam-Ashtapadi' by Sri.Dushyanth Sridhar & Anahita-Apoorva R](https://www.youtube.com/watch?v=88EaIktKmaE) — available=[hi]
+- [ ] `ckVKuoD3eGg` | - | 2:06:09 | [Harikatha on Tyagaraja Ramayanam by Sri Dushyanth Sridhar & Melbourne Brothers Part 1](https://www.youtube.com/watch?v=ckVKuoD3eGg) — available=[ar]
+- [ ] `3JBy4bgsw9c` | - | 2:02:05 | [Harikatha on 'Kshetra Thiruvallikeni' by Sri.Dushyanth Sridhar & Carnatica Brothers](https://www.youtube.com/watch?v=3JBy4bgsw9c) — available=[ar]
+- [ ] `d7OfVmGVajE` | - | 2:05:38 | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 3](https://www.youtube.com/watch?v=d7OfVmGVajE) — available=[hi]
+- [ ] `8KrxURbR0Ig` | - | 2:20:08 | [Tamil Upanyasam on Nrisimha Avataram by Sri.Dushyanth Sridhar at Atlanta](https://www.youtube.com/watch?v=8KrxURbR0Ig) — available=[hi]
+- [ ] `jIXba9_snKU` | - | 1:56:22 | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:72-89)](https://www.youtube.com/watch?v=jIXba9_snKU) — available=[hi]
+- [ ] `BLHbqQ7VuGk` | - | 2:13:48 | [English Lecture on Ramayana - Day 3 by Sri.Dushyanth Sridhar (Jatayu-Sabari Moksham)](https://www.youtube.com/watch?v=BLHbqQ7VuGk) — available=[hi]
+- [ ] `FWkUgfuSC7w` | - | 2:09:27 | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 1 Part 2](https://www.youtube.com/watch?v=FWkUgfuSC7w) — available=[hi]
+- [ ] `nUSPY0ew0pk` | - | 1:51:08 | [Vedanta Desika 750 Sri Lanka Tour Hamsa Sandesham Part 3 by Dushyanth Sridhar](https://www.youtube.com/watch?v=nUSPY0ew0pk) — available=[hi]
+- [ ] `536qVq28BpY` | - | 2:09:27 | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 1](https://www.youtube.com/watch?v=536qVq28BpY) — available=[hi]
+- [ ] `YlKwyeU7IMg` | - | 2:00:06 | [Part 55 - Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Names 647-660](https://www.youtube.com/watch?v=YlKwyeU7IMg) — available=[hi]
+- [ ] `2u_Z_Ny5sL0` | - | 58:54 | [Vishnu Sahasranamam Dushyanth Sridhar_P60_706,707,709,711,713,716,721,723-733,983-1000](https://www.youtube.com/watch?v=2u_Z_Ny5sL0) — available=[hi]
+- [ ] `fPFJpwpjw2A` | - | 18:38 | [A.P & Telangana Yatra - Jan'16 with Desika Daya Yatra](https://www.youtube.com/watch?v=fPFJpwpjw2A) — available=[hi]
 
-## Not fetched (984)
+## Not fetched (728)
 
 - [ ] `gq4yFFDHG5Q` | - | - | [Part 174 | Paduka Sahasram | Vedanta Desika| Shlokas 569 | Tamil Discourse | Dushyanth Sridhar](https://www.youtube.com/watch?v=gq4yFFDHG5Q) — Raw caption JSON not fetched
 - [ ] `vu0vputSifY` | - | - | [Desika Daya Patashala | Talk on Srimad Ramayanam | English | Roshan (11 yrs)](https://www.youtube.com/watch?v=vu0vputSifY) — Raw caption JSON not fetched
 - [ ] `Dw0J2_1pdfk` | - | - | ["Is the word HINDU obnoxious? In fact, H(indu) means 'of the moon' (stable knowledge)! @TimesNow](https://www.youtube.com/watch?v=Dw0J2_1pdfk) — Raw caption JSON not fetched
-- [ ] `qfUQTwxLoC0` | - | - | [Welcoming Sishyas to Prabandha Sara Bodhani | Abhinava e-Patashala | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=qfUQTwxLoC0) — Raw caption JSON not fetched
-- [ ] `lNgynsiH9jo` | - | - | [Announcement by Sri Dushyanth Sridhar | Margazhi 2020 | 45 hrs of Bhakti Content | English & Tamil |](https://www.youtube.com/watch?v=lNgynsiH9jo) — Raw caption JSON not fetched
-- [ ] `ccb3cBUdnsU` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 070-071)](https://www.youtube.com/watch?v=ccb3cBUdnsU) — Raw caption JSON not fetched
-- [ ] `HvKshuXrl5E` | - | - | [#Krishna Charama Shlokam #Tamil Upanyasam #Dushyanth Sridhar](https://www.youtube.com/watch?v=HvKshuXrl5E) — Raw caption JSON not fetched
-- [ ] `zPq-omL1CoQ` | - | - | [#Rama Charama Shlokam #Tamil Upanyasam #Dushyanth Sridhar](https://www.youtube.com/watch?v=zPq-omL1CoQ) — Raw caption JSON not fetched
-- [ ] `g088gcGIBYo` | - | - | [#Varaha Charama Shlokam #Tamil Upanyasam #Dushyanth Sridhar](https://www.youtube.com/watch?v=g088gcGIBYo) — Raw caption JSON not fetched
-- [ ] `brmujp2FCmg` | - | - | [Act 08 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=brmujp2FCmg) — Raw caption JSON not fetched
-- [ ] `x6q9lNbD5Hw` | - | - | [Act 10 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=x6q9lNbD5Hw) — Raw caption JSON not fetched
-- [ ] `EktXXnC556U` | - | - | [Act 07 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=EktXXnC556U) — Raw caption JSON not fetched
-- [ ] `iv0pVYUlnrc` | - | - | [Act 09 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=iv0pVYUlnrc) — Raw caption JSON not fetched
-- [ ] `kKjkME0xfRU` | - | - | [Act 06 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=kKjkME0xfRU) — Raw caption JSON not fetched
-- [ ] `SGPb3NTw69g` | - | - | [Day 1 - Upanyasam on 'Kamba Ramayanam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=SGPb3NTw69g) — Raw caption JSON not fetched
-- [ ] `WF0NUqVmlQw` | - | - | [#Upanyasam  #Sri Mahabharatam #Virata Parva #Sri Dushyanth Sridhar #Part (21/25)](https://www.youtube.com/watch?v=WF0NUqVmlQw) — Raw caption JSON not fetched
-- [ ] `WPSvFgP-Bd4` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 019)](https://www.youtube.com/watch?v=WPSvFgP-Bd4) — Raw caption JSON not fetched
-- [ ] `Aw6vQK1wQX4` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 017)](https://www.youtube.com/watch?v=Aw6vQK1wQX4) — Raw caption JSON not fetched
-- [ ] `ExYbWtpciIM` | - | - | [Act 01 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ExYbWtpciIM) — Raw caption JSON not fetched
-- [ ] `IOQ-K1hfl_U` | - | - | [Act 05 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=IOQ-K1hfl_U) — Raw caption JSON not fetched
-- [ ] `CPhRWGrvK5w` | - | - | [Act 04 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=CPhRWGrvK5w) — Raw caption JSON not fetched
-- [ ] `5SRu1mOc6NM` | - | - | [Act 03 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=5SRu1mOc6NM) — Raw caption JSON not fetched
-- [ ] `rTFdzTIy79M` | - | - | [Act 02 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=rTFdzTIy79M) — Raw caption JSON not fetched
-- [ ] `vC57DChojMM` | - | - | [Kashmira Ujjivanam: Integration of the beautiful Kashmir with India - By Dushyanth Sridhar](https://www.youtube.com/watch?v=vC57DChojMM) — Raw caption JSON not fetched
-- [ ] `-SS6XUWi64I` | - | - | ['Sri Stuti' verses by Vedanta Desika](https://www.youtube.com/watch?v=-SS6XUWi64I) — Raw caption JSON not fetched
-- [ ] `FTtxOi2YvIc` | - | - | [Garuda Dandakam - Vedanta Desika's Composition](https://www.youtube.com/watch?v=FTtxOi2YvIc) — Raw caption JSON not fetched
-- [ ] `jBI-59KmE5Q` | - | - | [A brief talk in English on 'Atthi Varadar' of Sri Kanchipuram by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=jBI-59KmE5Q) — Raw caption JSON not fetched
-- [ ] `xWeDXm8yoWA` | - | - | [English Lecture on the 'WhyS of Ramayana' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=xWeDXm8yoWA) — Raw caption JSON not fetched
-- [ ] `bHywJ5ejJbY` | - | - | [#18 - Why did Rama send a 'pregnant' Sita on exile? Isn't this cowardice? - by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=bHywJ5ejJbY) — Raw caption JSON not fetched
-- [ ] `GDPqtj35iOc` | - | - | [#17 - Why did Rama shoot an arrow at Vali from the hiding? - by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=GDPqtj35iOc) — Raw caption JSON not fetched
-- [ ] `0I763mYXA-c` | - | - | [#16 - Why was Sita asked to undergo Agni-pariksha (the test of fire) - by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=0I763mYXA-c) — Raw caption JSON not fetched
-- [ ] `PAXdGMed2AU` | - | - | [Harikatha on 'Mahaperiyava Vaibhavam' by Sri Dushyanth with Anahita-Apoorva](https://www.youtube.com/watch?v=PAXdGMed2AU) — Raw caption JSON not fetched
-- [ ] `HIQeE95Um2I` | - | - | [English Lecture on 'Sixth Sense in Humans' by Sri Dushyanth Sridhar @ SASTRA](https://www.youtube.com/watch?v=HIQeE95Um2I) — Raw caption JSON not fetched
-- [ ] `Dyl1wpUtCrw` | - | - | [English Lecture on 'Bhakti 4.0' by Sri Dushyanth Sridhar @ SASTRA](https://www.youtube.com/watch?v=Dyl1wpUtCrw) — Raw caption JSON not fetched
-- [ ] `mGlQUraqa4A` | - | - | [P3 Harikatha on 'Kalyana Vaibhogame' (Andal) by Dushyanth + Anahita-Apoorva-Archana-Aarti](https://www.youtube.com/watch?v=mGlQUraqa4A) — Raw caption JSON not fetched
-- [ ] `qjcaJsKD_r4` | - | - | [P2 Harikatha on 'Kalyana Vaibhogame' (Rukmini) by Dushyanth + Anahita-Apoorva-Archana-Aarti](https://www.youtube.com/watch?v=qjcaJsKD_r4) — Raw caption JSON not fetched
-- [ ] `HtW1LvTY4D4` | - | - | [P1 Harikatha on 'Kalyana Vaibhogame' (Sita) by Dushyanth + Anahita-Apoorva-Archana-Aarti](https://www.youtube.com/watch?v=HtW1LvTY4D4) — Raw caption JSON not fetched
-- [ ] `vW9Zyoh4nq8` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 069)](https://www.youtube.com/watch?v=vW9Zyoh4nq8) — Raw caption JSON not fetched
-- [ ] `-AirBqTU5bA` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 066-067)](https://www.youtube.com/watch?v=-AirBqTU5bA) — Raw caption JSON not fetched
-- [ ] `a1L6ZVn3q5c` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 065)](https://www.youtube.com/watch?v=a1L6ZVn3q5c) — Raw caption JSON not fetched
-- [ ] `FVRtyGzkyUI` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 068)](https://www.youtube.com/watch?v=FVRtyGzkyUI) — Raw caption JSON not fetched
-- [ ] `ag1G03nbzds` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 063-064)](https://www.youtube.com/watch?v=ag1G03nbzds) — Raw caption JSON not fetched
-- [ ] `JomNnNUwml4` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 062)](https://www.youtube.com/watch?v=JomNnNUwml4) — Raw caption JSON not fetched
-- [ ] `KmqdGZcda74` | - | - | [P 14/14: Azhwargal Caritram: Vedanta Desika: Harikatha by Sri Dushyanth Sridhar with Archana-Aarati](https://www.youtube.com/watch?v=KmqdGZcda74) — Raw caption JSON not fetched
-- [ ] `yA-D9laCO_M` | - | - | [Part 2 - Harikatha on 'Rama Natakam' by Dushyanth and Anahita-Apoorva](https://www.youtube.com/watch?v=yA-D9laCO_M) — Raw caption JSON not fetched
 - [ ] `eCLJEBbIGyg` | - | - | [Part 1 - Harikatha on 'Rama Natakam' by Dushyanth and Anahita-Apoorva](https://www.youtube.com/watch?v=eCLJEBbIGyg) — Raw caption JSON not fetched
 - [ ] `UEL1DX8HABw` | - | - | [Day 5 - Upanyasam on 'Kamba Ramayanam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=UEL1DX8HABw) — Raw caption JSON not fetched
 - [ ] `ZWDSMCyLpWU` | - | - | [Day 4 - Upanyasam on 'Kamba Ramayanam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ZWDSMCyLpWU) — Raw caption JSON not fetched
@@ -771,96 +764,6 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `Ze4pr5CPWPc` | - | - | [#Upanyasam  #Sri Mahabharatam #Virata Parva #Sri Dushyanth Sridhar #Part (22/25)](https://www.youtube.com/watch?v=Ze4pr5CPWPc) — Raw caption JSON not fetched
 - [ ] `rHS9Kn4KepU` | - | - | [Part 6 - English Lecture - Srimad Ramayanam - Ayodhya Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=rHS9Kn4KepU) — Raw caption JSON not fetched
 - [ ] `p5P39OPEoQU` | - | - | [Part 4 - English Lecture - Srimad Ramayanam - Ayodhya Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=p5P39OPEoQU) — Raw caption JSON not fetched
-- [ ] `PhDXueExpeg` | - | - | [Part 5 - English Lecture - Srimad Ramayanam - Ayodhya Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=PhDXueExpeg) — Raw caption JSON not fetched
-- [ ] `WCv32wgxyz0` | - | - | ['Vedanta Desika 750' by 'Desika Daya' Trust - An overview](https://www.youtube.com/watch?v=WCv32wgxyz0) — Raw caption JSON not fetched
-- [ ] `9AEuxy0TDXQ` | - | - | [#VedantaDesika750 - English Lecture on 'Part 3 - Hamsa Sandesham' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=9AEuxy0TDXQ) — Raw caption JSON not fetched
-- [ ] `Md1fHpIgsR4` | - | - | [#VedantaDesika750 - English Lecture on 'Part 2 - Hamsa Sandesham' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Md1fHpIgsR4) — Raw caption JSON not fetched
-- [ ] `rj6YGk19ymU` | - | - | [#VedantaDesika750 - English Lecture on 'Part 1 - Hamsa Sandesham' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=rj6YGk19ymU) — Raw caption JSON not fetched
-- [ ] `Yjrl2NCxw_s` | - | - | [#VedantaDesika750 - English Lecture on 'Sri Paduka Sahasram' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Yjrl2NCxw_s) — Raw caption JSON not fetched
-- [ ] `XXfkLqxYrqI` | - | - | [#VedantaDesika750 - English Lecture on 'Yadavabhyudayam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=XXfkLqxYrqI) — Raw caption JSON not fetched
-- [ ] `Gise8b84Kno` | - | - | ['Vedanta Desika:' Movie Music Trailer - By Muktha Films](https://www.youtube.com/watch?v=Gise8b84Kno) — Raw caption JSON not fetched
-- [ ] `74lZiXRKOQk` | - | - | [#VedantaDesika750 - 'Panchavarai Kaataar Vandaar' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=74lZiXRKOQk) — Raw caption JSON not fetched
-- [ ] `jYzv8XJoRKs` | - | - | [#VedantaDesika750 - 'Uhandu Arulina Nilangal' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=jYzv8XJoRKs) — Raw caption JSON not fetched
-- [ ] `7WmeB3YM8r8` | - | - | ['Vedanta Desika:' Movie Trailer - By Muktha Films](https://www.youtube.com/watch?v=7WmeB3YM8r8) — Raw caption JSON not fetched
-- [ ] `xY12F_R1hxE` | - | - | [#VedantaDesika750 - 'Tirumagalum Tiruvarulum' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=xY12F_R1hxE) — Raw caption JSON not fetched
-- [ ] `BlXV-XV07GA` | - | - | [#VedantaDesika750 - 'Nalayiramum Adiyongal Vaazhve' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=BlXV-XV07GA) — Raw caption JSON not fetched
-- [ ] `eZ8a_F3vag4` | - | - | [#VedantaDesika750 - 'Tolada Tani Veeran' (Raman) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=eZ8a_F3vag4) — Raw caption JSON not fetched
-- [ ] `sGmAQBGEEj0` | - | - | [Tamil Upanyasam on 'Sri Ramanin Paduka Prabhavam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=sGmAQBGEEj0) — Raw caption JSON not fetched
-- [ ] `zk_UUJ_-NqE` | - | - | [Book release function of 'Vedanta Desika - the peerless poet-preceptor' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=zk_UUJ_-NqE) — Raw caption JSON not fetched
-- [ ] `LsSD-I3L4vA` | - | - | [English Lecture on 'Yaksha Prashnam' - Part 2 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=LsSD-I3L4vA) — Raw caption JSON not fetched
-- [ ] `tJL04tecgH4` | - | - | [English Lecture on 'Nrisimha' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tJL04tecgH4) — Raw caption JSON not fetched
-- [ ] `0sTH7uCfGdk` | - | - | [English Lecture on 'Yaksha Prashnam' - Part 1 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=0sTH7uCfGdk) — Raw caption JSON not fetched
-- [ ] `P_dyZL43sNM` | - | - | [English Lecture on 'Hanuman' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=P_dyZL43sNM) — Raw caption JSON not fetched
-- [ ] `yLfbOij7r78` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 043-044)](https://www.youtube.com/watch?v=yLfbOij7r78) — Raw caption JSON not fetched
-- [ ] `VqSgCIR6yrI` | - | - | [English Lecture on 'Chitra Kavyam' (by Sri Vedanta Desika) - Dushyanth Sridhar & Sunil Gargyan](https://www.youtube.com/watch?v=VqSgCIR6yrI) — Raw caption JSON not fetched
-- [ ] `nE_VMl5_keo` | - | - | [Srimad Bhagavatam - Day 8 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=nE_VMl5_keo) — Raw caption JSON not fetched
-- [ ] `IITfKtz94y0` | - | - | [Srimad Bhagavatam - Day 7 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=IITfKtz94y0) — Raw caption JSON not fetched
-- [ ] `tdgsqew4jDM` | - | - | [Srimad Bhagavatam - Day 6 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tdgsqew4jDM) — Raw caption JSON not fetched
-- [ ] `9vRlC2WO6S0` | - | - | [Srimad Bhagavatam - Day 5 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=9vRlC2WO6S0) — Raw caption JSON not fetched
-- [ ] `tI7pSNMaI58` | - | - | [Srimad Bhagavatam - Day 4 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tI7pSNMaI58) — Raw caption JSON not fetched
-- [ ] `Ohd9jIvG7d0` | - | - | [Srimad Bhagavatam - Day 3 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Ohd9jIvG7d0) — Raw caption JSON not fetched
-- [ ] `AF28pqX95Xk` | - | - | [Srimad Bhagavatam - Day 2 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=AF28pqX95Xk) — Raw caption JSON not fetched
-- [ ] `bsV0OenJUtk` | - | - | ['Bali-Cambodia' - May'18 with Desika Daya Yatra](https://www.youtube.com/watch?v=bsV0OenJUtk) — Raw caption JSON not fetched
-- [ ] `NvKETNXqRqM` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 050)](https://www.youtube.com/watch?v=NvKETNXqRqM) — Raw caption JSON not fetched
-- [ ] `X0abQUZrfa0` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 049)](https://www.youtube.com/watch?v=X0abQUZrfa0) — Raw caption JSON not fetched
-- [ ] `sXgJOEjNW8g` | - | - | ['Ramayana in Lanka' - Apr'18 with Desika Daya Yatra](https://www.youtube.com/watch?v=sXgJOEjNW8g) — Raw caption JSON not fetched
-- [ ] `910zxZJCzxs` | - | - | ['Ramayana in Lanka' - Mar'18 with Desika Daya Yatra](https://www.youtube.com/watch?v=910zxZJCzxs) — Raw caption JSON not fetched
-- [ ] `8cVOWHA2mi8` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 048)](https://www.youtube.com/watch?v=8cVOWHA2mi8) — Raw caption JSON not fetched
-- [ ] `bh0B7HQKt4k` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 047)](https://www.youtube.com/watch?v=bh0B7HQKt4k) — Raw caption JSON not fetched
-- [ ] `5WKvXaw0nYE` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 046)](https://www.youtube.com/watch?v=5WKvXaw0nYE) — Raw caption JSON not fetched
-- [ ] `LNzSs9jNKg0` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 045)](https://www.youtube.com/watch?v=LNzSs9jNKg0) — Raw caption JSON not fetched
-- [ ] `ZqEIyVcKUEs` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 041-042](https://www.youtube.com/watch?v=ZqEIyVcKUEs) — Raw caption JSON not fetched
-- [ ] `x5oKrcICS44` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 039-040)](https://www.youtube.com/watch?v=x5oKrcICS44) — Raw caption JSON not fetched
-- [ ] `L2EHzrhkVgI` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 038)](https://www.youtube.com/watch?v=L2EHzrhkVgI) — Raw caption JSON not fetched
-- [ ] `aM0mHHfaJ8c` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 037)](https://www.youtube.com/watch?v=aM0mHHfaJ8c) — Raw caption JSON not fetched
-- [ ] `XEB0SGtHiE0` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 036)](https://www.youtube.com/watch?v=XEB0SGtHiE0) — Raw caption JSON not fetched
-- [ ] `2Ru-4WsdfLQ` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 035)](https://www.youtube.com/watch?v=2Ru-4WsdfLQ) — Raw caption JSON not fetched
-- [ ] `IsLri7TjEng` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 034)](https://www.youtube.com/watch?v=IsLri7TjEng) — Raw caption JSON not fetched
-- [ ] `8xljV7UbyvY` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 032)](https://www.youtube.com/watch?v=8xljV7UbyvY) — Raw caption JSON not fetched
-- [ ] `ZqpzO6iSAc4` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 033)](https://www.youtube.com/watch?v=ZqpzO6iSAc4) — Raw caption JSON not fetched
-- [ ] `peC17bTqJpU` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 031)](https://www.youtube.com/watch?v=peC17bTqJpU) — Raw caption JSON not fetched
-- [ ] `GJ3qNZLNAWw` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 030)](https://www.youtube.com/watch?v=GJ3qNZLNAWw) — Raw caption JSON not fetched
-- [ ] `ovujVNL-8rM` | - | - | [Srimad Bhagavatam - Day 1 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ovujVNL-8rM) — Raw caption JSON not fetched
-- [ ] `wcjzeEluNDk` | - | - | [Part 2 - English Lecture - Srimad Ramayanam - Bala Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=wcjzeEluNDk) — Raw caption JSON not fetched
-- [ ] `c2Gl0BHiHcY` | - | - | [Part 3 - English Lecture - Srimad Ramayanam - Bala Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=c2Gl0BHiHcY) — Raw caption JSON not fetched
-- [ ] `tQsmWvoTbsM` | - | - | [Part 1 - English Lecture - Srimad Ramayanam - Bala Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tQsmWvoTbsM) — Raw caption JSON not fetched
-- [ ] `64QV2GrqO-Q` | - | - | [Upanyasam on Thiruppavai (Pasuram 30 & Sattrumurai) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=64QV2GrqO-Q) — Raw caption JSON not fetched
-- [ ] `FLIHWA0Xet0` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 029)](https://www.youtube.com/watch?v=FLIHWA0Xet0) — Raw caption JSON not fetched
-- [ ] `t2btGwsnnkg` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 028)](https://www.youtube.com/watch?v=t2btGwsnnkg) — Raw caption JSON not fetched
-- [ ] `Be7Q65q2daM` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 027)](https://www.youtube.com/watch?v=Be7Q65q2daM) — Raw caption JSON not fetched
-- [ ] `Ncn18aBFeqo` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 026)](https://www.youtube.com/watch?v=Ncn18aBFeqo) — Raw caption JSON not fetched
-- [ ] `t6yHbNZkYNM` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 025)](https://www.youtube.com/watch?v=t6yHbNZkYNM) — Raw caption JSON not fetched
-- [ ] `q3tTeyCzdos` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 024)](https://www.youtube.com/watch?v=q3tTeyCzdos) — Raw caption JSON not fetched
-- [ ] `T-GwISnnAZg` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 023)](https://www.youtube.com/watch?v=T-GwISnnAZg) — Raw caption JSON not fetched
-- [ ] `CtMGaj1ROpY` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 020)](https://www.youtube.com/watch?v=CtMGaj1ROpY) — Raw caption JSON not fetched
-- [ ] `tjAS3gFL8To` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 021-022)](https://www.youtube.com/watch?v=tjAS3gFL8To) — Raw caption JSON not fetched
-- [ ] `Sw5xktLIgs0` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 016)](https://www.youtube.com/watch?v=Sw5xktLIgs0) — Raw caption JSON not fetched
-- [ ] `aYY2jxEO6Ho` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 018)](https://www.youtube.com/watch?v=aYY2jxEO6Ho) — Raw caption JSON not fetched
-- [ ] `jJy-V7ArLTY` | - | - | [Upanyasam on Thiruppavai (Pasuram 27,28 & 29) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=jJy-V7ArLTY) — Raw caption JSON not fetched
-- [ ] `LUvlSCoXoL4` | - | - | [Upanyasam on Thiruppavai (Pasuram 24,25 & 26) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=LUvlSCoXoL4) — Raw caption JSON not fetched
-- [ ] `DKTWGEla4PU` | - | - | [Upanyasam on Thiruppavai (Pasuram 21,22 & 23) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=DKTWGEla4PU) — Raw caption JSON not fetched
-- [ ] `gO0etk17JSs` | - | - | [Upanyasam on Thiruppavai (Pasuram 18,19 & 20) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=gO0etk17JSs) — Raw caption JSON not fetched
-- [ ] `mLcqg_EAoAg` | - | - | [Upanyasam on Thiruppavai (Pasuram 15,16 & 17) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=mLcqg_EAoAg) — Raw caption JSON not fetched
-- [ ] `nU2RPk-ESVM` | - | - | [Upanyasam on Thiruppavai (Pasuram 12,13 & 14) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=nU2RPk-ESVM) — Raw caption JSON not fetched
-- [ ] `2_l8Aan4DdA` | - | - | [Upanyasam on Thiruppavai (Pasuram 4 & 5) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=2_l8Aan4DdA) — Raw caption JSON not fetched
-- [ ] `Q0zK385R2uE` | - | - | [Upanyasam on Thiruppavai (Pasuram 9,10 & 11) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Q0zK385R2uE) — Raw caption JSON not fetched
-- [ ] `CDOhJNRBl_8` | - | - | [Upanyasam on Thiruppavai (Pasuram 6,7 & 8) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=CDOhJNRBl_8) — Raw caption JSON not fetched
-- [ ] `e2qiJTP4dWY` | - | - | [Upanyasam on Thiruppavai (Avatarikkai & Pasuram 1) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=e2qiJTP4dWY) — Raw caption JSON not fetched
-- [ ] `zF31PSnj7X0` | - | - | [Upanyasam on Thiruppavai (Pasuram 2 & 3) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=zF31PSnj7X0) — Raw caption JSON not fetched
-- [ ] `XDZ-mAkhPxM` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (10/25)](https://www.youtube.com/watch?v=XDZ-mAkhPxM) — Raw caption JSON not fetched
-- [ ] `Sqn5pdENmdM` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (9/25)](https://www.youtube.com/watch?v=Sqn5pdENmdM) — Raw caption JSON not fetched
-- [ ] `jXgUQjEuavA` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (8/25)](https://www.youtube.com/watch?v=jXgUQjEuavA) — Raw caption JSON not fetched
-- [ ] `A5jN4K1yQqE` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (7/25)](https://www.youtube.com/watch?v=A5jN4K1yQqE) — Raw caption JSON not fetched
-- [ ] `IWa1XtOCXKM` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (6/25)](https://www.youtube.com/watch?v=IWa1XtOCXKM) — Raw caption JSON not fetched
-- [ ] `qmVCBgMvs2g` | - | - | [Harikatha on 'Nauka Charitram' (of Tyagaraja) by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=qmVCBgMvs2g) — Raw caption JSON not fetched
-- [ ] `ZHAATuC4UUw` | - | - | [Upanyasam on 'Siksashtakam' (of Sri Caitanya Mahaprabhu) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ZHAATuC4UUw) — Raw caption JSON not fetched
-- [ ] `nsdH11lh3z0` | - | - | [Upanyasam on 'Sri Vishnu Sahasranama Vaibhavam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=nsdH11lh3z0) — Raw caption JSON not fetched
-- [ ] `Wmz6-LmVBD8` | - | - | [Harikatha on 'Prahlada Bhakti Vijayam' (of Tyagaraja) by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=Wmz6-LmVBD8) — Raw caption JSON not fetched
-- [ ] `dvF416I56vE` | - | - | [Harikatha on 'Navagraha Nayakane Part 3' by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=dvF416I56vE) — Raw caption JSON not fetched
-- [ ] `qv-r-bTTDOs` | - | - | [Harikatha on 'Navagraha Nayakane Part 2' by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=qv-r-bTTDOs) — Raw caption JSON not fetched
-- [ ] `e1sQ85mjhHg` | - | - | [Harikatha on 'Navagraha Nayakane Part 1' by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=e1sQ85mjhHg) — Raw caption JSON not fetched
-- [ ] `qmFBr35eWhQ` | - | - | [Part 79 - Upanyasam on Sri Vishnu Sahasranamam Conclusion by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=qmFBr35eWhQ) — Raw caption JSON not fetched
-- [ ] `OJxecBcbeuQ` | - | - | [Part 67 - Upanyasam on Sri Vishnu Sahasranamam (Names 811-820) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=OJxecBcbeuQ) — Raw caption JSON not fetched
 - [ ] `vNBkuzj73Z4` | - | - | [Part 68 - Upanyasam on Sri Vishnu Sahasranamam (Names 821-830) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=vNBkuzj73Z4) — Raw caption JSON not fetched
 - [ ] `GUurSLQ-aV8` | - | - | [Part 69 - Upanyasam on Sri Vishnu Sahasranamam (Names 831-835) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=GUurSLQ-aV8) — Raw caption JSON not fetched
 - [ ] `v1Lz5K3b_Kk` | - | - | [Part 70 - Upanyasam on Sri Vishnu Sahasranamam (Names 836-860) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=v1Lz5K3b_Kk) — Raw caption JSON not fetched
@@ -906,131 +809,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `9JvkyR2naxU` | - | - | [Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 514-519,524-528, 544-568)](https://www.youtube.com/watch?v=9JvkyR2naxU) — Raw caption JSON not fetched
 - [ ] `VD_ltOvxA70` | - | - | [Part 41 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 378-385)](https://www.youtube.com/watch?v=VD_ltOvxA70) — Raw caption JSON not fetched
 - [ ] `xpPWPe1bWeA` | - | - | [Part 40 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 346-377)](https://www.youtube.com/watch?v=xpPWPe1bWeA) — Raw caption JSON not fetched
-- [ ] `qhmmbzNEhoA` | - | - | [Part 49 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 436-450)](https://www.youtube.com/watch?v=qhmmbzNEhoA) — Raw caption JSON not fetched
-- [ ] `lMoZ0uk3xzk` | - | - | [Part 39 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 334-345)](https://www.youtube.com/watch?v=lMoZ0uk3xzk) — Raw caption JSON not fetched
-- [ ] `FhzkHJ1Flfg` | - | - | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 2](https://www.youtube.com/watch?v=FhzkHJ1Flfg) — Raw caption JSON not fetched
-- [ ] `4lnqgn-CUl0` | - | - | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 4](https://www.youtube.com/watch?v=4lnqgn-CUl0) — Raw caption JSON not fetched
-- [ ] `elT9aZOqRV0` | - | - | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 3](https://www.youtube.com/watch?v=elT9aZOqRV0) — Raw caption JSON not fetched
-- [ ] `IPOl4pzI4ow` | - | - | ['Ramayana in Lanka' - May'16 with Desika Daya Yatra](https://www.youtube.com/watch?v=IPOl4pzI4ow) — Raw caption JSON not fetched
-- [ ] `zWBxO6VI-g0` | - | - | [Vedanta Desika 750 'Ramayanaththil Sharanagathy' Day 3 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=zWBxO6VI-g0) — Raw caption JSON not fetched
-- [ ] `8EJtj5G-HLM` | - | - | [Vedanta Desika 750 'Ramayanaththil Sharanagathy' Day 2 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=8EJtj5G-HLM) — Raw caption JSON not fetched
-- [ ] `QZfSAY2sIQs` | - | - | [Vedanta Desika 750 'Ramayanaththil Sharanagathy' Day 1 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=QZfSAY2sIQs) — Raw caption JSON not fetched
-- [ ] `kEH9N1z05e8` | - | - | [Upanyasam on 'Thirukkurungudi Vaibhavam' by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=kEH9N1z05e8) — Raw caption JSON not fetched
-- [ ] `OoKGs0mu-Rg` | - | - | [Harikatha on 'Thamarai Kannan' by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=OoKGs0mu-Rg) — Raw caption JSON not fetched
-- [ ] `UgzB6q03mCQ` | - | - | [Srimad Bhagavata Saptaham - Day 7 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=UgzB6q03mCQ) — Raw caption JSON not fetched
-- [ ] `saZVuauVfVA` | - | - | [Upanyasam on Purusha Suktam by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=saZVuauVfVA) — Raw caption JSON not fetched
-- [ ] `B1OKuUYp3T4` | - | - | [Srimad Bhagavata Saptaham - Day 5 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=B1OKuUYp3T4) — Raw caption JSON not fetched
-- [ ] `qOU1cXLENaE` | - | - | [Srimad Bhagavata Saptaham - Day 6 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=qOU1cXLENaE) — Raw caption JSON not fetched
-- [ ] `O7u310v5X5Q` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 009-011)](https://www.youtube.com/watch?v=O7u310v5X5Q) — Raw caption JSON not fetched
-- [ ] `Xtox0LKm1kQ` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 012-013)](https://www.youtube.com/watch?v=Xtox0LKm1kQ) — Raw caption JSON not fetched
-- [ ] `7NR9RTgMokc` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 014-015)](https://www.youtube.com/watch?v=7NR9RTgMokc) — Raw caption JSON not fetched
-- [ ] `ejDJ8uE3MuE` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 006-008)](https://www.youtube.com/watch?v=ejDJ8uE3MuE) — Raw caption JSON not fetched
-- [ ] `fnGuA777V-E` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 004-006)](https://www.youtube.com/watch?v=fnGuA777V-E) — Raw caption JSON not fetched
-- [ ] `gwjQAKlbu9U` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 002-003)](https://www.youtube.com/watch?v=gwjQAKlbu9U) — Raw caption JSON not fetched
-- [ ] `GGQAhjBUTeQ` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 000-001)](https://www.youtube.com/watch?v=GGQAhjBUTeQ) — Raw caption JSON not fetched
-- [ ] `oeg1MlGlUko` | - | - | [Vedanta Desika 750 'Muni Vahana Bhogam' (Amalanadipiran) by Sri.Dushyanth Sridhar - Day 3](https://www.youtube.com/watch?v=oeg1MlGlUko) — Raw caption JSON not fetched
-- [ ] `7BB6AOyIXqs` | - | - | [Vedanta Desika 750 'Muni Vahana Bhogam' (Amalanadipiran) by Sri.Dushyanth Sridhar - Day 4](https://www.youtube.com/watch?v=7BB6AOyIXqs) — Raw caption JSON not fetched
-- [ ] `o3wP-n_b8fk` | - | - | [Vedanta Desika 750 'Muni Vahana Bhogam' (Amalanadipiran) by Sri.Dushyanth Sridhar - Day 1](https://www.youtube.com/watch?v=o3wP-n_b8fk) — Raw caption JSON not fetched
-- [ ] `vmSADA5J-WM` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (5/25)](https://www.youtube.com/watch?v=vmSADA5J-WM) — Raw caption JSON not fetched
-- [ ] `FN6pbGhdDBk` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (2/25)](https://www.youtube.com/watch?v=FN6pbGhdDBk) — Raw caption JSON not fetched
-- [ ] `_XTFMmSrWoY` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (3/25)](https://www.youtube.com/watch?v=_XTFMmSrWoY) — Raw caption JSON not fetched
-- [ ] `UHaobmPItEg` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (4/25)](https://www.youtube.com/watch?v=UHaobmPItEg) — Raw caption JSON not fetched
-- [ ] `IBFLiGs6Ivs` | - | - | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (1/25)](https://www.youtube.com/watch?v=IBFLiGs6Ivs) — Raw caption JSON not fetched
-- [ ] `6JMo-ifymAA` | - | - | [Srimad Bhagavata Saptaham - Day 2 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=6JMo-ifymAA) — Raw caption JSON not fetched
-- [ ] `eCIqIAx5UNk` | - | - | [Srimad Bhagavata Saptaham - Day 4 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=eCIqIAx5UNk) — Raw caption JSON not fetched
-- [ ] `bcEU3OGtFEU` | - | - | [Upanyasam on 'Sriranga Vaibhavam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=bcEU3OGtFEU) — Raw caption JSON not fetched
-- [ ] `6kXmmuUm0ms` | - | - | [Srimad Bhagavata Saptaham - Day 3 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=6kXmmuUm0ms) — Raw caption JSON not fetched
-- [ ] `o7Ecqtx-csw` | - | - | [Srimad Bhagavata Saptaham - Day 1 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=o7Ecqtx-csw) — Raw caption JSON not fetched
-- [ ] `2Fh1MHmaRcs` | - | - | [Harikatha on 'Kshetra Tirupati' by Sri.Dushyanth Sridhar & Carnatica Brothers](https://www.youtube.com/watch?v=2Fh1MHmaRcs) — Raw caption JSON not fetched
-- [ ] `ztjBGvDjlHQ` | - | - | [Part 37 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 283-300)](https://www.youtube.com/watch?v=ztjBGvDjlHQ) — Raw caption JSON not fetched
-- [ ] `yRh8Houy61E` | - | - | [Harikatha on Tyagaraja Ramayanam by Sri Dushyanth Sridhar & Melbourne Brothers Part 3](https://www.youtube.com/watch?v=yRh8Houy61E) — Raw caption JSON not fetched
-- [ ] `G31uqnkIvPg` | - | - | [Harikatha on Tyagaraja Ramayanam by Sri Dushyanth Sridhar & Melbourne Brothers Part 2](https://www.youtube.com/watch?v=G31uqnkIvPg) — Raw caption JSON not fetched
-- [ ] `88EaIktKmaE` | - | - | [Harikatha on 'Gita Govindam-Ashtapadi' by Sri.Dushyanth Sridhar & Anahita-Apoorva R](https://www.youtube.com/watch?v=88EaIktKmaE) — Raw caption JSON not fetched
-- [ ] `ckVKuoD3eGg` | - | - | [Harikatha on Tyagaraja Ramayanam by Sri Dushyanth Sridhar & Melbourne Brothers Part 1](https://www.youtube.com/watch?v=ckVKuoD3eGg) — Raw caption JSON not fetched
-- [ ] `xbO7UdzvpS8` | - | - | [Harikatha on 'Kshetra Thirukachchi' by Sri.Dushyanth Sridhar & Carnatica Brothers](https://www.youtube.com/watch?v=xbO7UdzvpS8) — Raw caption JSON not fetched
-- [ ] `pHgLAp_0JyI` | - | - | [Part 35 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 247-262)](https://www.youtube.com/watch?v=pHgLAp_0JyI) — Raw caption JSON not fetched
-- [ ] `3JBy4bgsw9c` | - | - | [Harikatha on 'Kshetra Thiruvallikeni' by Sri.Dushyanth Sridhar & Carnatica Brothers](https://www.youtube.com/watch?v=3JBy4bgsw9c) — Raw caption JSON not fetched
 - [ ] `sVYzJce7L2Q` | - | - | [Harikatha on 'Kshetra Srirangam' by Sri.Dushyanth Sridhar & Carnatica Brothers](https://www.youtube.com/watch?v=sVYzJce7L2Q) — Raw caption JSON not fetched
-- [ ] `nHH6z-iXwo4` | - | - | [Part 30 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 175-187)](https://www.youtube.com/watch?v=nHH6z-iXwo4) — Raw caption JSON not fetched
-- [ ] `t9kK24VVCmg` | - | - | [Upanyasam on Sri Suktam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=t9kK24VVCmg) — Raw caption JSON not fetched
-- [ ] `B_YInXwQMaM` | - | - | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=B_YInXwQMaM) — Raw caption JSON not fetched
-- [ ] `LVnXhmt7z0c` | - | - | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 6](https://www.youtube.com/watch?v=LVnXhmt7z0c) — Raw caption JSON not fetched
-- [ ] `vR787FL30J0` | - | - | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 5](https://www.youtube.com/watch?v=vR787FL30J0) — Raw caption JSON not fetched
-- [ ] `JxMe4AxTZX8` | - | - | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 4](https://www.youtube.com/watch?v=JxMe4AxTZX8) — Raw caption JSON not fetched
-- [ ] `d7OfVmGVajE` | - | - | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 3](https://www.youtube.com/watch?v=d7OfVmGVajE) — Raw caption JSON not fetched
-- [ ] `TJDbSoVyeP0` | - | - | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 2](https://www.youtube.com/watch?v=TJDbSoVyeP0) — Raw caption JSON not fetched
-- [ ] `2X0PpLxYudw` | - | - | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 1](https://www.youtube.com/watch?v=2X0PpLxYudw) — Raw caption JSON not fetched
-- [ ] `a89ap9B9uxc` | - | - | [English Lecture on Sri Krishna Charitram by Sri.Dushyanth Sridhar - Day 4](https://www.youtube.com/watch?v=a89ap9B9uxc) — Raw caption JSON not fetched
-- [ ] `DcZDmgzJKVw` | - | - | [English Lecture on Sri Krishna Charitram by Sri.Dushyanth Sridhar - Day 3](https://www.youtube.com/watch?v=DcZDmgzJKVw) — Raw caption JSON not fetched
-- [ ] `o0U6di5XNFY` | - | - | [English Lecture on Sri Krishna Charitram by Sri.Dushyanth Sridhar - Day 2](https://www.youtube.com/watch?v=o0U6di5XNFY) — Raw caption JSON not fetched
-- [ ] `AVaz4RS8PpY` | - | - | [English Lecture on Sri Krishna Charitram by Sri.Dushyanth Sridhar - Day 1](https://www.youtube.com/watch?v=AVaz4RS8PpY) — Raw caption JSON not fetched
-- [ ] `8KrxURbR0Ig` | - | - | [Tamil Upanyasam on Nrisimha Avataram by Sri.Dushyanth Sridhar at Atlanta](https://www.youtube.com/watch?v=8KrxURbR0Ig) — Raw caption JSON not fetched
-- [ ] `yQPThM6FL40` | - | - | [Tamil Upanyasam on Vamana Vaibhavam by Sri.Dushyanth Sridhar at Atlanta](https://www.youtube.com/watch?v=yQPThM6FL40) — Raw caption JSON not fetched
-- [ ] `o5g_Fc_Ao_s` | - | - | [Tamil Upanyasam on Garuda Vaibhavam by Sri.Dushyanth Sridhar at Atlanta](https://www.youtube.com/watch?v=o5g_Fc_Ao_s) — Raw caption JSON not fetched
-- [ ] `bRTTA2EbD9U` | - | - | [English Lecture on 'Garuda Vaibhavam' (Importance of Garuda) by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=bRTTA2EbD9U) — Raw caption JSON not fetched
-- [ ] `HLZOrRAg_Fs` | - | - | [Vedanta Desika 750 Nyasa Dasakam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=HLZOrRAg_Fs) — Raw caption JSON not fetched
-- [ ] `Vz0acjgwcYU` | - | - | [English Lecture on 'Purandaradasa-Kanakadasa Charitram' by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=Vz0acjgwcYU) — Raw caption JSON not fetched
-- [ ] `YNpcz4SxMlc` | - | - | [English Lecture on 'Seeta-Draupadi' by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=YNpcz4SxMlc) — Raw caption JSON not fetched
-- [ ] `jnI2gGf1nhE` | - | - | [Vedanta Desika 750 'Paduka Sahasram' by Sri.Dushyanth Sridhar at Chicago](https://www.youtube.com/watch?v=jnI2gGf1nhE) — Raw caption JSON not fetched
-- [ ] `KVpOfeSq2sQ` | - | - | [Upanyasam on Sri Lakshmi Ashtotram (Names 095-108) by Dushyanth Sridhar](https://www.youtube.com/watch?v=KVpOfeSq2sQ) — Raw caption JSON not fetched
-- [ ] `jc4ZdNZjrwM` | - | - | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:90-108)](https://www.youtube.com/watch?v=jc4ZdNZjrwM) — Raw caption JSON not fetched
-- [ ] `jIXba9_snKU` | - | - | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:72-89)](https://www.youtube.com/watch?v=jIXba9_snKU) — Raw caption JSON not fetched
-- [ ] `4IKAmUI13FQ` | - | - | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:53-71)](https://www.youtube.com/watch?v=4IKAmUI13FQ) — Raw caption JSON not fetched
-- [ ] `B87MvQoC-Zk` | - | - | [Upanyasam on Sri Lakshmi Ashtotram (Names 081-094) by Dushyanth Sridhar](https://www.youtube.com/watch?v=B87MvQoC-Zk) — Raw caption JSON not fetched
-- [ ] `xS9jHvC-mWM` | - | - | [Upanyasam on Sri Lakshmi Ashtotram (Names 066-080) by Dushyanth Sridhar](https://www.youtube.com/watch?v=xS9jHvC-mWM) — Raw caption JSON not fetched
-- [ ] `cq4nDd10VY8` | - | - | [Upanyasam on Sri Lakshmi Ashtotram (Names 050-065) by Dushyanth Sridhar](https://www.youtube.com/watch?v=cq4nDd10VY8) — Raw caption JSON not fetched
-- [ ] `fPHGeV4ABWg` | - | - | [English Lecture on Ramayana - Day 6 by Sri.Dushyanth Sridhar (Rama Pattabhishekam)](https://www.youtube.com/watch?v=fPHGeV4ABWg) — Raw caption JSON not fetched
-- [ ] `P_9iI7drgJM` | - | - | [English Lecture on Ramayana - Day 5 by Sri.Dushyanth Sridhar (Sundara Kandam)](https://www.youtube.com/watch?v=P_9iI7drgJM) — Raw caption JSON not fetched
-- [ ] `BKhRMlJsv4Q` | - | - | [English Lecture on 'Annamacharya - Ramadasu - Kshetragna' by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=BKhRMlJsv4Q) — Raw caption JSON not fetched
-- [ ] `qL9jTY2_2zU` | - | - | [English Lecture on Ramayana - Day 4 by Sri.Dushyanth Sridhar (Sugreeva Pattabhishekam)](https://www.youtube.com/watch?v=qL9jTY2_2zU) — Raw caption JSON not fetched
-- [ ] `BLHbqQ7VuGk` | - | - | [English Lecture on Ramayana - Day 3 by Sri.Dushyanth Sridhar (Jatayu-Sabari Moksham)](https://www.youtube.com/watch?v=BLHbqQ7VuGk) — Raw caption JSON not fetched
-- [ ] `waASz06eMfc` | - | - | [English Lecture on Ramayana - Day 2 by Sri.Dushyanth Sridhar (Paduka Pattabhishekam)](https://www.youtube.com/watch?v=waASz06eMfc) — Raw caption JSON not fetched
-- [ ] `r7tQWbW6ZWY` | - | - | [English Lecture on Ramayana - Day 1 by Sri.Dushyanth Sridhar (Seeta Kalyanam)](https://www.youtube.com/watch?v=r7tQWbW6ZWY) — Raw caption JSON not fetched
-- [ ] `v3iJKgFtTk0` | - | - | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:36-52)](https://www.youtube.com/watch?v=v3iJKgFtTk0) — Raw caption JSON not fetched
-- [ ] `u0DJrgOhxK4` | - | - | [Upanyasam on Sri Lakshmi Ashtotram (Names 033-049) by Dushyanth Sridhar](https://www.youtube.com/watch?v=u0DJrgOhxK4) — Raw caption JSON not fetched
-- [ ] `725AE1l-1xY` | - | - | [English Lecture on "Sharanagathy in Ramayana" by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=725AE1l-1xY) — Raw caption JSON not fetched
-- [ ] `QKMoIlLcIs0` | - | - | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:18-35)](https://www.youtube.com/watch?v=QKMoIlLcIs0) — Raw caption JSON not fetched
-- [ ] `pVQjYvTZb4o` | - | - | ['Srinivasam Prapadye' - By Dr.Asha Krishnakumar and Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=pVQjYvTZb4o) — Raw caption JSON not fetched
-- [ ] `s0KjOLhZ4WU` | - | - | [Upanyasam on '108 Divya Desa Vaibhavam' by Sri.Dushyanth Sridhar (No:1-17)](https://www.youtube.com/watch?v=s0KjOLhZ4WU) — Raw caption JSON not fetched
-- [ ] `ehh8mIgXfD4` | - | - | [Upanyasam on Sri Lakshmi Ashtotram (Names 016-032) by Dushyanth Sridhar](https://www.youtube.com/watch?v=ehh8mIgXfD4) — Raw caption JSON not fetched
-- [ ] `1VYUGrUaMak` | - | - | [Upanyasam on Sri Lakshmi Ashtotram (Names 001-015) by Dushyanth Sridhar](https://www.youtube.com/watch?v=1VYUGrUaMak) — Raw caption JSON not fetched
-- [ ] `FWkUgfuSC7w` | - | - | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 1 Part 2](https://www.youtube.com/watch?v=FWkUgfuSC7w) — Raw caption JSON not fetched
-- [ ] `HCa0M7J0-5s` | - | - | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 1 Part 1](https://www.youtube.com/watch?v=HCa0M7J0-5s) — Raw caption JSON not fetched
-- [ ] `XI4kZhhQDws` | - | - | [Vedanta Desika 750 Sri Lanka Tour Hamsa Sandesham Part 5 by Dushyanth Sridhar](https://www.youtube.com/watch?v=XI4kZhhQDws) — Raw caption JSON not fetched
-- [ ] `J4N6acA772M` | - | - | [Vedanta Desika 750 Sri Lanka Tour Hamsa Sandesham Part 4 by Dushyanth Sridhar](https://www.youtube.com/watch?v=J4N6acA772M) — Raw caption JSON not fetched
-- [ ] `nUSPY0ew0pk` | - | - | [Vedanta Desika 750 Sri Lanka Tour Hamsa Sandesham Part 3 by Dushyanth Sridhar](https://www.youtube.com/watch?v=nUSPY0ew0pk) — Raw caption JSON not fetched
-- [ ] `svSDcfA_EoI` | - | - | [Vedanta Desika 750 Sri Lanka Tour  Hamsa Sandesham Part 2 by Dushyanth Sridhar](https://www.youtube.com/watch?v=svSDcfA_EoI) — Raw caption JSON not fetched
-- [ ] `Q_UDLYWNfkU` | - | - | [Vedanta Desika 750 Sri Lanka Tour  Hamsa Sandesham Part 1 by Dushyanth Sridhar](https://www.youtube.com/watch?v=Q_UDLYWNfkU) — Raw caption JSON not fetched
-- [ ] `GfkjIb7PiU4` | - | - | [Trailer of 'Srinivasam Prapadye' - July 23rd @ Music Academy. Buy your tickets soon!](https://www.youtube.com/watch?v=GfkjIb7PiU4) — Raw caption JSON not fetched
-- [ ] `R47qLYNJScU` | - | - | [Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Part 47 - Names 403,408-411,419,503,507,511,512](https://www.youtube.com/watch?v=R47qLYNJScU) — Raw caption JSON not fetched
-- [ ] `KRbHUezvMtQ` | - | - | [Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Part 44 - Names 394,397-399,405](https://www.youtube.com/watch?v=KRbHUezvMtQ) — Raw caption JSON not fetched
-- [ ] `Yxy-ge5HES0` | - | - | [Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Part 43 - Names 390-393,395](https://www.youtube.com/watch?v=Yxy-ge5HES0) — Raw caption JSON not fetched
-- [ ] `ylx1Pv02E3I` | - | - | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 6](https://www.youtube.com/watch?v=ylx1Pv02E3I) — Raw caption JSON not fetched
-- [ ] `JFPom3Rg7y4` | - | - | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 5](https://www.youtube.com/watch?v=JFPom3Rg7y4) — Raw caption JSON not fetched
-- [ ] `XKwq-Jv4kPc` | - | - | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 4](https://www.youtube.com/watch?v=XKwq-Jv4kPc) — Raw caption JSON not fetched
-- [ ] `ax6kCw-C15I` | - | - | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 3](https://www.youtube.com/watch?v=ax6kCw-C15I) — Raw caption JSON not fetched
-- [ ] `p0jQ9_qQjOk` | - | - | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 2](https://www.youtube.com/watch?v=p0jQ9_qQjOk) — Raw caption JSON not fetched
-- [ ] `536qVq28BpY` | - | - | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 1](https://www.youtube.com/watch?v=536qVq28BpY) — Raw caption JSON not fetched
-- [ ] `nHfAf4PQvQI` | - | - | [Upanyasam on 'Ramayana Thani Shlokii' (by Periavachchan Pillai) by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=nHfAf4PQvQI) — Raw caption JSON not fetched
-- [ ] `YlKwyeU7IMg` | - | - | [Part 55 - Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Names 647-660](https://www.youtube.com/watch?v=YlKwyeU7IMg) — Raw caption JSON not fetched
-- [ ] `LVHRAOMxIEE` | - | - | [Vishnu Sahasranamam_DS_P65_734-738,741,744,746,751,753-755,758,765-768,771,773-781,783-786](https://www.youtube.com/watch?v=LVHRAOMxIEE) — Raw caption JSON not fetched
-- [ ] `liWx9QOHei4` | - | - | [Vishnu Sahasranamam_DS_P64_734-738,741,744,746,751,753-755,758,765-768,771,773-781,783-786](https://www.youtube.com/watch?v=liWx9QOHei4) — Raw caption JSON not fetched
-- [ ] `a7_Wp1eYAx8` | - | - | [Vishnu Sahasranamam Dushyanth Sridhar_P61_706,707,709,711,713,716,721,723-733,983-1000](https://www.youtube.com/watch?v=a7_Wp1eYAx8) — Raw caption JSON not fetched
-- [ ] `2u_Z_Ny5sL0` | - | - | [Vishnu Sahasranamam Dushyanth Sridhar_P60_706,707,709,711,713,716,721,723-733,983-1000](https://www.youtube.com/watch?v=2u_Z_Ny5sL0) — Raw caption JSON not fetched
-- [ ] `WkrbDBdQK6k` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 26 - Names 141-146](https://www.youtube.com/watch?v=WkrbDBdQK6k) — Raw caption JSON not fetched
-- [ ] `CCYCPNHBijE` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 25 - Names 134-140](https://www.youtube.com/watch?v=CCYCPNHBijE) — Raw caption JSON not fetched
-- [ ] `BXT5LKVW0ts` | - | - | [Part 53 - Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Names 607-629](https://www.youtube.com/watch?v=BXT5LKVW0ts) — Raw caption JSON not fetched
-- [ ] `g9woQdywoKc` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 24 - Names 123-133](https://www.youtube.com/watch?v=g9woQdywoKc) — Raw caption JSON not fetched
-- [ ] `fj6hFivHm_k` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 23 - Names 116-122](https://www.youtube.com/watch?v=fj6hFivHm_k) — Raw caption JSON not fetched
-- [ ] `ufqYqF3IJ3Q` | - | - | [Nava Dwarka-Pushkar Yatra - Mar'16 with Desika Daya Yatra](https://www.youtube.com/watch?v=ufqYqF3IJ3Q) — Raw caption JSON not fetched
-- [ ] `dVUGY1mr0vQ` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 22 - Names 111-115](https://www.youtube.com/watch?v=dVUGY1mr0vQ) — Raw caption JSON not fetched
-- [ ] `fPFJpwpjw2A` | - | - | [A.P & Telangana Yatra - Jan'16 with Desika Daya Yatra](https://www.youtube.com/watch?v=fPFJpwpjw2A) — Raw caption JSON not fetched
-- [ ] `vp6uKy2Dn1E` | - | - | [Part 59 - Upanyasam Vishnu Sahasranamam Dushyant P46:697,705,712,714,719,720,745,747,749,759,760,772](https://www.youtube.com/watch?v=vp6uKy2Dn1E) — Raw caption JSON not fetched
-- [ ] `NUI7jdIPl4k` | - | - | [Upanyasam Vishnu Sahasranamam Dushyanth Sridhar P63:710,715,717,718,750,756,757,762,763,764,770](https://www.youtube.com/watch?v=NUI7jdIPl4k) — Raw caption JSON not fetched
-- [ ] `iRKsVoBDkYk` | - | - | [Harikatha on Meera Charitram by Dushyanth Sridhar and Anahita-Apoorva Ravindran](https://www.youtube.com/watch?v=iRKsVoBDkYk) — Raw caption JSON not fetched
-- [ ] `atFMGPoTpto` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 20 - Names 091-100](https://www.youtube.com/watch?v=atFMGPoTpto) — Raw caption JSON not fetched
-- [ ] `nlXB3OAUX4g` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 18 - Names 087](https://www.youtube.com/watch?v=nlXB3OAUX4g) — Raw caption JSON not fetched
-- [ ] `lhZisiMEZug` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 19 - Names 086 & 088-090](https://www.youtube.com/watch?v=lhZisiMEZug) — Raw caption JSON not fetched
 - [ ] `nVzKT67rJAY` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 17 - Names 080 & 082-085](https://www.youtube.com/watch?v=nVzKT67rJAY) — Raw caption JSON not fetched
 - [ ] `XECLfFxOyLE` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 16 - Names 081](https://www.youtube.com/watch?v=XECLfFxOyLE) — Raw caption JSON not fetched
 - [ ] `Me5-uxo9vq4` | - | - | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 15 - Names 071-079](https://www.youtube.com/watch?v=Me5-uxo9vq4) — Raw caption JSON not fetched
@@ -1674,7 +1453,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `gCLxYfnSNAY` | - | 10:40 | [Thiruppavai | Pasuram 04 | Aazhi Mazhaikanna | Tamizh | Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=gCLxYfnSNAY) — en: only 17 real words
 - [ ] `tCDjLrpZcA8` | - | 1:49:31 | [Katha-Nritya-Kutcheri on 'nAda-sudhA' by Dushyanth with Archana-Aarati-Anahita-Apoorva-Shrutipriya](https://www.youtube.com/watch?v=tCDjLrpZcA8) — en: only 6 real words
 
-## Transcripts disabled on YouTube (88)
+## Transcripts disabled on YouTube (245)
 
 - [ ] `KBXD8qijYD8` | - | 10:07 | [#HanumanChalisa recited by 800+ astikas in #Nanganallur! Goosebumps guaranteed! Bhakti ONLY](https://www.youtube.com/watch?v=KBXD8qijYD8) — TranscriptsDisabled
 - [ ] `piI1UxBFvpY` | - | 12:38 | [शरणागति ऎन्द वयदिल् सॆय्य वेण्डुम्? | Sharanagati | Surrender | Dushyanth Sridhar](https://www.youtube.com/watch?v=piI1UxBFvpY) — TranscriptsDisabled
@@ -1764,4 +1543,161 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `kAlQYZhyvLE` | - | 2:06:05 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 076)](https://www.youtube.com/watch?v=kAlQYZhyvLE) — TranscriptsDisabled
 - [ ] `TbdbKCgciaE` | - | 2:08:55 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 074-075)](https://www.youtube.com/watch?v=TbdbKCgciaE) — TranscriptsDisabled
 - [ ] `t3kJlrpNuFs` | - | 2:07:16 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 072-073)](https://www.youtube.com/watch?v=t3kJlrpNuFs) — TranscriptsDisabled
+- [ ] `ccb3cBUdnsU` | - | 2:11:03 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 070-071)](https://www.youtube.com/watch?v=ccb3cBUdnsU) — TranscriptsDisabled
+- [ ] `HvKshuXrl5E` | - | 1:37:56 | [#Krishna Charama Shlokam #Tamil Upanyasam #Dushyanth Sridhar](https://www.youtube.com/watch?v=HvKshuXrl5E) — TranscriptsDisabled
+- [ ] `zPq-omL1CoQ` | - | 1:35:56 | [#Rama Charama Shlokam #Tamil Upanyasam #Dushyanth Sridhar](https://www.youtube.com/watch?v=zPq-omL1CoQ) — TranscriptsDisabled
+- [ ] `g088gcGIBYo` | - | 1:22:56 | [#Varaha Charama Shlokam #Tamil Upanyasam #Dushyanth Sridhar](https://www.youtube.com/watch?v=g088gcGIBYo) — TranscriptsDisabled
+- [ ] `x6q9lNbD5Hw` | - | 19:17 | [Act 10 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=x6q9lNbD5Hw) — TranscriptsDisabled
+- [ ] `EktXXnC556U` | - | 32:31 | [Act 07 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=EktXXnC556U) — TranscriptsDisabled
+- [ ] `iv0pVYUlnrc` | - | 10:52 | [Act 09 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=iv0pVYUlnrc) — TranscriptsDisabled
+- [ ] `kKjkME0xfRU` | - | 45:19 | [Act 06 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=kKjkME0xfRU) — TranscriptsDisabled
+- [ ] `SGPb3NTw69g` | - | 2:19:35 | [Day 1 - Upanyasam on 'Kamba Ramayanam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=SGPb3NTw69g) — TranscriptsDisabled
+- [ ] `WF0NUqVmlQw` | - | 1:53:54 | [#Upanyasam  #Sri Mahabharatam #Virata Parva #Sri Dushyanth Sridhar #Part (21/25)](https://www.youtube.com/watch?v=WF0NUqVmlQw) — TranscriptsDisabled
+- [ ] `WPSvFgP-Bd4` | - | 1:54:10 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 019)](https://www.youtube.com/watch?v=WPSvFgP-Bd4) — TranscriptsDisabled
+- [ ] `Aw6vQK1wQX4` | - | 1:41:36 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 017)](https://www.youtube.com/watch?v=Aw6vQK1wQX4) — TranscriptsDisabled
+- [ ] `ExYbWtpciIM` | - | 1:38:14 | [Act 01 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ExYbWtpciIM) — TranscriptsDisabled
+- [ ] `IOQ-K1hfl_U` | - | 22:06 | [Act 05 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=IOQ-K1hfl_U) — TranscriptsDisabled
+- [ ] `CPhRWGrvK5w` | - | 11:13 | [Act 04 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=CPhRWGrvK5w) — TranscriptsDisabled
+- [ ] `5SRu1mOc6NM` | - | 17:34 | [Act 03 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=5SRu1mOc6NM) — TranscriptsDisabled
+- [ ] `rTFdzTIy79M` | - | 39:08 | [Act 02 - Sankalpa Suryodayam of Vedanta Desika by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=rTFdzTIy79M) — TranscriptsDisabled
+- [ ] `-SS6XUWi64I` | - | 2:12 | ['Sri Stuti' verses by Vedanta Desika](https://www.youtube.com/watch?v=-SS6XUWi64I) — TranscriptsDisabled
+- [ ] `FTtxOi2YvIc` | - | 2:41 | [Garuda Dandakam - Vedanta Desika's Composition](https://www.youtube.com/watch?v=FTtxOi2YvIc) — TranscriptsDisabled
+- [ ] `bHywJ5ejJbY` | - | 28:48 | [#18 - Why did Rama send a 'pregnant' Sita on exile? Isn't this cowardice? - by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=bHywJ5ejJbY) — TranscriptsDisabled
+- [ ] `0I763mYXA-c` | - | 15:39 | [#16 - Why was Sita asked to undergo Agni-pariksha (the test of fire) - by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=0I763mYXA-c) — TranscriptsDisabled
+- [ ] `PAXdGMed2AU` | - | 2:05:14 | [Harikatha on 'Mahaperiyava Vaibhavam' by Sri Dushyanth with Anahita-Apoorva](https://www.youtube.com/watch?v=PAXdGMed2AU) — TranscriptsDisabled
+- [ ] `HIQeE95Um2I` | - | 1:43:48 | [English Lecture on 'Sixth Sense in Humans' by Sri Dushyanth Sridhar @ SASTRA](https://www.youtube.com/watch?v=HIQeE95Um2I) — TranscriptsDisabled
+- [ ] `Dyl1wpUtCrw` | - | 1:59:06 | [English Lecture on 'Bhakti 4.0' by Sri Dushyanth Sridhar @ SASTRA](https://www.youtube.com/watch?v=Dyl1wpUtCrw) — TranscriptsDisabled
+- [ ] `mGlQUraqa4A` | - | 46:22 | [P3 Harikatha on 'Kalyana Vaibhogame' (Andal) by Dushyanth + Anahita-Apoorva-Archana-Aarti](https://www.youtube.com/watch?v=mGlQUraqa4A) — TranscriptsDisabled
+- [ ] `qjcaJsKD_r4` | - | 42:17 | [P2 Harikatha on 'Kalyana Vaibhogame' (Rukmini) by Dushyanth + Anahita-Apoorva-Archana-Aarti](https://www.youtube.com/watch?v=qjcaJsKD_r4) — TranscriptsDisabled
+- [ ] `HtW1LvTY4D4` | - | 1:07:31 | [P1 Harikatha on 'Kalyana Vaibhogame' (Sita) by Dushyanth + Anahita-Apoorva-Archana-Aarti](https://www.youtube.com/watch?v=HtW1LvTY4D4) — TranscriptsDisabled
+- [ ] `vW9Zyoh4nq8` | - | 2:01:36 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 069)](https://www.youtube.com/watch?v=vW9Zyoh4nq8) — TranscriptsDisabled
+- [ ] `-AirBqTU5bA` | - | 2:00:15 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 066-067)](https://www.youtube.com/watch?v=-AirBqTU5bA) — TranscriptsDisabled
+- [ ] `a1L6ZVn3q5c` | - | 1:36:34 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 065)](https://www.youtube.com/watch?v=a1L6ZVn3q5c) — TranscriptsDisabled
+- [ ] `FVRtyGzkyUI` | - | 48:33 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 068)](https://www.youtube.com/watch?v=FVRtyGzkyUI) — TranscriptsDisabled
+- [ ] `ag1G03nbzds` | - | 1:15:18 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 063-064)](https://www.youtube.com/watch?v=ag1G03nbzds) — TranscriptsDisabled
+- [ ] `JomNnNUwml4` | - | 1:54:05 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 062)](https://www.youtube.com/watch?v=JomNnNUwml4) — TranscriptsDisabled
+- [ ] `KmqdGZcda74` | - | 2:20:32 | [P 14/14: Azhwargal Caritram: Vedanta Desika: Harikatha by Sri Dushyanth Sridhar with Archana-Aarati](https://www.youtube.com/watch?v=KmqdGZcda74) — TranscriptsDisabled
+- [ ] `PhDXueExpeg` | - | 2:49:17 | [Part 5 - English Lecture - Srimad Ramayanam - Ayodhya Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=PhDXueExpeg) — TranscriptsDisabled
+- [ ] `WCv32wgxyz0` | - | 21:23 | ['Vedanta Desika 750' by 'Desika Daya' Trust - An overview](https://www.youtube.com/watch?v=WCv32wgxyz0) — TranscriptsDisabled
+- [ ] `9AEuxy0TDXQ` | - | 1:35:48 | [#VedantaDesika750 - English Lecture on 'Part 3 - Hamsa Sandesham' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=9AEuxy0TDXQ) — TranscriptsDisabled
+- [ ] `Md1fHpIgsR4` | - | 1:57:49 | [#VedantaDesika750 - English Lecture on 'Part 2 - Hamsa Sandesham' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Md1fHpIgsR4) — TranscriptsDisabled
+- [ ] `rj6YGk19ymU` | - | 1:55:45 | [#VedantaDesika750 - English Lecture on 'Part 1 - Hamsa Sandesham' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=rj6YGk19ymU) — TranscriptsDisabled
+- [ ] `Yjrl2NCxw_s` | - | 2:15:16 | [#VedantaDesika750 - English Lecture on 'Sri Paduka Sahasram' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Yjrl2NCxw_s) — TranscriptsDisabled
+- [ ] `XXfkLqxYrqI` | - | 2:13:06 | [#VedantaDesika750 - English Lecture on 'Yadavabhyudayam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=XXfkLqxYrqI) — TranscriptsDisabled
+- [ ] `Gise8b84Kno` | - | 2:39 | ['Vedanta Desika:' Movie Music Trailer - By Muktha Films](https://www.youtube.com/watch?v=Gise8b84Kno) — TranscriptsDisabled
+- [ ] `74lZiXRKOQk` | - | 2:43:03 | [#VedantaDesika750 - 'Panchavarai Kaataar Vandaar' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=74lZiXRKOQk) — TranscriptsDisabled
+- [ ] `jYzv8XJoRKs` | - | 2:14:17 | [#VedantaDesika750 - 'Uhandu Arulina Nilangal' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=jYzv8XJoRKs) — TranscriptsDisabled
+- [ ] `xY12F_R1hxE` | - | 2:25:00 | [#VedantaDesika750 - 'Tirumagalum Tiruvarulum' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=xY12F_R1hxE) — TranscriptsDisabled
+- [ ] `BlXV-XV07GA` | - | 2:36:09 | [#VedantaDesika750 - 'Nalayiramum Adiyongal Vaazhve' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=BlXV-XV07GA) — TranscriptsDisabled
+- [ ] `eZ8a_F3vag4` | - | 2:11:11 | [#VedantaDesika750 - 'Tolada Tani Veeran' (Raman) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=eZ8a_F3vag4) — TranscriptsDisabled
+- [ ] `sGmAQBGEEj0` | - | 2:20:33 | [Tamil Upanyasam on 'Sri Ramanin Paduka Prabhavam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=sGmAQBGEEj0) — TranscriptsDisabled
+- [ ] `zk_UUJ_-NqE` | - | 2:28 | [Book release function of 'Vedanta Desika - the peerless poet-preceptor' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=zk_UUJ_-NqE) — TranscriptsDisabled
+- [ ] `LsSD-I3L4vA` | - | 2:22:45 | [English Lecture on 'Yaksha Prashnam' - Part 2 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=LsSD-I3L4vA) — TranscriptsDisabled
+- [ ] `tJL04tecgH4` | - | 2:22:30 | [English Lecture on 'Nrisimha' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tJL04tecgH4) — TranscriptsDisabled
+- [ ] `0sTH7uCfGdk` | - | 1:47:59 | [English Lecture on 'Yaksha Prashnam' - Part 1 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=0sTH7uCfGdk) — TranscriptsDisabled
+- [ ] `P_dyZL43sNM` | - | 2:54:49 | [English Lecture on 'Hanuman' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=P_dyZL43sNM) — TranscriptsDisabled
+- [ ] `yLfbOij7r78` | - | 2:08:52 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 043-044)](https://www.youtube.com/watch?v=yLfbOij7r78) — TranscriptsDisabled
+- [ ] `VqSgCIR6yrI` | - | 2:08:55 | [English Lecture on 'Chitra Kavyam' (by Sri Vedanta Desika) - Dushyanth Sridhar & Sunil Gargyan](https://www.youtube.com/watch?v=VqSgCIR6yrI) — TranscriptsDisabled
+- [ ] `nE_VMl5_keo` | - | 2:46:55 | [Srimad Bhagavatam - Day 8 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=nE_VMl5_keo) — TranscriptsDisabled
+- [ ] `IITfKtz94y0` | - | 2:35:09 | [Srimad Bhagavatam - Day 7 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=IITfKtz94y0) — TranscriptsDisabled
+- [ ] `tdgsqew4jDM` | - | 2:50:22 | [Srimad Bhagavatam - Day 6 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tdgsqew4jDM) — TranscriptsDisabled
+- [ ] `9vRlC2WO6S0` | - | 2:41:48 | [Srimad Bhagavatam - Day 5 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=9vRlC2WO6S0) — TranscriptsDisabled
+- [ ] `tI7pSNMaI58` | - | 2:29:02 | [Srimad Bhagavatam - Day 4 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tI7pSNMaI58) — TranscriptsDisabled
+- [ ] `Ohd9jIvG7d0` | - | 2:37:52 | [Srimad Bhagavatam - Day 3 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Ohd9jIvG7d0) — TranscriptsDisabled
+- [ ] `AF28pqX95Xk` | - | 2:21:21 | [Srimad Bhagavatam - Day 2 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=AF28pqX95Xk) — TranscriptsDisabled
+- [ ] `bsV0OenJUtk` | - | 7:57 | ['Bali-Cambodia' - May'18 with Desika Daya Yatra](https://www.youtube.com/watch?v=bsV0OenJUtk) — TranscriptsDisabled
+- [ ] `NvKETNXqRqM` | - | 1:00:24 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 050)](https://www.youtube.com/watch?v=NvKETNXqRqM) — TranscriptsDisabled
+- [ ] `X0abQUZrfa0` | - | 1:01:02 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 049)](https://www.youtube.com/watch?v=X0abQUZrfa0) — TranscriptsDisabled
+- [ ] `sXgJOEjNW8g` | - | 5:55 | ['Ramayana in Lanka' - Apr'18 with Desika Daya Yatra](https://www.youtube.com/watch?v=sXgJOEjNW8g) — TranscriptsDisabled
+- [ ] `910zxZJCzxs` | - | 10:09 | ['Ramayana in Lanka' - Mar'18 with Desika Daya Yatra](https://www.youtube.com/watch?v=910zxZJCzxs) — TranscriptsDisabled
+- [ ] `8cVOWHA2mi8` | - | 52:23 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 048)](https://www.youtube.com/watch?v=8cVOWHA2mi8) — TranscriptsDisabled
+- [ ] `bh0B7HQKt4k` | - | 57:46 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 047)](https://www.youtube.com/watch?v=bh0B7HQKt4k) — TranscriptsDisabled
+- [ ] `5WKvXaw0nYE` | - | 1:19:03 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 046)](https://www.youtube.com/watch?v=5WKvXaw0nYE) — TranscriptsDisabled
+- [ ] `LNzSs9jNKg0` | - | 1:12:20 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 045)](https://www.youtube.com/watch?v=LNzSs9jNKg0) — TranscriptsDisabled
+- [ ] `ZqEIyVcKUEs` | - | 2:13:12 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 041-042](https://www.youtube.com/watch?v=ZqEIyVcKUEs) — TranscriptsDisabled
+- [ ] `x5oKrcICS44` | - | 2:33:35 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 039-040)](https://www.youtube.com/watch?v=x5oKrcICS44) — TranscriptsDisabled
+- [ ] `L2EHzrhkVgI` | - | 2:16:06 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 038)](https://www.youtube.com/watch?v=L2EHzrhkVgI) — TranscriptsDisabled
+- [ ] `aM0mHHfaJ8c` | - | 2:10:28 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 037)](https://www.youtube.com/watch?v=aM0mHHfaJ8c) — TranscriptsDisabled
+- [ ] `XEB0SGtHiE0` | - | 1:37:35 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 036)](https://www.youtube.com/watch?v=XEB0SGtHiE0) — TranscriptsDisabled
+- [ ] `2Ru-4WsdfLQ` | - | 1:39:06 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 035)](https://www.youtube.com/watch?v=2Ru-4WsdfLQ) — TranscriptsDisabled
+- [ ] `IsLri7TjEng` | - | 2:01:34 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 034)](https://www.youtube.com/watch?v=IsLri7TjEng) — TranscriptsDisabled
+- [ ] `8xljV7UbyvY` | - | 1:42:10 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 032)](https://www.youtube.com/watch?v=8xljV7UbyvY) — TranscriptsDisabled
+- [ ] `ZqpzO6iSAc4` | - | 1:12:08 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 033)](https://www.youtube.com/watch?v=ZqpzO6iSAc4) — TranscriptsDisabled
+- [ ] `peC17bTqJpU` | - | 1:23:51 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 031)](https://www.youtube.com/watch?v=peC17bTqJpU) — TranscriptsDisabled
+- [ ] `GJ3qNZLNAWw` | - | 1:02:52 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 030)](https://www.youtube.com/watch?v=GJ3qNZLNAWw) — TranscriptsDisabled
+- [ ] `ovujVNL-8rM` | - | 1:56:41 | [Srimad Bhagavatam - Day 1 - English Discourse by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ovujVNL-8rM) — TranscriptsDisabled
+- [ ] `wcjzeEluNDk` | - | 2:55:29 | [Part 2 - English Lecture - Srimad Ramayanam - Bala Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=wcjzeEluNDk) — TranscriptsDisabled
+- [ ] `c2Gl0BHiHcY` | - | 3:02:40 | [Part 3 - English Lecture - Srimad Ramayanam - Bala Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=c2Gl0BHiHcY) — TranscriptsDisabled
+- [ ] `tQsmWvoTbsM` | - | 2:43:26 | [Part 1 - English Lecture - Srimad Ramayanam - Bala Kandam - Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=tQsmWvoTbsM) — TranscriptsDisabled
+- [ ] `64QV2GrqO-Q` | - | 2:06:20 | [Upanyasam on Thiruppavai (Pasuram 30 & Sattrumurai) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=64QV2GrqO-Q) — TranscriptsDisabled
+- [ ] `FLIHWA0Xet0` | - | 1:25:20 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 029)](https://www.youtube.com/watch?v=FLIHWA0Xet0) — TranscriptsDisabled
+- [ ] `t2btGwsnnkg` | - | 1:34:48 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 028)](https://www.youtube.com/watch?v=t2btGwsnnkg) — TranscriptsDisabled
+- [ ] `Be7Q65q2daM` | - | 1:31:45 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 027)](https://www.youtube.com/watch?v=Be7Q65q2daM) — TranscriptsDisabled
+- [ ] `Ncn18aBFeqo` | - | 1:25:57 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 026)](https://www.youtube.com/watch?v=Ncn18aBFeqo) — TranscriptsDisabled
+- [ ] `t6yHbNZkYNM` | - | 1:36:25 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 025)](https://www.youtube.com/watch?v=t6yHbNZkYNM) — TranscriptsDisabled
+- [ ] `q3tTeyCzdos` | - | 1:26:57 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 024)](https://www.youtube.com/watch?v=q3tTeyCzdos) — TranscriptsDisabled
+- [ ] `T-GwISnnAZg` | - | 1:29:28 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 023)](https://www.youtube.com/watch?v=T-GwISnnAZg) — TranscriptsDisabled
+- [ ] `CtMGaj1ROpY` | - | 1:37:42 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 020)](https://www.youtube.com/watch?v=CtMGaj1ROpY) — TranscriptsDisabled
+- [ ] `tjAS3gFL8To` | - | 58:38 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 021-022)](https://www.youtube.com/watch?v=tjAS3gFL8To) — TranscriptsDisabled
+- [ ] `Sw5xktLIgs0` | - | 1:39:13 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 016)](https://www.youtube.com/watch?v=Sw5xktLIgs0) — TranscriptsDisabled
+- [ ] `aYY2jxEO6Ho` | - | 1:08:20 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 018)](https://www.youtube.com/watch?v=aYY2jxEO6Ho) — TranscriptsDisabled
+- [ ] `jJy-V7ArLTY` | - | 1:22:22 | [Upanyasam on Thiruppavai (Pasuram 27,28 & 29) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=jJy-V7ArLTY) — TranscriptsDisabled
+- [ ] `LUvlSCoXoL4` | - | 55:21 | [Upanyasam on Thiruppavai (Pasuram 24,25 & 26) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=LUvlSCoXoL4) — TranscriptsDisabled
+- [ ] `DKTWGEla4PU` | - | 1:25:44 | [Upanyasam on Thiruppavai (Pasuram 21,22 & 23) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=DKTWGEla4PU) — TranscriptsDisabled
+- [ ] `gO0etk17JSs` | - | 1:52:30 | [Upanyasam on Thiruppavai (Pasuram 18,19 & 20) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=gO0etk17JSs) — TranscriptsDisabled
+- [ ] `mLcqg_EAoAg` | - | 1:42:48 | [Upanyasam on Thiruppavai (Pasuram 15,16 & 17) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=mLcqg_EAoAg) — TranscriptsDisabled
+- [ ] `nU2RPk-ESVM` | - | 1:44:16 | [Upanyasam on Thiruppavai (Pasuram 12,13 & 14) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=nU2RPk-ESVM) — TranscriptsDisabled
+- [ ] `2_l8Aan4DdA` | - | 1:20:17 | [Upanyasam on Thiruppavai (Pasuram 4 & 5) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=2_l8Aan4DdA) — TranscriptsDisabled
+- [ ] `Q0zK385R2uE` | - | 1:48:05 | [Upanyasam on Thiruppavai (Pasuram 9,10 & 11) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=Q0zK385R2uE) — TranscriptsDisabled
+- [ ] `CDOhJNRBl_8` | - | 1:16:08 | [Upanyasam on Thiruppavai (Pasuram 6,7 & 8) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=CDOhJNRBl_8) — TranscriptsDisabled
+- [ ] `e2qiJTP4dWY` | - | 1:27:39 | [Upanyasam on Thiruppavai (Avatarikkai & Pasuram 1) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=e2qiJTP4dWY) — TranscriptsDisabled
+- [ ] `zF31PSnj7X0` | - | 1:21:32 | [Upanyasam on Thiruppavai (Pasuram 2 & 3) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=zF31PSnj7X0) — TranscriptsDisabled
+- [ ] `XDZ-mAkhPxM` | - | 1:59:41 | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (10/25)](https://www.youtube.com/watch?v=XDZ-mAkhPxM) — TranscriptsDisabled
+- [ ] `Sqn5pdENmdM` | - | 1:55:07 | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (9/25)](https://www.youtube.com/watch?v=Sqn5pdENmdM) — TranscriptsDisabled
+- [ ] `jXgUQjEuavA` | - | 2:04:18 | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (8/25)](https://www.youtube.com/watch?v=jXgUQjEuavA) — TranscriptsDisabled
+- [ ] `A5jN4K1yQqE` | - | 2:06:30 | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (7/25)](https://www.youtube.com/watch?v=A5jN4K1yQqE) — TranscriptsDisabled
+- [ ] `IWa1XtOCXKM` | - | 2:07:11 | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (6/25)](https://www.youtube.com/watch?v=IWa1XtOCXKM) — TranscriptsDisabled
+- [ ] `qmVCBgMvs2g` | - | 1:59:05 | [Harikatha on 'Nauka Charitram' (of Tyagaraja) by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=qmVCBgMvs2g) — TranscriptsDisabled
+- [ ] `ZHAATuC4UUw` | - | 1:57:26 | [Upanyasam on 'Siksashtakam' (of Sri Caitanya Mahaprabhu) by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=ZHAATuC4UUw) — TranscriptsDisabled
+- [ ] `nsdH11lh3z0` | - | 1:52:39 | [Upanyasam on 'Sri Vishnu Sahasranama Vaibhavam' by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=nsdH11lh3z0) — TranscriptsDisabled
+- [ ] `Wmz6-LmVBD8` | - | 2:33:25 | [Harikatha on 'Prahlada Bhakti Vijayam' (of Tyagaraja) by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=Wmz6-LmVBD8) — TranscriptsDisabled
+- [ ] `dvF416I56vE` | - | 1:48:34 | [Harikatha on 'Navagraha Nayakane Part 3' by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=dvF416I56vE) — TranscriptsDisabled
+- [ ] `qv-r-bTTDOs` | - | 2:19:28 | [Harikatha on 'Navagraha Nayakane Part 2' by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=qv-r-bTTDOs) — TranscriptsDisabled
+- [ ] `e1sQ85mjhHg` | - | 1:58:07 | [Harikatha on 'Navagraha Nayakane Part 1' by Sri Dushyanth Sridhar with Anahita-Apoorva](https://www.youtube.com/watch?v=e1sQ85mjhHg) — TranscriptsDisabled
+- [ ] `qmFBr35eWhQ` | - | 27:13 | [Part 79 - Upanyasam on Sri Vishnu Sahasranamam Conclusion by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=qmFBr35eWhQ) — TranscriptsDisabled
+- [ ] `qhmmbzNEhoA` | - | 1:10:41 | [Part 49 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 436-450)](https://www.youtube.com/watch?v=qhmmbzNEhoA) — TranscriptsDisabled
+- [ ] `FhzkHJ1Flfg` | - | 1:37:00 | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 2](https://www.youtube.com/watch?v=FhzkHJ1Flfg) — TranscriptsDisabled
+- [ ] `4lnqgn-CUl0` | - | 2:31:30 | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 4](https://www.youtube.com/watch?v=4lnqgn-CUl0) — TranscriptsDisabled
+- [ ] `elT9aZOqRV0` | - | 1:49:02 | [Vedanta Desika 750 Chattushlokii with Desika Bhasyam by Dushyanth Sridhar Shloka 3](https://www.youtube.com/watch?v=elT9aZOqRV0) — TranscriptsDisabled
+- [ ] `zWBxO6VI-g0` | - | 2:14:31 | [Vedanta Desika 750 'Ramayanaththil Sharanagathy' Day 3 by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=zWBxO6VI-g0) — TranscriptsDisabled
+- [ ] `UgzB6q03mCQ` | - | 2:08:35 | [Srimad Bhagavata Saptaham - Day 7 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=UgzB6q03mCQ) — TranscriptsDisabled
+- [ ] `saZVuauVfVA` | - | 1:37:52 | [Upanyasam on Purusha Suktam by Sri Dushyanth Sridhar](https://www.youtube.com/watch?v=saZVuauVfVA) — TranscriptsDisabled
+- [ ] `B1OKuUYp3T4` | - | 2:17:53 | [Srimad Bhagavata Saptaham - Day 5 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=B1OKuUYp3T4) — TranscriptsDisabled
+- [ ] `qOU1cXLENaE` | - | 2:15:43 | [Srimad Bhagavata Saptaham - Day 6 - Upanyasam by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=qOU1cXLENaE) — TranscriptsDisabled
+- [ ] `gwjQAKlbu9U` | - | 2:38:28 | [Upanyasam on Sriman Narayaneeyam by Sri.Dushyanth Sridhar (Dasakam 002-003)](https://www.youtube.com/watch?v=gwjQAKlbu9U) — TranscriptsDisabled
+- [ ] `oeg1MlGlUko` | - | 2:04:03 | [Vedanta Desika 750 'Muni Vahana Bhogam' (Amalanadipiran) by Sri.Dushyanth Sridhar - Day 3](https://www.youtube.com/watch?v=oeg1MlGlUko) — TranscriptsDisabled
+- [ ] `7BB6AOyIXqs` | - | 2:09:55 | [Vedanta Desika 750 'Muni Vahana Bhogam' (Amalanadipiran) by Sri.Dushyanth Sridhar - Day 4](https://www.youtube.com/watch?v=7BB6AOyIXqs) — TranscriptsDisabled
+- [ ] `IBFLiGs6Ivs` | - | 2:09:18 | [#Upanyasam  #Sri Mahabharatam #Sri Dushyanth Sridhar #Part (1/25)](https://www.youtube.com/watch?v=IBFLiGs6Ivs) — TranscriptsDisabled
+- [ ] `ztjBGvDjlHQ` | - | 1:26:25 | [Part 37 - Upanyasam on Vishnu Sahasranamam by Sri.Dushyanth Sridhar (Names 283-300)](https://www.youtube.com/watch?v=ztjBGvDjlHQ) — TranscriptsDisabled
+- [ ] `JxMe4AxTZX8` | - | 1:47:04 | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 4](https://www.youtube.com/watch?v=JxMe4AxTZX8) — TranscriptsDisabled
+- [ ] `TJDbSoVyeP0` | - | 1:58:56 | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 2](https://www.youtube.com/watch?v=TJDbSoVyeP0) — TranscriptsDisabled
+- [ ] `2X0PpLxYudw` | - | 1:30:14 | [Upanyasam on Sri Krishna Charitram by Sri Dushyanth Sridhar Day 1](https://www.youtube.com/watch?v=2X0PpLxYudw) — TranscriptsDisabled
+- [ ] `a89ap9B9uxc` | - | 1:26:48 | [English Lecture on Sri Krishna Charitram by Sri.Dushyanth Sridhar - Day 4](https://www.youtube.com/watch?v=a89ap9B9uxc) — TranscriptsDisabled
+- [ ] `DcZDmgzJKVw` | - | 2:08:18 | [English Lecture on Sri Krishna Charitram by Sri.Dushyanth Sridhar - Day 3](https://www.youtube.com/watch?v=DcZDmgzJKVw) — TranscriptsDisabled
+- [ ] `o0U6di5XNFY` | - | 1:55:19 | [English Lecture on Sri Krishna Charitram by Sri.Dushyanth Sridhar - Day 2](https://www.youtube.com/watch?v=o0U6di5XNFY) — TranscriptsDisabled
+- [ ] `bRTTA2EbD9U` | - | 1:42:22 | [English Lecture on 'Garuda Vaibhavam' (Importance of Garuda) by Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=bRTTA2EbD9U) — TranscriptsDisabled
+- [ ] `cq4nDd10VY8` | - | 2:03:02 | [Upanyasam on Sri Lakshmi Ashtotram (Names 050-065) by Dushyanth Sridhar](https://www.youtube.com/watch?v=cq4nDd10VY8) — TranscriptsDisabled
+- [ ] `fPHGeV4ABWg` | - | 2:20:14 | [English Lecture on Ramayana - Day 6 by Sri.Dushyanth Sridhar (Rama Pattabhishekam)](https://www.youtube.com/watch?v=fPHGeV4ABWg) — TranscriptsDisabled
+- [ ] `pVQjYvTZb4o` | - | 2:25:22 | ['Srinivasam Prapadye' - By Dr.Asha Krishnakumar and Sri.Dushyanth Sridhar](https://www.youtube.com/watch?v=pVQjYvTZb4o) — TranscriptsDisabled
+- [ ] `1VYUGrUaMak` | - | 2:03:16 | [Upanyasam on Sri Lakshmi Ashtotram (Names 001-015) by Dushyanth Sridhar](https://www.youtube.com/watch?v=1VYUGrUaMak) — TranscriptsDisabled
+- [ ] `svSDcfA_EoI` | - | 1:29:19 | [Vedanta Desika 750 Sri Lanka Tour  Hamsa Sandesham Part 2 by Dushyanth Sridhar](https://www.youtube.com/watch?v=svSDcfA_EoI) — TranscriptsDisabled
+- [ ] `GfkjIb7PiU4` | - | 4:00 | [Trailer of 'Srinivasam Prapadye' - July 23rd @ Music Academy. Buy your tickets soon!](https://www.youtube.com/watch?v=GfkjIb7PiU4) — TranscriptsDisabled
+- [ ] `R47qLYNJScU` | - | 2:12:18 | [Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Part 47 - Names 403,408-411,419,503,507,511,512](https://www.youtube.com/watch?v=R47qLYNJScU) — TranscriptsDisabled
+- [ ] `KRbHUezvMtQ` | - | 2:23:47 | [Upanyasam Vishnu Sahasranamam by Dushyanth Sridhar - Part 44 - Names 394,397-399,405](https://www.youtube.com/watch?v=KRbHUezvMtQ) — TranscriptsDisabled
+- [ ] `ylx1Pv02E3I` | - | 2:40:59 | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 6](https://www.youtube.com/watch?v=ylx1Pv02E3I) — TranscriptsDisabled
+- [ ] `ax6kCw-C15I` | - | 1:57:45 | [Vedanta Desika 750 'Sri Vedanta Desika Charitram' by Sri.Dushyanth Sridhar - Day 3](https://www.youtube.com/watch?v=ax6kCw-C15I) — TranscriptsDisabled
+- [ ] `LVHRAOMxIEE` | - | 50:48 | [Vishnu Sahasranamam_DS_P65_734-738,741,744,746,751,753-755,758,765-768,771,773-781,783-786](https://www.youtube.com/watch?v=LVHRAOMxIEE) — TranscriptsDisabled
+- [ ] `WkrbDBdQK6k` | - | 1:11:10 | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 26 - Names 141-146](https://www.youtube.com/watch?v=WkrbDBdQK6k) — TranscriptsDisabled
+- [ ] `CCYCPNHBijE` | - | 1:07:31 | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 25 - Names 134-140](https://www.youtube.com/watch?v=CCYCPNHBijE) — TranscriptsDisabled
+- [ ] `nlXB3OAUX4g` | - | 20:01 | [Upanyasam on Sri Vishnu Sahasranamam by Sri.Dushyanth Sridhar - Part 18 - Names 087](https://www.youtube.com/watch?v=nlXB3OAUX4g) — TranscriptsDisabled
 

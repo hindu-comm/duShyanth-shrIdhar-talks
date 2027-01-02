@@ -1,0 +1,41 @@
++++
+title = "Ep 144 | Kishkindha Kandam | Rama showed his divine form with 4 hands to Hanuman. Did we know?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=xDjDYJTrnxM)
+Duration: 15:57
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] um foreign foreign upon receiving the instructions of sugriva that he had to personally go and check who these two men were now thought for a minute that going with my existing may cause some Shock and surprises in these two men that too when I speak it may cause certain shocks so he goes in the disguise of a learned brahmana in front of these two men so Hanuman as soon as he arrives in the presence of um Rama and lakshmana says
+
+[[2:49]] who are these two men standing in front of me Padma Patrick with eyes that are akin to the Petals of a newly blossomed Lotus those people who are having jata they are having Tresses matted locks those men with Valor which is unmatched unsurpassed I don't see these two men from the earth they must have landed from development I have found him just as a sheer near coincidence I also feel that the Sun and the Moon that give us light that closes during the night that gives us brightness during the day has found hands and legs and have started walking on Mother Earth they've got broad chests maybe they are celestials who have come in the human form then Hanuman gets
+
+[[4:03]] closer to Rama and lakshmana looking at Rama he says foreign
+
+[[4:23]] that he possesses he is sporting so many ornaments on him ha ha he looks so very well why does he need ornaments sir confusion is he having ornaments or not why does he need or remains why is this question coming can you please clear the air sir you may ask let us go step after step when Hanuman meets Rama Rama has two hands in samskritam you have got Bahu for one hand for two heads for more than two hands Rama has only two so the good grammarian the very well learned Hanuman should have said Bahu foreign
+
+[[5:34]] you generally use this in the Indian parlance if someone is of extreme use and help to you you say that person is my right hand it is assumed that everybody in this world is a right-handed person and then you say he is my right hand which means without him I will not function he is a part of me whatever I am successful I also attribute partly to him he is my right hand now here the commentator says means South as well as right so for Rama the right person the right person who is his right-handed person is lakshmana so without lakshmana nothing will move in Rama's life so if at all you're referring to Rama as well you should recognize and warn you the relationship
+
+[[6:25]] the drama has with lakshmana so even if Hanuman is talking about Rama he knew that lakshmana was his right hand lakshmana has two hands Rama has two hands Rama's right hand is lakshmana which makes it Rama's left hand Rama's right hand which is lakshmana who has two hands so one plus two is three so three the number three is more than two so one hand two hands Bahu three hands is sensed lakshmana's contribution in Rama's life so even when referring to Rama he says one interpretation second yet whenever we speak of UPA brahmanam's and the puranas we refer to sriman narayana Shri Maha Vishnu as the one with four hands you may ask why does he need four
+
+[[7:26]] hands and your thousand hands can't you do things with two hands he can have two hands he doesn't need hands he doesn't need hands but generally when narayana is invote he is called chatur
+
+[[8:06]] he had four hands in bhagavad-gita when the Lord shows his Cosmic form Arjuna says I am worried and petrified looking at this Cosmic form as always come with four hands so he's shown with four hands most of the times even when is referred is
+
+[[8:38]] three heads his Vishnu minus two hands his Shiva minus one I so Shiva has three eyes U minus one night two I had Shiva is vyasa Vishnu has four hands minus two hands will have two hands two handed vishnu's vyasa four heads Brahma has minus one head even by minus three head c will become one head so one negative Brahma is pyasa so even while describing we are so it is invoked with that is what even agamam says while being born he had four hands later upon his mother's request he took away those two hands we don't see four heads we see him as a normal human being he says my name is he keeps telling that but suddenly where do we see his paramata
+
+[[9:39]] while granting moksham to jatayu for a second if he forgets he's a human being there is one such incident in ramayanam as well when out of sheer love like how a mother has for her children he showcased himself to Hanuman to hanuman's eyes alone Rama showed the other two hands that he has with shankham and chakram nobody else could see that is why Hanuman was a perfect grammarian says more than two hands which is as well sorry does the Rama carry Four Hands we have never seen I have seen there is a beautiful shetram a very very Divine shetram people across the country have to unite and go to that chitra you know what is that means auspiciousness whatever you want
+
+[[10:36]] good to happen in your family marriage children being born children to become responsible citizens of the country good children to the family go to bhadrachara Rama there is exquisite you will see Rama seated with Sita Seated on his lap lakshmana standing nearby there Rama will be having Four Hands he will have shankham and chakram as well one of the greatest composers in the bhakti movement was Swami he worked with a Nissan King called as Tanasha his devotion was utmost he even languished in the Gene and later upon the intervention of Mata Sita and Rama he was released from the Jeep his compositions in chaste sweet Telugu is unparalleled he says
+
+[[11:46]] in another kriti he says looking at Sita no problem
+
+[[12:05]] he request Prince to Sita at one point in time when there was no action from Brahma to Nissim from the jail he says did your father-in-law or father present you those beautiful pearl necklaces that you are sporting in the bhadrachalam temple Rama foreign but why is Hanuman associating Rama with ornaments remember sporting ornaments has not been only for the women that we have seen in the western tradition in bharatiya Civilization men and women both supported jewelry they were in fact competing with each other to spot maximum jewelry in such a scenario while the man also Sports jewelry obviously naturally the son of an aristocrat King
+
+[[13:24]] Monarch called as dasharatha his son Rama will also sport jewelry but he had to relinquish all the jewelry and become like a Hermit when he came to the forest so he has taken away all his jewelry all the huge thick jewelry that he had had to be taken away but why do we spot jewelry in the mundane world so that we look better we look prettier we look more beautiful but in that scenario aren't we agreeing in the corollary that we are not so good looking only if I put the jewelry I will be better isn't that the corollary when I say that I will look better if I spot the jewelry it means I was not great before and sporting the jewelry I'm
+
+[[14:06]] becoming all the more beautiful Rama relinquished all the jewelry what is the purpose of jewelry to make you beautiful now Rama doesn't have ornaments he doesn't have jewelry Hanuman says not having jewelry when Rama is not sporting any jewelry that is his biggest jewelry because when Rama Sports jewelry the jewelry hides Rama's true beauty only when the jewelry is taken Rama looks beautiful so sporting no jewelry is the biggest jewelry for Rama says Hanuman look at the way he speaks that gives you more Beauty and that is the biggest jewelry why do you need jewelery every word what Hanuman utters is Diamond it is platinum we have to see how Rama is able to grasp
+
+[[15:08]] hanuman's eloquence next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024. the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

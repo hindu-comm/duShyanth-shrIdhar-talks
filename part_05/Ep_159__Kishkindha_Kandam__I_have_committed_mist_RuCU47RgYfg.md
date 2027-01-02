@@ -1,0 +1,43 @@
++++
+title = "Ep 159 | Kishkindha Kandam | 'I have committed mistakes. You have done the right thing' says Vali."
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=RuCU47RgYfg)
+Duration: 15:19
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] um foreign foreign
+
+[[1:47]] for interfering in his internal affairs for coming into a kingdom that was not integral to the ikswago dynasty diverting the anger that he had on ravana on Vali operative questions method patiently listened please underline the statement patience and listening patient listening from a patiently listen then he started answering he said first of all your assumption that your kingdom is independent it doesn't come under the jurisdiction of extra cookings of ayodhya itself is flawed you can check with any of your Council of ministers that your kingdom inclusive of the mountains and the rivers that flow and the forest that bind in is all under
+
+[[2:52]] your question as to why instead of bharata Rama his exiled Brothers interfering I have been sent as a supervisor by my brother bharata so I am coming and asking to your question as to why you are showing so much of anger yes as a king as a supervisor I need to direct my anger against a person who has committed a grave sin you may ask me what is that sin drama the sin is that of throwing away a person who has sought Refuge and at the same time abducting his wife which is a nasty Act you may ask that death is the punishment that needs to be needed to a person us committed the crime of sending his brother to the forest and abducting his wife
+
+[[3:52]] you may ask Wally yes here goes the statement yeah
+
+[[4:12]] so it is said that a person who's misbehaved with his daughter with the woman who is like a daughter born of another person to the wife of another person especially with the wife of his brother's wife because that lady should be treated as a mother or a sister if a person misbehaves that is the only punishment you have kept remind your custody you have driven sugriva from from your kingdom isn't this the truth isn't it also the truth that the pramanam states of Adam is the punishment that needs to be needed to a person who has committed that crime
+
+[[5:19]] foreign committed this crime a person who comes and seeks Refuge at your feet saying please forgive me you seem to have chased him away from your kingdom you have excommunicated him you have insulted him and over and above that you have abducted his wife kept his wife who is to be treated like your daughter under your custody with an evil intent and you have the very guts knew to question me and you are asking me for references from scriptures that can support your these kind of crimes that you have committed Valley questions Rama towards it Rama says well Wali you have you seem to have used the trump card stating that Rama the rules that apply to you from the
+
+[[6:21]] scriptures to the narajati need not be applied to us we are a very special community rules don't apply to us we are not of the narajati when you say this listen to my answer Pali you are not naraz right you are one or us and you don't want these rules of the naraz to apply to you I have been given the right to hunt I came on a hunting spree to the forest and I hunted you you are a wanna you are a not an ERA this is what your statement is so when I have been given the right to hunt on what basis are you questioning if you question me on the very basis of the shastras then you are aware of the sastras and you shouldn't have abducted your
+
+[[7:17]] brother's wife you're aware of the sastras you shouldn't have discarded the sharanagati performed by your brother sugriva at your feet you have done both now suddenly when I tell you about punishment you say no no no no no I don't know about shastras I am then I have every right to hunt now you choose if you choose to be aware my hunting is Justified if you choose to be elevated to the Nara jati with the pramana vacuums that you have stated then what you've committed with your brother and your brother's wife is a crime so I have punished choose Rama finishes lakshmana is a beast because Rama is a man of few words Krishna will give long speeches Rama
+
+[[8:03]] would never give so lakshmana is a mess he has never seen or heard his brother speak so much surprised in shop sugriva himself was shocked Hanuman was zipped he didn't open his mouth now while he starts replying Wali States yet what you have done is correct Rama accept my apologies this is what valley States at the commencement so this should put to rest all the accusations that we see in social media why did Rama do the sea if Vani had still felt what Rama had done was wrong he could have simply died crying saying that Rama you're a sundari or a sinner you're a sinner you are a sinner you're a sinner and he could have died just by praising Rama or to agreeing
+
+[[9:19]] what Rama has done he is not going to gain back his life so he could have very well died accusing Rama right but Vani doesn't do that he says what I have done is a mistake what you have done is right he mentions of two statements he just doesn't say what I have done is a mistake which implies that what Rama did was also a mistake nor does he say what you have done is right the implication is he doesn't agree to his mistakes no he says both he says what I have done is a mistake and what you have done is right so the case should close here but who is ready to listen and read the original scripture then while he says please forgive me Rama I
+
+[[10:02]] have done a grave mistake by not accepting the sharanagati performed by my dear brother sugriva out of sheer arrogance I didn't accept out of sheer Lust For This physical body I hand his dear wife Ruma in my custody third when I knew that your wife Sita has been kidnapped by Rama I did not even volunteer to help that poor woman I have committed this mistake please forgive me Rama but one mistake I feel that you have committed Wali says this knowledge of what is right what is wrong what you have done is right and what I have done is wrong you have given me so neat had you come a few days earlier and told me in my core drama with your way of
+
+[[10:57]] speaking I would have understood the mistakes that I have committed and I would have served you Rama I am losing this golden opportunity to be at your service Rama from now on my son my dear son angara is in your guardianship your custody please treat him like your son teach him what is Right teach him what is wrong let him not become another Wali
+
+[[11:37]] then he says please forgive me all I can do is only put my Palms together Rama please take this Anjali mudra for aparada shut up
+
+[[12:07]] Rama you are you are that paramatma whom I am seeing in front you will understand I have one request from us he says actually sugriva is my very dear brother very attached to him some how in the middle we have some such family problems are very much attached to him he has one bad habit he will drink consume liquor more than the prescribed quantity so in the due process he may forget the commitments made to you do not get angry at him forgive him for my sake then Bali after having said these words his Atma retires to spark them says the Tamil poet kamban too much on
+
+[[13:17]] he reached or attained swargam well sir whatever Acquisitions Rama Rama handled it very well sir we are all bhaktas of Rama we will agree but there will be certain people who win critique ramayana who may even go to the extent of criticizing Rama they will have a few questions now sir we have heard that if a person stands in front of Wali half of his power will go to Bali is that true in that case is that why Rama did not stand in front of Wali first question second sir whatever said then done Rama should have stood in front of Wali and fought him not behind the tree and hitting agreed he did not shoot the arrow from behind he shot it from the front but he was
+
+[[14:14]] still camouflaged in the leaves and the barks of the tree he should have stood in front of Wali and fought him this is not valid sir second doubt sir what happened to sugriva after this episode can you please tell us oh on this in the next episode we shall see I am happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[14:47]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskaram

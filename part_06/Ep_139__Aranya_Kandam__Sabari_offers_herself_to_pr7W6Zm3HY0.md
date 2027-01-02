@@ -1,0 +1,37 @@
++++
+title = "Ep 139 | Aranya Kandam | Sabari offers herself to blazing fire while Rama Lakshmana watch her in awe"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=pr7W6Zm3HY0)
+Duration: 14:00
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:29]] um foreign foreign
+
+[[2:01]] commentator as Rama and lakshmana reached the Hermitage of matanga shabari welcomes them with all humility she says all the Penance that I have performed the austerities they have rectified today Rama Sid this is
+
+[[2:48]] all that is fructified in the presence of you because of you well Rama also understands from her that matanga maharishiarya had asked her to wait till he had come so that she can be hospitable to him and then later reach please no a question was raised in the last portion of our episode offered fruits and that too she tasted the fruits if they were sweet and then offered the sweet ones to Rama this is what we have been told we may have read in certain versions We may have seen in serials and movies and of course this incident where shabari offers fruits bitten fruits tasted fruits is seen as the epitome of bhakti well there is no harm but does valmiki
+
+[[3:50]] mention that shabari did bite taste the fruits and he gave she gave it to Rama no valmiki says the minute shabari got to know from haracharya matanga that Rama will be passing by this Hermitage she wanted to be hospitable to Rama but she was old when elderly people know that many people are going to be their guests they get a bit worried whether I can manage so many people can I cook for so many people will be the worry for any elderly person shabari was in the same state what if Rama comes and I don't have anything to offer so the minute she got to know from her acharya that Rama will be coming by this but she started fetching fruits from
+
+[[4:40]] various trees imagine she would go to a tree of kashmira Palam kashmira Palam is Apple I'm just giving you an example she would pluck one fruit from that apple tree taste it oh it's very sweet which indicates the remaining fruits in this tree will also be sweet she would then go to a wine yard a place where Bunches of grapes are grown she will take one it's very good so let me take the entire bulge it doesn't mean she has tasted half and dripping with her saliva she gave the remaining to Rama so this Norm of checking how the quality of fruits is has been there and is also there there has also been another Norm right since our ancient days in bharata we
+
+[[5:30]] have had the process of creating dry fruits you know raisins draksha so the fruit is dried and maintained for months and even years so shabari collected fruits served them preserved them and gave to Rama and it is not the way we are seeing it in movies where there were a bunch of fruit sheep ate half she gave the remaining half because that is not the way it has been mentioned by valmiki and rationally logically also doesn't fit why because whatever food you eat should be satwik and hygienic if a person spits if a person bites that defies the very logic of hygiene whose acts demeanor everything should become ideal and a trend Setter for others will
+
+[[6:38]] he go to some person and say you might have let the saliva drip I will have the remaining half I may do it but will Rama do it no shabari who has been serving her acharya matanga a great Maharishi for ages Will she end up doing such an act which is unhygienic in nature two people shabari great devotee sannyasini very enlightened person to matanga Maharishi would she have offered fruits which is dripping with her saliva mentioned of it none of it is a possibility neither would shabari have offered neither would have nor would Rama would have consumed Laura has valmiki made a mention of it he just says that fruits were offered he doesn't say that it was Britain
+
+[[7:30]] saliva was Dripping in Rama consumed so the concept of fruits and dry fruits has always existed in India so this is a mythbuster for us now after she says that I have great been devotion towards my acharya matanga because of his instruction I stayed and today my Penance is fructified in front of you Rama says shabari I am extremely happy to have met a great student such as you then after this she says with the grace of my acharya I wish to reach that Abode from which there is no return yeah
+
+[[8:25]] I had raised a question a similar Forest dweller a shabara called the nishada or guha had offered eatables to Rama Rama refuse to consume here a shabari a forest dweller again is offering fruits Rama consumes sir it proves that Rama is very partial to the woman gender no in ayodhya condom though offered out of devotion he had no acharya sambandam no relationship with the guru whereas shabari had complete devotion in her Guru matanga shastram says without a guru acceptance of ajibatma by the paramatma is tough it doesn't say it is impossible it is tough the Telugu poet the agaraja says
+
+[[9:31]] did not have that is why the next day the Lord thought it will be wise for me to become the acharya as well for guha and consumed what he gave for shabari there was no such need she already had an existing strong acharya connection she then took me she said Rama I have served you I've served you with utmost devotion my Penance is a fractified I will leave this place
+
+[[10:14]] so she went into blazing fire well some people say it is yogagni the fire the heat which is create because of intense yoga sastra and not essentially the fire that we see some people say no no no since she was a shramani and rishabhanata the first River is the father to bharata in bhagavatam Jainism had started showing its roots in a separate form even then that is why in certain practices of Jainism they may sit in blazing fire to attain Enlightenment is what some sources say so this could have been that so she would have been a shwetambara samani who could have gone into blazing fires one Theory the other Theory it is Yoga Agni but one thing that may defy the concept
+
+[[11:19]] of Jainism is she says I have to go to that abode jaina matam doesn't believe in Abode it says you keep going up with no destination or probably the earlier jainas believed in an abode and later the jainas may have slightly amended saying there is no about these are all speculations but here it is she went into blazing fire now foreign was equally devoted Rama could have said but why didn't he say because her Devotion to her acharya was so strong and laid with such thick strong roots that to attain paramatma she didn't even need paramatma's Grace itself foreign
+
+[[12:35]] was granted Moksha now true to the words of kabanda Rama has to enter the southern pradesham kannada pradesham which is called Karnataka pradesham to meet sugriva and his meeting with sugriva actually comes later and before which he meets one of the most interesting kathapatrams of ramayanam even more interesting than Rama himself who is that bathroom for that we need to enter condom in the next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[13:28]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

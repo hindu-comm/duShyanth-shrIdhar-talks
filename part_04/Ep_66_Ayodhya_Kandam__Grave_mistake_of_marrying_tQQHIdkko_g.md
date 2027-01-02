@@ -1,0 +1,43 @@
++++
+title = "Ep 66 Ayodhya Kandam | Grave mistake of marrying you  roars Seetā! #dushyanthsridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=tQQHIdkko_g)
+Duration: 15:27
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar mahaha Rama reaches the anuram of SIA and tells her advises her to not offend bhata not to off offend for that matter any citizen or any member of the family and live there peacefully till he returns after 14 years from the forest see insists that she will also come with Rama for every reason cited by Rama that the forest is infested with creepers and Thorns she tells I shall make the path Thorn free for you while he says that there will be wild beasts in the forest she says when I have with you with me why should I worry about the beasts when he says that you have to live with tubers and Fallen fruits she says both of of us will
+
+[[2:30]] consume those Fallen fruits and live happily she in fact suggests that she was told by the brahmanas through her father a fortune teller to the mother that she shall be S spending a considerable time of her youth in the forest so she was mentally prepared she further tells that shast shakam says that the lady's husband shall continue being the husband for seven other jmas so this is the bandam the relationship that we have between the both of why should I not come with you to the forest raama your definition of swam is based on Comforts no for me swam is where you are naram is where you aren't so I want swam so I will be with you rahma tries telling variety of
+
+[[3:16]] reasons finally says you have to stay here that is when she picks up and shows the other side of hers
+
+[[3:37]] who are you people think that you're a very valorous person the great student of visha who killed subah away Mara gave emancipation to aala and finally people say you lifted shiva's B and broke that bow go tell them then the bow was a broken one Kim who are you who other than you can do this asked what have I done you keep praising yourself that I am the student of visha to whoever comes you says I passed out of vishas University I have tried to be very very different I have said the trend I I'm married only once I shall be married only once I am monogamous you keep telling all all your Praises but what happened when you want you have made up
+
+[[4:37]] your mind to leave me alone and go did visha teach you this does being a monogamous person give you the bonus that you can go to the forest and discount your wife from it huh who daughter do you think I am and I am V VI janaki VI's little girl is called VII janaka's daughter is janaki maila's priceless gem is MTI I am that girl from that country whom do you think you're fighting against trama she continues when my father caught your Lo to like hand and put my P along with it in during the Pam ritual he said yam look at my daughter you know what he meant by those words EMA my daughter is flawless blemishless errorless
+
+[[5:58]] mistakessmartasset you're happy just because you want to lean me to in aodha and go to the forest do you think you can be happy well I can be sad he said my father said see she's just like her mother mother earth Mother Earth is very patient drama but when you trouble her Beyond a certain extent and she shakes her head that single Tremor or earthquake is enough for the entire Earth all its residents to get extinguished no I am also like my mother P I'd be very patient I try justifying why I need to accompany you to the forest but despite this if you force me to stay in aodha I know how to speak with you my father implied by telling Rama you know what he said
+
+[[6:59]] my name has come because I was found when the Bui was plowed the tip of the plow is called tasi so I was called SAA that plow which is used to till the lad nourish the crops get the greens and feed the people can become an aam too it can become a weapon I'm still the all loving all granting SAA born of the pl don't make me use my tongue as a PL a weapon and whom are you trying to fight against SAA the daughter of VI King janaka my father is a Karm Yogi later in Krishna kishna tells my father Arjuna remember that one of the greatest is janak my father is such a great person ra burning may be the city of burning may be its possessions none of it
+
+[[8:22]] belongs to me that was my father's thought and that great man then he gave away me in marriage to you he said my daughter because my demeanor my behavior my is so good that I can make even janaka say that this is my daughter and you are trying to ridicule that daughter of do you think I will have no other Asylum if you leave me and go why should I listen to you and stay back in aodha well my father is a very very rich man he can take care of his daughter I can go back to my father's housea remember Rama my father has the entire province of mitila under his arms he can protect his subjects so well not a single assura has attacked it attacked
+
+[[9:27]] our kingdom very vanous very learn it he protects the entire Province along with its subjects of mtila under his arms and you are not able to protect one lady called SAA and you're telling Forest is full of THS Forest is full of Beast why can't you protect this one lady my father protects the entire Province your name is Rama right you keep telling that Vish gave me name says kala if at all there is one word the first word that speaks of auspiciousness in the world it is ra ra people say that the entire world is protected by your name Rama they are unaware that the entire world minus one SE is protected by your name the entire world is protected minus
+
+[[10:33]] me because you're not able to protect me by obtaining you as the father son-in-law you know what my father has got he has got the Das see it is generally a custom in many bhartia families parents who are daughters and sons will keep praying that they should get better partners and they will go to an astrologer the astrologer will look at the jatakam or the Ki and say that these are the grahas who are troubling the children and the parents will go do pram around the naagas in the temple they'll keep doing three rounds six rounds nine Rounds Around the naagas but they will be unaware that in a few months from then they will either get a son-in-law
+
+[[11:29]] or a daughter-in-law in most cases the son-in-law who will be troubling more than the nine Gras so the son-in-law in the shastram is referred to as Dash he is the 10th graa nine grahas are better the 10th is the son-in-law by obtaining you as the son-in-law my father has in the in many of the Agricultural Fields the Patty fields in our own State and in Nepal haven't you seen that to protect the crops from being damaged by the birds there will be a scarecrow which is kept scarecrows are those Idols replicas of humans which are placed on agricultural Fields they are actually Idols they are replicas they are not real human beings but from a
+
+[[12:31]] distance the birds will not come because they know that there is a person standing they won't come but this when the birds come these scarecrows can't do anything they are like objects so from a distance it will appear as though a human being is standing only when you go in touch and feel you know this is an idol similarly my father gotten me married to a scarecrow from a distance he he thought that you were a man you were a purusha par purusha later only I realize that you are not a you are actually a woman that is why you are afraid to
+
+[[13:24]] protect R is flabbergast he says SAA you come with me to the
+
+[[13:42]] forest he tells but remember we have to live as Hermits as atics in the forest you know what was the implied meaning it means we cannot have a physical relationship in the forest we have to live like Tapas you should be ready for
+
+[[14:10]] that see do it fine see all this humiliation Rama could have avoided he could have just when Sia said that I'm coming to the forest you come let us manage there he was waiting to get he paid for this humiliation and then when SAA and ra they had to exit their anuram as they exited the anuram they couldn't take a step further somebody had caught their legs who was it next episode dear atiar I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell theama of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of
+
+[[15:08]] the book release kindly register with www.a.org g/ books namaskaram

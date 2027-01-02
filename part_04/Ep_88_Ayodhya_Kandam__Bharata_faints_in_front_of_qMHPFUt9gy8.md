@@ -1,0 +1,43 @@
++++
+title = "Ep 88 Ayodhya Kandam | Bharata faints in front of Kausalyā! | Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=qMHPFUt9gy8)
+Duration: 16:30
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar mahadik namaha bhata who was extremely upset upon understanding his mother's heinous acts of persuading dashara to Grant the kingdom to bhata and sending Rama to the forest he admonishes his mother Ki severely and rushes to the inner apartment of kosan with the very little thin hope that she will give her solce but Kia though she doesn't reprimand him in a very sarcastic tone says that your path to the throne is Thorn free all the very best Bata this gives a lot of Agony to Bata he then says in the bottommost of my heart if in the past I had ever thought even for a second that I should rule aodha Rama should go to the forest then let all these lists of narakas paps
+
+[[2:42]] sins let I incur all these sins and he list down one after the other see my uh objective of listing down these paps is not to uh hurt any of you not to be a reminder to me or Not to cause any kind of turmoil or disturbances in any of our minds it is to just say that these are the activities which are not very conducive in the eyes of the shastra so both me and the all of you who are watching we can try our level best how to get out of each of these activities how to make our life more civilized good demeanor good thought process good thinking good action how do we raise a good family how do we contribute to our family to our society to our nation how can we be more
+
+[[3:37]] responsible is the overall G so I am no perfectionist I am at the says I am the bundle house I am the king in committing sins so if you ask me if I the king yes in what in committing sins I am the king aakrati so I'm at the bottom of the pyramid but I'm just trying my level best to check where we can work better so please listen to these paps in that order because if it's a narration all of you will enjoy but these are more practical if a teacher is teaching us how should we be to that teacher we should be respectful what is the one thing that you should never do poking fun at the teacher even if you're children are going to school let them come back ask
+
+[[4:32]] them what the teacher taught mimic how your teacher teaches asking the child to walk like the teacher talk like the teacher and then all of them laughing and clapping hands is not good habits so here bhata says there is a sin incurred of mimicking and ridiculing the teacher that sin I will incur abusing from the behind see some but is there you look very happy sir to see you extremely happy go behind and say y it is so of to be with this man and Namaste sir so this abusing from the behind will also incur sin let let's say there are four five people at in our house something very nice is being made a let do bad Hala or a my Park a shes maybe a
+
+[[5:35]] Tola the mother says right your son come here come here don't tell others come here she calls a son into the kitchen slowly gives him the my Park eat here itself don't go before others we will not give to others when there are people at home and you are alone eating without sharing with others that will incur up then he says whichever person kills the leader one kills a woman if she is a very good selfless very nice woman she's being killed a child for no reason the child is being killed the Aged person who can't defend themselves they are killed that sin K Ma I will incur the one who sustains his family by selling be very careful liquor
+
+[[6:43]] flesh iron and poison so I am into the business of selling iron there is a small sin inur but now what do we do we need iron for so many materials so there is a PR which vas say so such business people can do priz CH poison you're into making of poison there are so many rat poisons there are so many other poisons which are made right so your your company specializes in that then flesh suppose you are into the flesh business now you may ask is satat Dharma making vegetarianism mandatory no vegetarianism is preferred vegetarianism is not mandatory it is mandatory only for the Brahman for the other varas there is always a choice given list of animals we will discuss in
+
+[[7:33]] kishkinda nevertheless if you are into the trade of processing beat you have to do a prize to them every year because there is some sin incurred there too next liquor because liquor causes certain turmoil in the mind right so there could be some repercussion so whatever is a prod that causes mental instability that will also incur the sin so he says
+
+[[8:08]] now if there is a person who trained in Warfare reaches the battlefield out of fear he starts running from the battlefield there is a sin incurred because of that there is a sin next a person who does acts which are antithetical which is against the injunctions of the badas like for example uh being Stark naked before others holding a kapal a skull in the place of your begging arms coming in a form which is not agreeable to the shastra staying in the graveyard taking the ashes of the the bird cses applying over the body all this because when you go to a smashana bomi that itself incurs a certain impurity period it's called as so you come home take vath imagine you're
+
+[[9:12]] staying in a graveyard so all this should not be done a person who's employed in a graveyard that is different I love being in a graveyard sir I go take the ashes of the burning cops all this is not allowed so he says a person who comes with a immoral Lust For Women liquor and gambling that wealth which is enjoyed By Us by robbing from people he says imagine you sleeping in the sunrise period I do that sin most of the times before the sunrises we have to wake up and during the sunset we should not sleep so he tells all this see I told you at the commencement I gave you disclaimer it is not something that I am telling out of my experience I'm just
+
+[[10:19]] quoting what Bata has said so all of us we can try whatever little we can follow he says and if you sleep there is s not performing the rituals towards dasas the gods means um that is a forefathers and parents if you are not doing then is a sin inur suppose somebody says I'm thirsty if you have a bottle of water at least give half of it to him no no I can't give that water to you sorry please search for water elsewhere a person who pollutes common water water that flows in the river water that is there in the lake water that is there in the well water which is there in the PO well so imagine a person there are industries that throw a fluids such
+
+[[11:37]] industrial heads will face lot of problems in their life because shastan says you do not have the right to pollute water now people have this Joy of going to River pants and taking bath fine they will take their shampoo bottle shower gel you cannot pollute the river water that is a sin environmental damage is one side shast tells it is a sin then mixing poison with food many school children midday means we have heard of incidents where children die then be some elements in the society who will want to disturb the harmony they will mix poison that will incur sin when you have your own conso the for the wife it is the husband for the husband it is the wife you have your
+
+[[12:33]] own concert you can enjoy your life instead of casting eyes on their respective concerts living a happy and peaceful life with them they will cast their eyes on somebody else's wife somebody else's husband this extra marital Affair you do Injustice to your better half see this example is seen in ramay itself raana is the best example he had wives but he wanted the wife of R to be his wife then what will happen you
+
+[[13:28]] in
+
+[[13:58]] for for
+
+[[14:55]] he down all the paps and par says if I have committed the sin of asking my brother to go to the forest even that thought I will incur not one all of these s after having listed down all this bhata is completely emotional and he faints and falls down
+
+[[15:33]] Falls look at the state whereat is who is going to rescue him who is going to give him the sis next episode dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

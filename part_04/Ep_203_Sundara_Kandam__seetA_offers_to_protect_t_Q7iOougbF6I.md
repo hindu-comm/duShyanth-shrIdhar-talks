@@ -1,0 +1,45 @@
++++
+title = "Ep 203 Sundara Kandam | Seetā offers to protect the Rakshasis if Trijata's dream were true!"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=Q7iOougbF6I)
+Duration: 15:46
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam mad shadra
+
+[[1:24]] basar sh nant mahadik namaha Sia who was extremely shattered when raana commanded the demonis to threaten her thought of the ptiv naris the effect of thinking of something very positive when you look up to people who are very positive who spread those positive VI the optimistic wibes she was immediately told of a dream narrated of a Dream by in fact in sh Vishnu sahra we come across a name that says what does the name of the Lord do it helps us get rid of bad dreams we may think dream if it is good or bad how does it matter yes in a larger picture may not matter much but imagine after a day's work very hard work a person the man or the woman retired to the bed all
+
+[[2:40]] they wish to see something positive imagine you're being chased by a pack of dogs those dogs bite you you go into a forest the snakes bite you the elephant tramples on you you feel the pain and then you wake up and then realize it is a dream though you may momentarily feel it was after all a dream while you were dreaming you feel the pain you sense the pain while it is a dream so it is very important that you see some if all there is no compulsion that a person has to dream if at all we have a dream we want something very positive imagine you're walking by a valley of flowers the flowers are fully colorful the bees are hovering around the fls everything
+
+[[3:19]] positive so that is why Vish sah says bad dreams are taken but here trata had a dream the dream had two Parts the first part was that of viewing something very positive so Rama Sia along with their son like lakshana so they were all dressed in white there was something very positive about their movement let us come to something negative that she saw the negative part of the dream was she saw raana the monar the ruling king of Lanka her very own uncle tonsor head smeared in oil attired in red intoxicated because of liquor sitting on an ass going in the southern Direction everything negative besides this trata also had a dream that a supposed messenger duta of Rama in the
+
+[[4:19]] form of a van burning the entire city of Lanka so the Lanka the prades the geography that being destroyed the Mona AR in a very bad state was there something left to feel positive about Lanka here is the
+
+[[4:57]] schlam so what what they saw what this lady saw was a dream there he was the only one who was sitting under the shade of a white umbrella why white umbrella because I have mentioned earlier that the color white signifies Purity peace something very Serene pure satk in sanatana Dharma in fact when we look up to the overall Moon the snow covered peaks of the Himalayas they all signify something which is cool only in a seasoned mind in a cool mind you know probably many of the youngsters today say stay cool so when you have to stay cool you have to be like snow you have to be like ice you have to be like the moon very cool so in a cool mind in a
+
+[[5:56]] peaceful mind you can think well so it was very customary of the kings in those days whichever part of the country they belong to as they would sit there would be an umbrella that would support them you may wonder inside a covered dwelling a place why an umbrella because the umbrella that was draped in white color was meant to provide something very cool to the king what was cool hence in Tam The Tam language it is called as V VRA means something that is white in color that gives them peace so she saw she saw under the shade of a white umbrella he was wearing something in white the dress sh even the gandham the the cham that was applied over the body to give that
+
+[[6:53]] smell was white chatam Ivory is white there were four Tusk Ivory based tusks sporting elephant was seated there so even if the geography had undergone burning even if the reigning monarch of that region called ra had bad wipes to go with vihisha had something to go which means the city the Monarch will undergo turmoil and in the days after that they will be ruled by vibish that was the prediction that is been trata tells after narrating all this to Sia she looks at the rases and say see you have all been commanded by our King raana to go threaten her but look at my dream I have not I'm not coming up with my own dream I'm not coming up with my own description I did
+
+[[7:49]] dream of something good for Rama and sitha and lak something bad for raana something bad for Lanka something good for vibhishan so when all this is put together when you have have a jigsaw puzzle and you put them all together what is the moral she tells the rasis the demones Tells it is high time that you leave this habit of threatening her staring at her using weapons against her leave all that seek protection under her
+
+[[8:42]] that Saida she who heard tr's description of the dream and she also heard of tra asking the rakshasis to seek protection immediately volunteered she said if whatever you said is true uh is going to happen don't worry I shall offer protection to them so here trata recommends the demonesses to seek protection under Sia it is like asking somebody to do sharanagati at the feet of SIA who jagata even after telling these did not do the rasis did not do but jagata because she is full of vs da for her children she volunteered and said if what you said turns out to be true I shall protect them this is called AB pradan now this incident of asking them
+
+[[9:46]] to do sharanagati rakasi is listening but not performing Sia volunteering to give them Asylum has been beautifully put together in a very age-old commentary 750 years before in the south of India the work is called Aba prad by the polymath the polyglot achar Swami vant desika who says I'm going to read out what he has written this is in a mixture of SRAM and Tam both are Classical Languages both are very old languages he there was an ad mixture of both the languages called manip pram like the gem and the coral which is trunk together the gem and the coral Gem and the coral both languages are used suitably is called man he
+
+[[10:44]] says when told them to go and surrender it is not that Sia was immediately impressed with the rakshasis because they didn't even open their mouth but she thought these women however they are they have the association with trata for example in shastram the Lord says reach me through an achara why if the a embies all the 16
+
+[[11:26]] qualities so if a good invit the 16 qualities even if the students are bad SAS are bad the Lord may think about accepting because he trusts the achara the Lord trust the aara he believes the achara will correct them similarly even if the demones were of differing characters they all sought Asylum under trata so Sia thought since they come under the protection of trata I shall help them so because SAA was a mother you may ask laa and Kusha were not born see motherhood motherly affection doesn't necessarily mean you have to Mother children then only mothers in this world who have children will have that motherly affection this vs is a c a little
+
+[[12:19]] child the love that comes genuinely for a person towards another person is vs so SAA is genuinely magnanimous as a mother whatever she said so later Hanan Hanan has been listening to all of this right later he tells the vanas when he heads back see what is the greatness of jagata Al
+
+[[13:22]] so whatever tra said to the rakshasis and whatever the rakshasis did not do and because of tataa mahalakshmi incarnate sa gave as AB pradan is seen as a typical nature of jagata so if we approach the couple the Divine couple which is shriman narayana and mahalakshmi however be shriman narayana we can be surely confident 100% confident since we are approaching the Divine couple the mother will winter intervene on our behalf so this is a classical CL of abar so here as recommends to them now Sia says do not worry I am always there that's Saida now tells Sia Sia mat can you hear the repeated chirping of the birds because I'm telling you something good is going
+
+[[14:14]] to happen the chirping of the birds in is in concurrence which says that good will happen
+
+[[14:35]] so there is a mention of good that will happen well trata has given the complete confidence to SAA but does this go well with SIA does satha believe in it completely did some did some decision of SIA going to shock all the readers is there a decision which is going to shock the readers yes more to it in the next episode dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with
+
+[[15:34]] www.a.org g/ books namaskaram

@@ -1,0 +1,45 @@
++++
+title = "Ep 208 Sundara Kandam | 'How did the Vānaras strike friendship with Rama' Seetā doubts. | Ramayana"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=o5q1NJFYcwg)
+Duration: 15:36
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar sh n mahadik namaha Hanuman upon understanding that sitha is in a very very tricky situation of hanging herself invokes the name of Rama when Sia gets to listen to ramama to all those incidents that have occurred after she was abducted from bharatam what has happened with Rama and lakshana as she listens to it patiently she looks to all the directions and then up and then she sees the yellow hued Vana Hanuman vatat she is a bit doubtful if this could be the original messenger of Rama or it could be raana in a disguise because raana coming in a disguise is no new trick he's already played that before so she wanted to check if this is
+
+[[2:29]] the real messenger of arama how could she do hence she asked Hanuman vat hey Hanuman describe RMA to me while even putting forth this question she says even the dream seems to me cheating me Hanan
+
+[[3:00]] even in my dream I wish to see some me and Rama coming together but that is not happening in other words she's trying to say till now I have not received even a ray of Hope about Rama Rama's existence Rama having known that I have been abducted Rama steps taken by Rama to reach out to me I've heard nothing of it that is when Sia asks him for the first time tell me Hanan you've been talking about Rama you've been talking about lak well but my question is see Gally let's take even a normal situation like this the parents send their daughter or son to a new city this the son or daughter studies there and they return the parents will ask who are
+
+[[4:25]] your friends they will expect the boy or the girl to say akanga is my friend Sunil is my friend sain is my friend arundhati is my friend this is what the parents will expect instead the children say you know what I've made friendship with an entire backpack of lions I have made friendship with the entire pack of monkeys same is the case what sitha faces suddenly a van comes and says see we have made very good friends with Rama and lak Rama and lak are very good friends with me and sugriva we are vanas so she's asking is one jati that is one Community n is another jati van how did these vanas and naras come together how did they come together but
+
+[[5:21]] remember this is not originally saa's intent to ask how did my husband Rama strike a god of ship with vanaras that was not her thought her thought was we have made a p she knows that is Rama and Sia have made a pat without SAA gracing on somebody without saa's eye glances falling on someone she Rama will not accept them so if you have seen originally in aodha kandam only after Sia's Grace fell on GHA Rama says SAA this is your friend so he's my friend he's your brother so he's my brother w y says thear so in other words SAA has to Grace someone SAA has to accept someone but here SAA says where did I Grace you where did I Grace sugriva where did I
+
+[[6:21]] Grace the other vanaras suddenly you're coming and telling that my husband has struck a card of Friendship with you she didn't say this but that is what is meant by the sentence how did the sudden friendship between vanas and naras happen so she's intending that without me gracing you all how did this friendship happen now had it be me I wouldn't include any of you my listeners you're all enlightened had it been me in hanuman's position I would have either said yes Madam both of us became friends one day one or I could have become a big politician how dare you disgrace my community you are saying that Nar jati cannot make friends with vanar jati we
+
+[[7:06]] will lead a protest against sitha for making such a communal statement I could have said so this is how a person like me would have perceived this but it look at naak P Hanuman who is very Adept in understanding what people say and giving the relevant answers to it he has understood what Sia meant he knew what Sia asked was without her grace without her approval initially how did Rama make friends with sugriva and Hanuman that was her thought Hanuman understood comprehended this very well but he couldn't have said Madam SI G you are asking like that is it how Rama struck friendship do you think I won't understand see see see I understood this
+
+[[7:51]] is not the way an elegant person like Hanuman would speak he knew what sitha meant but he didn't want to put her in a very tricky situation where whereby he says I've understood what the intent of your question is so he says MAA thank you for your question I will tell you you won't believe sugriva was clueless how to get his wife Ruma back sugriva was clueless how to rule the administration when he was made a par when he was excommunicated while sugriva was clueless n were clueless jamban was clueless I was clueless as we clueless Souls sat together in kishkinta that day ma we saw when pushpaka go and we saw somebody like you it must have been you
+
+[[8:45]] who looked at us and through your jewelry then you looked at us and through your jewellry we didn't understand ma it was bhagavat prasadam it was prasadam it was The Grace Of You MAA you won't believe MAA after you saw us after you graced at us after you gave the ornaments the very Prasad in a few days from then we had the grace of Rama and by your grace Mata we struck friendship with Rama see what was her question without me gracing you how did you make friendship with Rama how did she ask how did both of you come together how did anuman answer it is because of you gracing us that we may friendship with Rama so this is hanuman's Beauty in
+
+[[9:35]] answering so she asked in turn Hanan
+
+[[9:57]] says so we're all blessed because of your grace through jewellry so this is the question posed by SIA answered by Hanuman next Hanuman says something very extraordinary to SAA which The Tam poet kban mentions
+
+[[10:38]] see it is a general belief amongst the p naris in our scriptures that what gives life to their husband is of course their own Karma the truth the reality is karma but there is a belief that the mangalia Sutra that the woman wears is going to protect the man in other words the woman or the man keep Desiring each other's lifetime so they say the husband thinks my wife should live long the wife thinks my husband should live long that's a generic good wish though I don't know how the karma will work so the belief was the man is protected by the mangala sutrum worn by the wife Hanuman says MAA for most other couples the husband lives because of the mangala sutrum but
+
+[[11:35]] here you threw all the rest of the other jewellry onto Earth we protected and showed the jewellry the remaining jewellry to Rama when we showed the remaining jewellry to Rama Rama lived a big sigh of relief he started living happily because he saw those jewellelry so in most cases the mangalia Sutra protects the husband here your remaining jewelry protected your mangalam which is your husband so here it has happened the other way so this is a beautiful um I would say a scene that kban the Tam poet brings to in in front of our eyes then Sia asked describe and lak to me
+
+[[12:30]] tell me how Rama and lak would look Hanuman begins Rama's eyes are like the Petals of a newly Blossom Lotus his face looks like the full moonra
+
+[[13:17]] people call him Rama for a Reon MAA he his face gives so much of bliss and peace to people who who keep looking at it how beautiful are his eyes how beautiful is his face now he starts giving detail part by part he says ma if I talk about the ice what will I compare to I will say that they look like the Petals of a newly blossomed Lotus if I compare his eyes to that of a Lotus the lily flowers come and fight with me they ask Hanuman why didn't you compare Rama's eyes with us so there is competition even amongst the similes if I say Rama's eyes are like the lotus Lies come and fight with me so so beautiful are his eyes Mata people generally think that lotuses bloom in
+
+[[14:08]] one place if there is a Lotus here there is a Lotus there but something unique has happened with Rama's face MAA his eyes are like Lotus this is one Lotus this is the other Lotus these two lotuses have blossomed within another Lotus the face is like a lotus ma within the face which is like a Lotus are two other lotuses called ice have you ever seen like this Mata SAA asks Hanuman so this is the way he describes the benign Grace and eyes of the Lord but he has to continue with the description saa's patiently listening to R more in the next episode dear astia reader I'm happy to be authoring a two-part book on the ramayana in English English the first
+
+[[15:00]] part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

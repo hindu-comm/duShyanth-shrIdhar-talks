@@ -1,0 +1,43 @@
++++
+title = "Ep 252 Yuddha Kandam | Hanuman carries the Sanjeevani Mountain to help the duo! | Ramayana"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=7x4Fuhli8v4)
+Duration: 17:30
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar sh mahik namaha after having constructed the setu and brought the entire van to Lanka the vanas surrounded the entire Lanka prades and it looked for a minute from the top as if a second boundary wall that was gilded in gold was constructed around Lanka prades standing at top Su when Ra was overlooking at Ra's that is when sug P upon raana took away his crown and came and Rama said you shouldn't have done this sugriva what if I had lost you do you think I will be all in merth if I had gained at the Kingdom no absolutely not had I lost a friend like you it would have been a colossal bre loss for me manal L for me that's it the yudam began many of the
+
+[[2:34]] rakshasas were it is at that point in time indrajit released the nagast the nagas came and surrounded all the vanaras inclusive of Rama and lakshana Rama gains Consciousness and sees a lakshana who had swound he then Lament what do things even if I get SIA from the clutches of raana what is the use if I see my dearest brother laksh de can anybody match the press and the devotion of my brother laksh I can never find a brother like lak even if I were to survey the entire universe while saying so Vish Jamba a few others try to find Solutions how to gain or bring Consciousness back in laksha that is when something unique happens guda flies
+
+[[3:44]] to this location
+
+[[3:58]] G for
+
+[[4:56]] guda flew to the location as guda came the snakes that had tied up laksh quietly untied themselves and B into the holes of the ground that is when Rama asks oh bird you look like who are you you look quite well Dead who are you Rama is asking guda who are you that is when guda said because R had to keep telling that he's a normal human being so he asked this question guda said towards the end of your lifetime you will know who I am
+
+[[6:16]] of the 13th century celebrates this feet of guda he says as gura releases them and goes back to his paban ra gets enraged by all of them coming back to Consciousness he sends Puma Hanan killson Angar kills vaj then Hanan kills a kills prasta that is when raana comes back to the battlefield and fires a ja at laksh
+
+[[7:55]] Shak so as the Javin is fired at lakshana lakshana SWS and falls on the ground Rana thinks if I take this lakana away Rama will be rattled by the time Rana could come and lift lak because lak was very heavy to lift to that man who had lifted the Kash he found lak heavy in that micro second Hanan came gave one blow to raana and took lakshana and fre the entire SE and went away to the
+
+[[8:45]] camp now as lakshana was coming back to Consciousness Rama Sal on Hanuman and fought with raana as he had to fight with raana he released many as raana was wounded and raana was sent home now raana as he went to his house he reminisced in a very negative way all the curses that were pronounced on him the Anar king of aodha had said that one day a king from our Legacy will come and kill you where had cursed that if you misbehave with any woman in PR molesting her your head will burst into a thousand pieces sh
+
+[[9:39]] had cursed him nandi had cursed that one day all the vas will come and give you one sh that day you will realize what is the curse of nandi Brahma had given a sh when he molested punal had given a sh when he tried bising ra so all those CES were sitting and hanging on his head that is when kumaka was woken up kumaka said that day itself I advised you do not do such activities since I have to be grateful to you I will go and fight he hadn Shana all the vanas were panick looking upon the memod size of kumbak karna Rama finally manages to kill kumaka that day Ang kills naraka Hanuman Anan kills deanta and trishas Nila kills Mah rishaba kills mahapa lak kills aaya now
+
+[[10:38]] indrajit comes again to the battlefield and aims and Asam at Rama and lak and the entire Army while they all fall unconscious jamban says well all of them are unconscious you know what jamban who gains Consciousness asks he asks is Han alive that is when says why are you asking if Hanan is alive Jan says only if Hanuman is alive we all can be alive that is when jamb baban says there is one way for us all of them to come back to Consciousness I heard gur Pand say that there are four kinds of herbs and Sani one of the herbs can treat fractures one of the heres can heal the wound one can restore the original complexion one can even bring a
+
+[[11:45]] person who's on his b back to light immediately they ask where are these hers these are found in the foothills of the Himalaya parvam between kasham and himalay there is a parvat called rishabam and between rishabam and Kash are these small hills filled with these herbs that is when Hanuman says I will go and fetch them and Hanuman goes brings that mountain and as they smell the herbs they all gain Consciousness Hanuman goes back all the way Crossing these states and keeps the mountain back why did he have to carry the mountain because he was confused which flly was B so he did not want to take Char and lifted the entire parvam and came here Indra got
+
+[[12:29]] angry and he started performing a yam for Niki I'm sure many of the ASAS who are watching the episodes will be shias you may have undergone undergone even viya there is a prog in Shri Vidya and there are certain Davies who are depicted and worship remember Davi is clearly mentioned in the mahanay in duras even in one of the upanishad she's mentioned as so that parti is woried as dur especially in Krishna she is the yog who protected Krishna right behind me you see a beautiful pitra that depicts mat Dura with so many hands she is mahisha surini and this pitra is a beautiful art practiced in a UNESCO Village called as raguraj in odisha so this depiction that
+
+[[13:24]] you see behind me is found in one of the most smoothest walls ofar in the outskirts of Bengaluru so this nikum y was performed for victory that is when Vish advises we have to Hal at yadam laksh reaches there and says and has a debate with indrajit indrit who is not relenting enough lak decides have to fight him and Vish him in this water then he takes an arrow and says I will now pronounce the name of Rama if my brother my brother dear R the son of dasar if he ades to DH and is Aatma if he ades to the path of sat means the son of RA who Indra let this Arrow one Arrow single Arrow go and kill him that was h and indrajit was dead raana gets mad then he understands
+
+[[14:33]] that his son is dead he goes to kill Sia whom he was waiting for for consent he goes to kill SAA suara stops him and all the rasas free that place when they see the enraged ra birupaksha is killed in the yudam sug kills Mah Ang kills mahapa that is when raana starts fighting with Rama and shoots the asra again where laksh wounds Rama again laments and who will go our great Ana Swami has to fly back so he brings the mountain twice he goes brings the mountain ra laka smells the fragrance from the HS gains Consciousness and then goes back and keeps the hill and that is when on the final day Indra sends a beautiful Chariot with the Chariot here
+
+[[15:27]] called maali and Rama stood on the Chariot I was valorously with full press fighting ran at that point in time uh ra uh when Ra was about to be defeated Rama feels I should still not hurt you I'll give you one more chance where all these chances were given the yudam happened at one point in time raana was so tired that the sarti for raana thought I should not leave my king just like this and quietly took took the Chariot on which was seated ra to one corner of the field that is when one of the most momentous occasions of yakam happens where s austa comes and teaches Rama the so this ad is an OD to Su deata and from now on we will be visiting a
+
+[[16:21]] beautiful Temple of suryanarayana Swami in dlur in Bengaluru and in the very presence of the the m m of su narayana for many many episodes together we shall have the unique opportunity to decipher internalize and relish the quintessence of namaskar dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

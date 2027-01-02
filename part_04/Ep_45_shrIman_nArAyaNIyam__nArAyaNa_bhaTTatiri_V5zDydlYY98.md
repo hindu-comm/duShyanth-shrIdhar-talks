@@ -1,0 +1,35 @@
++++
+title = "Ep 45 Śrīman Nārāyaṇīyam | Nārāyaṇa Bhaṭṭatiri | Dashakam 9 Shloka 7,8,9 & 10 Eng| Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=V5zDydlYY98)
+Duration: 16:38
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] s sh m foru
+
+[[1:44]] Ro Jan namaskar to all the ASAS in this dasakam we have been seeing brahma's questions as to where did he originate who is my Kaa how do I manage the creation have I been asked to do the creation what should I do thereby he went into Sam the last Anga of the Ashtanga yoga and started meditating upon parab that is when bhagavan appeared in his inner eye and said Brahma thereby here I bestow my powers on you when I say powers that so bhagavan does the largest sristy Brahma has been given the power to do srti within a certain radius within certain boundaries that is when the next comes the one who is revealed only through the delineation of the Vic text
+
+[[3:34]] so he says the one who is known through these TS Shri the one who is enhanced with your powers and your presence with the presence of mahalakshmi Shri this is a very special word because in our bhartia civilization any traditional lecture prach on our scriptures the speaker would say sh bhagan this is the first word with which we begin because we want to begin on a very auspicious note there is no other letter there is no other Nama greater than the letter word so we say so here who revealed by the inner meanings of the Vic text PR the one who is all powerful PR the one who has the ability to destroy our sins J victory victory to you Victory to you so we always say j j
+
+[[4:43]] when great compositions are also done J so Victory to you Victory to you this is how we announce so he says PR Brahma looks at bhagavan and says Victory to you victory to you it is because of your grace that I've been able to see you I have done so much of Fortune that I'm able to see you may you make my intellect give me that intellect that knowledge which you bestow on me should help me be capable of creating the worlds capable of creation of the worlds the one who is of immense respondence the one who has got such greatness th by Brahma protect me so this is one of the uh hyms Brahma stti that Brahma does toward words paramatma in the next schloka he
+
+[[6:26]] says now Brahma after having done the stti waits for bhagavan's reply that is when bhagavan says he VI VII VII means brah brah may you get what should he get that ability to create the worlds and its Creations without any obstacles so he says that ability that dexterity to create thereby Bagan says thereby take my blessings for all this to happen you need my blessings take my blessings do Penance again you remember in the previous same aial voice and said keep on doing now again bhagavan says do Penance again this thinking ability contemplate is very important that is why R
+
+[[7:47]] says is very important so he says do Penance again May there intense Devotion to me so there should be a lot of devotion he says thereby you meditate and show immense devotion towards me because I have the ability to accomplish everything we say whatever Bhavan wishes will happen I have the ability only when you meditate on me an iota of it will reach you as well saying these words you did make Brahma extremely happy so Brahma was made Happy thereby by this so says bat in this particular schloka in the next SCH he says
+
+[[9:18]] thereby Brahma having meditated divar for another 100 Divine years I've been telling you every schl you see 100 years 100 years 100 years take it as many years that will help you resolve a lot of mental conflicts the moment you take thousand is th000 10,000 is 10,000 11,000 is 11,000 that is going to give a lot of confusion to you and to your children so he says for another 100 years which is many many years having attained more than what was attained before what was what did he attain now because of he got that sh man it will give you a lot of selfconfidence and seated on that very but because of that he was not able to concentrate on what was happening
+
+[[10:22]] because he was concentrating on bhagavan he now realized after he opened his eyes that he had more tapal manobal he saw that the Lotus was also being tossed because of the violent storm now after so many years of penance he's very hungry he needs balam so he saysi he drank the waters around he consumed the air that is why in most of the commentaries when we read vant they sayak the one who consumed the waters the one who lived through air so air in itself is a nourishment water in itself is a nourishment so Water and Air were the nourishments to Brahma his powers having been due to enhanced due to proess due to Shi that is where the last schloka comes
+
+[[11:21]] now Brahma he did Tapas he saw bhagavan and his inner Vision bhagavan advised him to do more Tapas he did more Tapas and he f that his manobal andam had increased thereby he thought of bhagavan now he wanted to consume he consumed the waters and air what did he do next
+
+[[12:05]] then that Brahma with your grace alone having created the three worlds out of that Lotus itself he sat on the Lotus with that with the grace of bhagan remember bhagavan has blessed him with the ability to create with that ability from now onwards the prti this creation that we see of us of the yakas the Karas the gandharvas the animals plants all of this has to be created the one who bestowed Brahma with the powers to create this world where does he live Guru gur which isur you are full of kindness see batri is amazed at bhagavan because it is bhagavan who has created Brahma it is bhagavan who has given the ability to think to Brahma it is it is
+
+[[13:29]] it is bhagavan who gave the powers to Brahma to meditate upon him it is bhagavan who appeared in the Inner Eye of Brahma it is bhagavan who told Brahma hey Brahma now start the creation thereby so all these steps that we see though Brahma is involved it is majorly bhagavan's Grace why is he graceful he's full of Kara so Kara he's not an ordinary ocean that has salt potassium and other minerals he's full of kindness he's full of it is not the normal water it is a water of mercy so he says oh the one who of incomparable kindness protect me soon with your glances Guru so in deep deep compassion so you're soaked in compassion give me that
+
+[[14:34]] knowledge hey bav brah PR with your ability I will be able to create the worlds what did he create we often say Sur maybe he created all of us does talk about itas hints about it it says that Brahma in the form of a goat was placed happened then after that so what were all born the horses the Bine Ray the cattle all of that was born those animals with two sets of teeth upper row and lower row all of these were born so this is the explanation that we have Guru seek in deep compassion thereby bhagavan blessed Brahma how is the srishti going to happen next the C
+
+[[16:17]] n n n n n n Nay n Nay n IR now

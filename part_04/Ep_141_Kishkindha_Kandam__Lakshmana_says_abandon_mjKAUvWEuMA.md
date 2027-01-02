@@ -1,0 +1,39 @@
++++
+title = "Ep 141 Kishkindha Kandam | Lakshmana says 'abandon excess love for your good' | Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=mjKAUvWEuMA)
+Duration: 16:09
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar sh mahik namaha Rama and lakshana enter the kishkinta region rahma says laksha we must proceed towards the Pampa saram Puma Lake in this process Rama also describes the agony that he is undergoing one because of the separation from his dear brother bhata later in yudam 2 while speaking in front of all theas he says his separation from bhata has caused him so much of pain he reveals this in many many places on one hand and on the other he says now I'm separated from my beloved sitha too as he speaks about his separation from sitha he asks laksha how what will I go and answer my father-in-law janeka what will I go and answer my mother kosala if she has to ask about
+
+[[2:46]] the whereabouts of my dear wife her daughter-in-law Sia lakana forget my father-in-law and my mother even I feel so heartbroken and helpless without my dear SAA further to substantiate his Agony his vat he
+
+[[3:27]] says lak see when I see the Poland that comes flying in the air that is being dispersed in the air from the blossoming lotuses of the ponds nearby I'm reminded of sa
+
+[[4:00]] why should he mention the polands of only the Lotus there were other flowers lilies many other flowers our stas stavas when they talk of mahalakshmi they associate everything of her with the Lotus Padma PR Padma padim Padma Padma pad padag Gand so she she her face is like the Lotus her eyes are as if the lotuses have blossomed within the lotuses she wears the Garland of lotus her Palms are as soft as the Petals of the lotus the Lotus like Palms hold uh the lotuses in their hand she sits on the Lotus she is pad herself because Sam says highest category amongst women are called padini because their hair will also smell like the blossoming
+
+[[5:06]] Lotus so Padma padam this particular flower is associated completely with mahalakshmi who is
+
+[[5:27]] mAh she is thata is that mahalakshmi so naturally Rama is reminded of SIA whenever he even smells or sees the Poland of the blossoming Lotus dispersed in the air then he says when Royal people especially the princes who have grown in a very luxurious environment if they have to walk in the afternoon they will never walk Under the Sun they will keep searching for the shade of any tree or any building so if there are buildings and there is shade they will always walk in the shade especially I'm not saying others won't search for the shade especially the children who are brought brought up in a royal family like how the princes always go in search of shade
+
+[[6:24]] of buildings or trees while they walk in the scorching Sun Rama says see the breeze vou is also searching for shade which means when there are tall trees giving shade they're also spread across in all directions they're giving shade vuda will move between the gap of two trees this is true even in our basic architectural knowledge when some of us go to large temples you will notice however be the weather outside let's say is cotching hot but if you stand between the gaps of the rajagopuram so there is a foot there is a foundation of the rajuram and you stand you will feel the air why it's tunneling effect when air comes from all directions and then goes between the Gap
+
+[[7:17]] it cools the intensity is high so when there are trees in between V bhagavan goes obtaining the shade as well as giving cool breeze so cool breeze is good why is Rama complaining meaning Rama says when I sense this C Breeze it gives me pain because in shast probably even in Shar shast when the man is separated from from his wife those objects or possessions which are extremely auspicious in their Union become the cause of the agony let's say the married man is entitled to use chandanam sandal paste the same sandal paste will start smelling obnoxious when the Beloved is not there who says it jadea the very famous poet in G says that smell of the sandal paste will be
+
+[[9:10]] obnoxious to a man or the woman who separated from their counterpart same is the case with the cool nectarine rays of the Moon which will be burning their beloved during separation same is the case with cold breeze so Rama says when I see the poen grains dispersed in the air it reminds me of satha when I sense the Cool Breeze that comes between the trees I'm reminded of satha he says if I see and smell the lotuses and then the breeze I'm actually feeling SAA who is associated with the Lotus and also Cool Breeze is actually quietly breathing in and breathing out behind the trees ing herself lak can you go search for Sia lak wonders what has
+
+[[10:04]] happened to my brother now this is what does then he says here comes the commentator's comment very interesting take he says shastram says if the pabas sense the presence of paramatma they are worried they are afraid the air that you see moving is moving because they are worried they are afraid of why does the Sun come in the morning every day at the right time set at the right time he's worried about an or Indra they all afraid of paramatma so V an Indra they all afraid ofatma who is that paramatma now Rama but Rama is now afraid of Vu shast says Vu is afraid of paramatma but in ratar raama is afraid of Wu because in sharam in love
+
+[[11:20]] in Romance he's sensing this air as causing or instigating Agony in him while he separated from SAA Nish what brings happiness to others did not bring happiness to Rama then comes another then he says this air that is filled with everything associated with the Lotus lak is torturing me but one thing lak people say that this Air Breeze that carries everything associated with lotus will cause bring ousness sh it will remove Agony but somehow it is giving me Agony I don't know why maybe I may be able to gain what I have lost maybe that is the greatness of this P the place where the Puma Leakes and where the Puma forests saying this while his case laksh says
+
+[[13:13]] first abandon this abandon this excess attachment or love that you have for your people who are related to you beat your wife or brother or your parents love is badama see very interestingly wmik uses snam in samk means that which is greasy which is a lubricant which is greasy is called snam so any lubricant is a SN especially key is treated as SN all oil is treated as SN because they are very greasy the other meaning of snam is that which is greasy like love so love is also greasy because if I love my child my child loves me that attachment is also sticky in nature so that love is also called snam so anything which is greasy snam like a lubricant love is
+
+[[14:22]] also called now he uses this in both the context he says says abandon that excess love that you have for your relations let us take even a bit Weck when that is used in a lamp to light and you have excess oil that excess oil will make even a b Weck burn so this is the effect of Having excess of love or lubricant so excess lubricant will make even a wet Wick burn excess love for your relations may actually make you weak so Rama first abandon this excess love says lakshana will Rama abandon is it so easy for him to forget Sia or forgetting Sia is what laksh meant no next episode for more details dear astia reader I'm happy to be author in a two-part book on the
+
+[[15:31]] ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

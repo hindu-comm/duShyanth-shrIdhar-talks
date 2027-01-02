@@ -1,0 +1,35 @@
++++
+title = "Ep 54 Śrīman Nārāyaṇīyam| Nārāyaṇa Bhaṭṭatiri | Dashakam 12 Shloka 8,9 & 10 | Eng| Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=djWnx3pqC80)
+Duration: 15:54
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:22]] SRA ManUp sh as for
+
+[[1:53]] PR man sh the brah namaskar to all theas we have been seen how bhagavan took the avatara of V when different parts many parts of Mother Earth bhumi were submerged in the unnatural floods coaxed and caused by the very Tyrant brother of hya kashu the son of diti and Kapa called as Haka swua Manu went in the presence of Brahma swu and complained Brahma who thought of the L feet of the Lord was equally in trouble and distressed from his nasam from his nostril emerged as a shishu Kari as an infant wild boore then that wild boore took the size of a Kumi of an elephant then shatra that is to the size of a mountain he tore open the clouds with
+
+[[3:23]] his tail standing upwards with the hair red dark red hair all over his body in a horate state with a gor g g g sound he was being praised by the Ries for his presence then in order to spot the assura and kill him and thereby uplift those areas of Mother Earth who which was forcefully submerged in the Deluge Waters he took a plunge what happened next thereby entering the waters these Waters of deluge Kal that had so so many waves it looked as if there was a chain of waves we know waves never end as we see one wave touching our feet the next wave will come so it looked like a chain of waves a chain of waves Sak as he took a plunge he saw
+
+[[4:51]] alligators so he saysa when a group of of whales they also started whirling around that time bavan with his Lotus like eyes in the form of a Kari as a wild boore started Searching For Those portions of Mother Earth which were submerged so he says ATI is Mother Earth a you started searching her in all directions how ra with the frightful Roar that sound see the sound of bhagavan is very important because when he emerged as we
+
+[[5:58]] say with the sound of so and are vs and consonants there by giving rise to knowledge so even a sound carries so much of importance when he breathes in and breathes out we say that is where the of the vas emerge so with the world whales going going around vum he searched fortii with a frightful Road even those creatures or beings which were living even below thatan they got frightened they have never heard of such a sound at high disciple so they were all threatened then what happened
+
+[[7:17]] he called buii by various names when you read n n you will get to know the dictionary as well vuda wasati mahi kma these are the words that he keeps using for buii here he says having seenam after having seenam that particular wealth giving V Mother Earth at the bottom of the by the wied assura so there was a wicked assura who was found in that particular place is so in that particular place of he spotted parts of Earth which were submerged by that assura so bhagavan was able to spot it you took that form of a wild Bo small one he came now he became huge ignoring those asuras who would cast cause hav you were born as so you looking at you uplifting those
+
+[[8:41]] regions of Earth which were submerged looking at this now looking at that other Ries were startled they they they said what is happening we are seeing a Wonder here because one of the earliest Avatar that time so it is believed that these wild boes have some extensions like damra they look like tusks of an elephant they say that this is like the teeth so these Damas he says D Sal he lifted Mother Earth so this lifting of Mother Earth happened Dam so he quickly lifted now what happened after that next comes the 10th schloka the last schloka of this dasak
+
+[[10:07]] in the sportive form of a bore Atma with a vastly expanded body emerging from the ocean see you're emerging from the ocean lifting those parts of Earth which were submerged imagine vaha in his State lifting so he says adik emerging from the ocean now we have to remember when I say ocean it doesn't mean necessarily saltwater ocean it means something which is of marshes it looks vast so bhagavan emerged this is where I need to remind you of two incidents in ramay when Mara the relative to raana comes in the form of a gem studded golden deer to satha Sia is of course fascinated by the deer she tells Rama Rama please get that deer fetch that
+
+[[11:06]] deer for me raama agrees that time lakshana wants he says see this looks like a a ploy of the rakshasas because if you see this particular gem studed golden deer when the other deers of the forest sense that there is a deer around they come closer to this smell and run away in fear because there is a rakasa shaki in this deer this is not an original deer it could be Mara my dear brother and sister-in-law beware do not ask for the deer so what do we see when mariaa came as a gem studded golden deer internally he thought he was still a rakasa externally alone he came in the disguise of a deer on the other hand let's come to vatar when bhagavan was
+
+[[11:55]] born as vaha took the avataram of vaha the remaining pigs in the world the boes in the world they sense that there is a new entry as they came to the new entrant they immediately smelled this pig and started hugging in contrast with the incident of ramayana where maricha came as a deer the other deers smelled and ran away what does this indicate when bhagavan came as a boore internally too he thought that he is a v he did not have the gam that I'm paramatma in his SW too he thought he was a dear unlike Mara who thought he was a rasa so that is why andal says manri in the Tam language what does manri mean that means the one who does not have abim the one who doesn't have
+
+[[12:46]] that abim that I Amma has come ASA no in his Creation in hisat he thought that I'm like any othera this Simplicity access ibility is what makes bhagavan truly a bhagan so here it is said when he emerged with those parts of Mother Earth that were already submerged there lifting up the Earth AB so he lifted up that particular part of Earth which was already submerged which was caused damage by haka dasra like how a certain blade of mush grass is lifted through the Tusk of vaha see the point is bhat says this was not a herculian task for bhagavan to lift those parts of Earth which were submerged he took it as a child's play that is why one of the poets says like
+
+[[13:54]] how T to a tuber to Crescent moons were attached look bhagavan's face it seems and then he lifted Earth it was just like a child's play like how a child would lift a toy bagavan lifted parts of Mother Earth that were submerged won't you remove the diseases that have been tormenting me now that you have lifted parts of Mother Earth which is a herculian task like a Child's Play for you to remove my ailment for you to cure me will that be such an arduous task bhagavan so he keeps pleading to Krishna vasuda like vaha who protected Earth please protect me as well
+
+[[15:26]] Nam n nay n n n n n n n

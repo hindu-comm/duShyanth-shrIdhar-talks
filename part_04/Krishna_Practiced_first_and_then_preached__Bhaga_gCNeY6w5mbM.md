@@ -1,0 +1,107 @@
++++
+title = "Krishna Practiced first and then preached!! | Bhagavad Gita | #dushyanthsridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=gCNeY6w5mbM)
+Duration: 29:29
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] Practice what do you ask him what you do be questions to us play my phone doing this lectures we have listened we are all at the doctorate level practice what you preach second standard moral science lesson okay in practice what you preach what comes first practice or preach stand up on the bench I don't know practice what you preach in the order of precedence which function comes first eat what you cook what comes first cook then only comes eat you should not go by the sentence eat what you can eat eat what you cook first you have to cook and then only eat so in this order cooking comes first followed by eating so cook what you eat practice what you
+
+[[0:48]] preach what comes first preach next comes practice this is absolutely against our Bharatiya ethos our acharyas never preach first and practice later they practiced first preached later so they always ended up preaching what they practiced it should be the reverse preach what you practice first you practice then you preach that is why the shlokam says swayam acharyate yes ma you should end up following what you've been preaching and then you have the ability to tell others do this do that so in acharya should practice first when did Krishna become an acharya Gita acharya he became at the age of 62 or 89 [gasps] so he preached when he was 62 or 89 but
+
+[[1:42]] he should have practiced that first to become a jagatguru or jagatacharya the one who delivered the essence of upanishads called Gita he should have practiced first where did he practice this is our topic today. Did he practice or not? So, let us go a few incidents. Some of it will be philosophical. I will try making it as engaging not to the level of Premji. She had the ability to make very complex things simple.
+
+[[2:14]] I too have been doing that. If I make everything simple, then they will not call me a vidwan. Certain things to be should be overhead transmission OHT. Then only oh, he's a vidwan. See, some things we didn't understand. That means he's a vidwan. [laughter] Don't worry.
+
+[[3:15]] If you end up listening to a traditional rendering of the essence of the Bhagavad Gita, this is a dyana shloka. So, what does this dyana shloka say? It gives a beautiful imagery of Mahabharata Yudham. Bhishma Drona Tata, the banks of a certain river. One was Bhishma, the other one was Drona. Bhishma Drona Tata. [[3:41]] Jayadratha Jala, in the river that was blood hued, red hued as the blood was of Jayadratha. Jayadratha Jala.
+
+[[3:51]] Imagine the banks to be Bhishma and Drona. The water that meanders is not simple waters, it is the blood that oozes from the body of a person called Jayadratha. Gandhara Neelotpala. In that red color meandering river is a beautiful blue lotus that is attractive to the eyes. [[4:14]] Appearances are always deceptive. Gandhara Neelotpala, Shakuni is that flower.
+
+[[4:21]] Shalya Grahavati. There is a crocodile called Shalya. Kripaena Vahini. That pushes it forward is Kripa. Karnaena Velakula. Karna stands as boulders here and there. Ashwatthama, Vikarna, Ghora Makara. There are other alligators like Ashwatthama, Vikarna, Duryodhana Vartini. That which pushes through the current forward is Duryodhana. Look at that Mahabharata imagery.
+
+[[4:54]] But there was a boat that helped the Pandavas cross from one bank to the other. Sotirna Khalu Pandavai Rana Nadi. This Rana Nadi, this river of bloodshed, Pandavas were able to cross safely with alligators, crocodiles with attractive blue lotus such as the Shakuni and the blood of Jayadratha with Bhishma and Drona on the banks who Kaivartaka Keshava. Because Pandavas had a ferryman called as Krishna.
+
+[[5:28]] He was able to safely take their boat from one end to the other. So, Krishna forms the Jagatguru, the Jagadacharya concept of Shri Mahabharatam. But he practiced what he preached. He preached 700 shlokas, 18 chapters. We have close to 127 commentaries to Bhagavad Gita. [[5:51]] Even Krishna will be confused. Each Acharya will say Krishna says this. Krishna, oh I do I didn't know.
+
+[[6:04]] Just like that I said. Page after page, Adi Shankara comments, Anandatirtha comments, Ramanuja comments, Vedanta Desika comments, Paishacha Bhashyam, Hanumanta Bhashyam, 127 commentaries to Krishna's utterance in 1 hour 25 minutes. 700 shlokas, we have 125 commentaries. Now, what do we do? That is when we need to understand whether he practiced. When did he practice?
+
+[[6:31]] He practiced even before he was born. See, in many families, if you ask, "Oh, is this your son? What does he do?" Channa had done three. None I surely listen to him. That's a very unsafe statement. Others should listen. Mother, automatically she has to listen. [[6:57]] You know you you know you know the greatness of my son? There will be one Vaibhavam attached.
+
+[[7:03]] While I was carrying him, I used to listen only to Mukari. I used to listen only to Nilambari. So, the mother tries to tell that the talent that is seen or unseen in the son has been coming even before he touched Mother Earth. So, Krishna has to end up being an Acharya even before he was born. When what way did he practice? [[7:30]] We know about a Raja called Anakadundubhi. Have you heard of Anakadundubhi?
+
+[[7:37]] Who is Anakadundubhi? Very good. Vasudeva's birth certificate name is Anakadundubhi. If you go check his certificate, St. Martha's Hospital. Anakadundubhi in Madhava Panchakam Utukadu Kavi says, "Hari Hari Madhava Madhusudana Jaya Anakadundubhi Bhagapate Anakadundubhi." Because when this child when Vasudeva was born as a child to his parents, it seems that the celestials were so delighted that this man is going to bear Paramatma as his son.
+
+[[8:20]] So this man's birth should be equally celebrated and they started blowing the trumpets and the other auspicious musical instruments such as Anaka and Dundubhi. Since that was played, he was called Anakadundubhi. Later, his friends made fun of it. What name? Yeah. Anakadundubhi. Then he searched and found the name Vasudeva to be very attractive and that is why Anakadundubhi aka aka Vasudeva.
+
+[[8:52]] So Vasudeva became his name. This Vasudeva had many patnis. And all the girls were from the same family. A feedback system was arranged. How is he? They said, "Achcha hai." So immediately in Kamsa's family, they decided let us get this lady also married to him. Her name was Devaki. [[9:17]] So Devaki was married. And Devaki and Vasudeva were made to sit on a chariot.
+
+[[9:26]] And you know, did I How many of you came to MLR? Okay. Did I talk about Janavasam that day? No, I'll not repeat it because if I say, they'll say he's repeating. So, I have to keep checking every now and then. So, in Bharatiya [clears throat] marriages, we have this concept where prior to the marriage, the Muhurta Kalam, on the previous day, the boy is made to sit on a vehicle, traditionally in the '60s and '70s, in a large Ambassador car [laughter] with cellotape that was useful in putting the roses on it. And then the boy would be made to sit.
+
+[[10:09]] And that would be going on a small slow procession. Like our Silk Board Junction. Slow procession, it will be taken. See, this we call with different names. We call it Barat, Janavasam, and so on. This is not a part of the Vedic ritual. If you have to strictly go by the scriptures, this is not required. But this was done as a social understanding because it was an easy way to check if the boy is genuine or not.
+
+[[10:39]] If the vehicle goes slowly, some lady Oh, you are getting out of the car now. He is my husband. I'm getting down on the other So, it was a background check. Today, we have various ways, mutual friends, LinkedIn connections, all that we can do. So, when Vasudeva and Devaki were made to sit on the chariot, the only person whom he showered love, otherwise he was a tyrant, was Kamsa. Kamsa extremely loved his sister Devaki, and he said, "I shall take the pleasure of riding this chariot." And he took to the reins and started riding the chariot.
+
+[[11:22]] That is when an Ashariri Vakyam said, you You must have heard this in Bhagavatam multiple times from Prema Pandurangji herself. An Ashariri Vakya Vak said, "Oh, you fool! walk walk said, "Oh, you fool." He didn't take the name. Fool Kamsa at that. See, at times we know what we are inherently called. [[11:47]] Hey moodha. The one whom you are carrying in your chariot, her ashtamo garbham the eighth fetus shall be the cause of your death.
+
+[[12:00]] Till now he was showering love on her. "What should I buy for you? Louis Vuitton? What is that that you want? Please let me know." With a baritone and that accent. But when the moment he knew that she, in a way, shall be the CAUSE OF HIS DEATH, HE TOOK THE SWORD from his cupboard, pulled her by the hair and was about to chop her. Had I been in Vasudeva's position, I would have run.
+
+[[12:26]] Because I have other ways. See, it's a many-to-one function, Shakti. So, why should I bother? But Vasudeva said, vrajans tishthan pad ekena yathaivekena gachchati yatha trnajalukevam dehi karmagatim gatah My dear Kamsa, see, you want to kill her, which means you want to kill her body. HER BODY SHOULD BE PERISHABLE AND should be perished. [[13:02]] But haven't you learned as much as I have that the shariram is different from the atma and the atma is not perishable and it is eternal?
+
+[[13:14]] Haven't you had the knowledge that the body is perishable and that is decomposable, whereas the atma isn't? So, what are you going to kill in her? The atma or the shariram? Like a worm that moves from says "Trinam means grass." So, from one trinam to the other, the worm moves. So, IT IS THE WORM THAT moves and the blade of grass that changes. What remains constant is the worm. What changes is the BLADE OF GRASS. SIMILAR to that is the movement of the atma from one shariram to the other. Don't you know that?
+
+[[13:56]] So, he was explaining the concept of jivatma and shariram patiently to the man who was about to kill. Patiently, comes as it. He explained. This is when Narayana liked him a lot. He said "See, when I am going to be born as Krishna in the ranabhumi called Kurukshetra, when everybody is ready to SAY 1 2 3 AND WE KILL EACH OTHER, I am going to patiently explain karma yoga, gyana yoga, and bhakti yoga.
+
+[[14:29]] My father should be similar to me. Look at this man. He's as similar as me. So, if I have to be a jagadacharya called gitacharya Krishna, my father should be similar to me. So, I choose him as my father. He practiced first and then preached later. So, choosing his father itself was a quality of jagatguru. [[14:57]] Next, when see shastram says matru devo bhava, pitru devo bhava.
+
+[[15:05]] But, when you have similar sounding words in Samskritam, you arrange them in akshararashi kramam. Pa pha ba bha ma. Pa comes first, ma comes later. So, pitru devo bhava, matru devo bhava should have been the order. But Vedam says Matru devo bhava and later Pitru devo bhava. Why? Because Apastamba says Mateti eke Mateti eke. [[15:33]] There is no one in this world to a child, be the daughter or the son, who can equal the mother.
+
+[[15:42]] If if at all, I'm sure the elderly people here have visited Gaya to do Shraddham. You will end up offering more pindams for your mother than your father. Shastram says Mateti eke Apastamba goes to the extent of saying, if you read Apastamba Sutras, you'll know, in case your father lacks good character, not a man of good character, Apastamba says you can send him away. Chase him out. He lacks character, chase him out.
+
+[[16:13]] Apastamba Rishi says, in case your mother is He gives a case scenario. In case your mother lacks character, even then, you have to propitiate and seek blessings of her because there is no equivalent to the mother. Mateti eke Mateti eke. That is why Adi Shankara, despite becoming a Bala Sanyasi, when his mother Aryamba passes, he offers his tribute through a Stotra Grantham called Matruka Panchakam.
+
+[[16:41]] Astam tavadiyam prasuti samaye durvara shulavyatha nairuchyam tanushoshanam malamayi shayya cha sambhuti sari. What a beautiful presentation of what a child means to the mother. Astam tavadiyam prasuti samaye Shankara tells Aryamba Mata, while I was housed in your amniotic sack, durvara shulavyatha, haven't there been moments in the gestation period, probably in the second or third trimesters, where you felt a shooting pain as if somebody is pricking through a trident. Durvara shula vyatha, it was me, Mata.
+
+[[17:22]] Nairuchyam tanu shoshanam, just because I was born later, your sufferings did not end there. Shayya cha sambatsari, I was sleeping next to you on the same bed for 1 year, passing my stools and urine right next to you. Mala mayi That time, Mata, you didn't even close your nose and say this is obnoxious. [[17:48]] You treated me with so much love, Mata.
+
+[[17:51]] But when your atma leaves your body, I am not there next to you, Mata. Astam tavadiyam prasuti samaye durvara shula vyatha nairuchyam tanu shoshanam mala mayi shayya cha sambatsari ekasya api na garbha bharam viditaha, says Bhagavatpada. So, Mata becomes so important more than the pita. [[18:16]] What did Bhagwan have to practice? He had to practice matru vakya paripanam.
+
+[[18:21]] But first, in Ramavataram, he did pitru vakya paripanam. He took the 40 watts bulb instead of 100 watts, which is matru devo bhava. He ended up doing pitru vakya paripanam at the age of 25. See, when he had mastered the scriptures under the grace of Vasishta, with that knowledge, he was able to understand the importance of his father. [[18:43]] The moment his father said at the age of 12, "Leave, go behind Vishwamitra." He went. At the age of 25, his father said, "Go to the forest for 14 years." He followed. Pitru vakya paripanam Ram, great, at the age of 25. But greater than pitru vakya paripanam is matru vakya paripanam. Did Bhagwan do that? He
+
+[[19:00]] did that. When? In Krishnavataram. When? The moment he was born. So, what is the comparison? KRISHNA LISTENED TO MATRU DEVO bhava matru vakya paripanam the moment he was born. Rama listened to his father Pitru Vakya Paripalanam when he was 25 years. Who practiced it better? Krishna. What did he do? The moment he was born Ambuja Ikshanam See the shloka of Bhagavatam is absolutely captivating. Tam Adbhutam Balakam How was this boy? Extraordinary boy.
+
+[[19:38]] Imagine inside the cell 301 Mathura jail. Vasudeva alone is witness to an Adbhuta Balakam. He doesn't have some person next to him. Imagine there is such a big auditorium. Somebody's singing for 2 hours. There is only one person in the auditorium. There are concerts like that. [[20:02]] One person. And the musician has to look at that person and sing. That person won't even have the gap to scratch his nose because there is only one person.
+
+[[20:13]] Same is the case in Mathura jail. Vasudeva was absolutely flabbergasted. He was He did not know how to express his the amazement, but he had nobody. Tam Adbhutam Balakam For this Balaka Shabdam there is a beauty. Balaha Kah Yes Yes Sa Balakaha. This is one Vyutpatti. Balakam generally means a little boy. [[20:38]] But this is not what Shukam meant.
+
+[[20:41]] Balakam Kah means Brahma. In Samskritam Kah and two dots Kah means Brahma. If you If you say Kah, Brahma will come. Present, sir. Kah is the other name of Brahma. Brahma has many other Paryayavachaka Shabdam. Virinchi, Chaturmukha, Vidhi. Easiest is Kah. Kah Brahma. [[21:05]] Balaha Kah Yes Yes Sa Balakaha. Then he was born to Devaki and Vasudeva from his nabhi kamalam arose lotus and on that lotus was seated Brahma. How big was the boy balakam al pathek you use the suffix in samskritam to denote that the boy is extremely small extremely small boy head neck chest thighs leg two hands behind in that one there is one small chakram and there is one small
+
+[[21:34]] shankha. matchstick like gada small lotus such a small boy in that small boy small nabhi from it arose one small lotus on that lotus was seated the four-headed bumblebee sized Brahma. So Devaki when she saw her son she was amazed. She thought she produced the son alone. She did not know she had a grandson as well. [[22:02]] She became a mother and grandmother at the same time.
+
+[[22:11]] The boy had beautiful pet eyes that were akin to the petals of a newly blossomed lotus. Adbhutam balakam ambujekshanam Chaturbhujam in that small form of the Bhagavan he had four hands. Shankha gadayudhayudam he had the ayudams and on his chest was Devaki was able to zoom and see. [[22:38]] Shrivatsalakshamam she saw shrivatsam the mole seated on which was Mahalakshmi so she became a mother-in-law as well.
+
+[[22:48]] See all my all in one. Shrivatsalakshamam galashobhikaustubham Next to Mahalakshmi was the Kaustubha the precious gem that the Lord adorns. Why was this Kaustubha gem placed? Because Mahalakshmi had to be engaged. How long will she keep sitting? [[23:12]] So, the easiest way for the man or the woman, the young man or the woman is to give a mirror next to them. They'll keep looking.
+
+[[23:25]] He was adorning the yellow silk.
+
+[[23:49]] Now, Devaki as a normal mother, she was petrified. She said, "See, there is CCTV here. What if Kamsa catches a glimpse of you, extraordinary child with four hands, 32 teeth with ayudams, kamalam, Brahma, Mahalakshmi? He may come and harm you." SO, SHE SAYS,
+
+[[24:22]] I am As a mother, I'm extremely delighted to see you, Bhagavan, with 32 teeth. I shall do. With four hands, with Mahalakshmi, with Brahma, but my brother can't take this. Please, upasamhara, my dear son. Whoever be you, keep those two extra hands in the hiding. [[24:49]] Throw away those weapons. I don't want 32 teeth. No, I will wait. So, the moment he heard his mother, the boy took he heard his mother, the boy took each of his tooth, threw them away, threw the ayudhams, hid his two hands, and gave a smile that was so mischievous enough with no teeth and said, "This is how you wanted me to be." Vedam says, "Matru devo bhava." Matru
+
+[[25:20]] devo bhava. Did Rama follow? Indirectly, yes. Directly, he followed his pita. Who followed his mata? Krishna. So, he practiced first matru devo bhava and then became Jagadacharya. So, he practiced matru devo bhava. Now, the next stage in Krishna avataram. [[25:44]] Yogamaya tells that the baby has to be swapped. This baby has to be kept in Gokulam.
+
+[[25:51]] Number 104, Gokulam cross street. Gokulam. And the girl child born there should be brought here. Vasudeva agrees. He had no other choice. In the middle of the night, he takes Krishna to Gokulam. But, there is a problem in Gokulam. How will he reach Gokulam? It's a GPS. Vaikuntha loka mani mantapa marga dayi. [[26:14]] If you have to go to Vaikuntham also, you need GPS.
+
+[[26:18]] Because who will advise the atma HOW TO GO? SO, somebody has to show the path. [clears throat] That is when the acharya says that there is a village deity. We call it grama devata. And in many, many villages across Dakshina Bharatam, you will see the grama devata holding a sword like this with a huge mustache being venerated by the folks of the village.
+
+[[26:47]] They are vigrahams, acetana. But, the moment Krishna was born, everything was magical that So, these Achintya Vigrahas of the Grama Devata holding the swords attained Chaitanyam for a moment and their swords which were held straight turned like this and became arrow marks. So, Vasudeva was guided through the gullies of Gokulam this way. Go this way because it was already pouring cats and dogs.
+
+[[27:18]] There are at least cows and calves. So, he had to be directed. He went there and he took the girl child, kept this boy child and came. Now, the beauty is when he left the jail premises of Mathura, how was it? He was in fetters. He was tied with the iron shackles. [[27:43]] The moment he held Krishna who was born to them in his hands, the shloka says,
+
+[[28:03]] The moment he held the newly born Krishna, his child in his hands with fetters that were tied, iron shackles that were tied, they unfettered. They Those shackles came off and they fell on the ground. The Acharya asks, "What is so surprising Krishna? Because you are the Acharya who's born to remove us from the shackles of karma. Will it take time or efforts for you to remove these shackles or fetters made of mere ferrum or iron?" So, the moment he Krishna was held that Karmabandhanam was taken.
+
+[[28:41]] So, he practiced because he tells in Bhagavad Gita, Sarva Dharman Parityajya Mam Ekam Sharanam Vraja. Aham Tva Sarva Papebhyo Mokshayi. I shall ensure Arjuna that your sanction karma and product karma your accrued karma and the karma that you're experiencing now shall be annihilated. If he has to annihilate that karma, he has to practice that first. So for his father, he was able to take him off the iron shackles. How long will it take for him to get us off of the karma shackles?
+
+[[29:11]] He practiced as Jagadacharya first. So be it Matru Devo Bhava, be it the choosing of the father Vasudeva, be it removing the fetters of the shackles that he held Krishna was a Jagadacharya who practiced first and preached later.

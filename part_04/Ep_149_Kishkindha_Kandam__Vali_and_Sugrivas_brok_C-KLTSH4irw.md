@@ -1,0 +1,41 @@
++++
+title = "Ep 149 Kishkindha Kandam | Vali and Sugriva's broken relationship! | Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=C-KLTSH4irw)
+Duration: 15:12
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar sh mahadik namaha Rama and lakshana who had reached the rimuka parvat who had spoken to Hanuman were escorted by Hanuman to the place where sugriva was hiding Hanuman tells sugriva do not worry sugriva the people who have come are great warriors they are the sons of the great King dashara come out talk to them so in that initial meeting lakshana projects as if Rama was performing sharanagati to sugriva seeking his Mercy intervention in fetching SAA back from the clutches of raana at that point in time we had discussed whether it was just of Rama who is seen as paramatma incarnate to have performed sharanagati to A Primitive V called sugriva we have given
+
+[[2:40]] reasons such as the mother or father demonstrating activities for their children how an activity should be carried out to demonstrate the concept of sharanagati seeking somebody's help and to also tell how sharanagati should not be performed to a person who is less powerful who less knowledgeable than the person who's performing sharanagati that said Hanuman narrates the life history of Rah this is where hanuman's process begins from then on time and again he has had the opportunity to describe rahma's life history
+
+[[3:47]] V sh
+
+[[4:55]] so likewise in each of the important incidents in Rama have been beautifully strung in such composition this is just one there are many so Anan starts singing praises about Rama's birth Rama's marriage Rama's good Brotherhood with his brothers he stresses on that because sugriva didn't have one such so all this was described to sugriva and then finally Hanuman concludes this is the state in which Rama is he came to the forest with his beloved wife his beloved wife has been abducted by raana underline why because sugriva knew about Wali his brother and knew about raana rahma's enemy and knew about the friendship that his brother Wali had
+
+[[5:45]] with raana so Hanuman beautifully conveys all of this then he starts narrating the life history of Vali the relationship what Vali had with sugriva it is largely believed that Vali daara sugriva and vanar who were brothers were born as the grace of Indra and Surya It is believed for example indra's inent Grace led to the birth of vanani sua's inent Grace led to the birth of sugri so in a way Bali who was a van was treated as Indra Putra and sugriva who was a Vana was treated as suya Putra later we will see how sugriva kills swali suya Putra kills Indra Putra why because paramatma shriman narayana as Rama has sided with sugriva therefore
+
+[[6:56]] the defeat of Vali was inevitable the river this happens in Shri mahabharatam suya Putra is karna Indra Putra is Arjuna there Krishna paramatma incarnate Krishna signs with Indra Putra Arjuna and defeats the suryya Putra karna in Mahabharata suryya Putra Kara is defeated in ramayana Indra Putra is defeated inday paramatma sides with suya Putra sugriva in Mahabharata paramatma Krishna sides with Indra Putra Arjuna so you should understand the similarities and the differences between these two large epics now these two brothers seem to have lived very happily showing good signs of Brotherhood in kishkinta Bali was the reigning King sugriva was his fervent
+
+[[7:57]] brother servant and minister it did so happen that due to the infactuation that Wali had for a woman was excessively beautiful we are not aware of what that lady's name was but she was excessively beautiful and uh Vali cast his eyes on her and was enamored by her beauty but the sad part was the same lady also had uh uh her beauty uh which was described and uh which was largely pried by another person and this demon was called as mayi mayi was the son of a demon called Maya Maya had two sons mayavi and dundi this Maya we was head over heels in love with this lady as much as V was so Vali and Maya had an altercation that became a tussle that became a big dwell
+
+[[9:08]] Mal as they started fighting they were very strong people as they started fighting they slowly reached a cave and as they entered the cave fighting each other as he was fighting Wali told sugriva sugriva I am going to fight fiercely with Maya I don't know who will win it could be him winning or me winning but in case I noose this man will cause excess trouble to you to the citizens of kishkinta so you may kindly cover the opening of the cave in case you find me losing this Mal sua with his retinue religiously Waits outside the cave praying sincerely that Vali should win the dandut but they hear a huge Cry of Wali the moment W's voice is heard by
+
+[[10:13]] the retinue and sua they all assumed that Vali would have died because that was the tone with which he yelled so they were worried if Wali himself one of the best warriors known during those times had to face defeat at the hands of mayavi what will the state of them and the subjects be so sugriva covers the opening of the cave with a huge Boulder and comes back to kishkinta while they were all mourning over the death of Wali the ministers and the subjects come and say uh sugriva you have to now take the Reigns of this Kingdom we need a leader in W's place you have to rule sugriva like how we have those uh political statements these days I did not want to come to the
+
+[[11:05]] position my party men asked me to take up this position so does sugriva so he becomes the king of kishkinta while he was ruling the kingdom one day Vali enters the sabam manapa all of them were surprised you may you may assume that they were thinking he was a ghost no he was very much in flesh and blood Vali was Furious seeing sugriva Seated on the simhasana those two brothers who were so close to each other one doubts the other he says sugriva you were waiting for me to get defeated you were in fact waiting for an opportunity to make me or see me die within those walls of the cave that is why you covered sugriva tries just justify he
+
+[[11:59]] says no brother we all assume just not me the entire Revenue renue thought that you had died that is why we covered the cave and I was reluctant to take over the mantles of this particular Kingdom but because without a Raja it becomes aakam there is no Raja so they should they should not be a position to kishk which was once ruled by you where there is no King at all so I have assumed the role of the king I am ready to give the uh position of the king and the kingdom back to you w said do you think I've come here seeking arms from you Biga from you that time sugriva performs sharanagati to Vali sharanagati can be performed for a reason in Bali was more powerful so
+
+[[12:46]] all those conditions sufficed so he said my dear brother please accept my unconditional surrender I have no evil thoughts against you please take back the king position and the kingdom
+
+[[13:14]] but W does not pay attention or heed to sugriva's request and sharanagati request especially so he discards him he says you've been excommunicated you have to become a par you are no more a person who belongs to this particular Kingdom um sugriva exits the kingdom but one thing which was very sad while sugriva was excommunicated Vani holds back sugriva's wife Ruma in his clutches so a daughter-in-law brother's wife should be a umed as once's own mother or sister or daughter but Wali being a man of very little character or bad character does not Accord that respect to his brother's wife and holds her in his clutches and excommunicates his brother
+
+[[14:17]] alone what does sugriva do after that was he helpless did anybody come to his rescue more in the next episode dear itia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www .
+
+[[15:00]] dad. g/ books namaskaram

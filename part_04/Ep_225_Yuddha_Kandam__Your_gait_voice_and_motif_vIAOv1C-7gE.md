@@ -1,0 +1,43 @@
++++
+title = "Ep 225 Yuddha Kandam | 'Your gait, voice and motif, reminds me of Sita' says Rama! | Ramayana"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=vIAOv1C-7gE)
+Duration: 16:14
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam madam shadra
+
+[[1:24]] basar sh n mahay namah a worried Rama was waiting for the message to have come from Hanuman
+
+[[2:00]] and effectively communicated what he had seen of sitha and what was asked by sitha to convey to ra he even presented the chudam despite Hanuman telling that SAA is there in Ashoka vaa of Lanka despite Hanuman telling that she's waiting for Rama's arrival and despite Hanuman telling that Rama will win over raana that late evening that night that next next morning was as if Rama was sitting on pins and needles he was so worried as to who will take the message of me being safe here of Hanuman having reached safely to bhat and conveyed the message to me that is when he spots a beautiful hamsa bird not an ordinary one a rajahamsa which had
+
+[[2:57]] the Hue of a full moon ra so the words from hamam goes like this
+
+[[3:34]] he saw a beautiful rajam there now the rajahamsa had no objective of taking Rama's message to Lanka it had no plans to go to a foreign country but Rama wanted rajahamsa to go to Lanka so what he does he describes his State the state of Rama here why did Rama think of SAA why did Rama think of sending the hamsa to SAA there has to be a reason the poet here who is incidentally a great achar called vanta he lists down the reasons why Rama could have sent Mina denotes a fisha these are all for the fish the one who has got the emblem of a fish in his flat who is he Cupid uh Maran or ananga or Kanda these are all the names for Kad DEA Kad dea's
+
+[[5:10]] emblem is fish it seems because of the separation he has had from SAA Manata was troubling him so there was vial sharam sharam is love love can come when you're together and when you're separated as well so that is called vialar Rama was away from SIA because of vial sharaa was hitting through the arrow I'm sure the youngsters will know if your struck Arrow struck Love Struck you'll put a heart and a arrow that pierces through that right so Rama deals with arrows and the bow so the arrow is piercing his heart it seems now I told you that the moment he spotted the Raj the bird the king among Birds he was reminded of SIA the poet here vant desika in ham
+
+[[6:08]] sesam the reasons why he was reminded of sa man when rajahamsa was walking towards the pond the Gate of the rajahamsa Rah was reminded of the hamsa giti of SAA when Sia walks she walks like the hamsa when hamsa walks it walks like Sia so for hamsa it is Sia's GTI for Sia it is hamti since Sia has hamti when Rama saw hamsa he was reminded of sit so and second uh the poet says remember in aod when I spoke in detail about dasaratha's instructions K did say that Rama has to go to the father forest for 14 years she ordered Rama through dashar very intelligently but at the same time when SAA insisted that I shall accompany you Rama to the forest for 14
+
+[[7:23]] years SAA wanted to be as minimally dressed simply Dred dressed as Rama so Rama wore walum the the attire that is worn by Hermits in the forest when Sia was unable to hold the dress onto her hip the wives of dashara started crying Sia even says how will uh people in the forest how are they able to manage with such clothes that is when dashara says my son has the karma that he has to suffer from these K's bounds but remember my daughter-in-law should not suffer laksha I command you whatever be the silk saries and jewelry required for CA in the forest for 14 years carry it along so innumerable dresses innumerable matching jewelry for sitha was carried by laksha to the
+
+[[8:28]] forest now why am I saying this because now is the era of making an adaptation a cinematic adaptation of the ramayana is it wrong in sanatana Dharma to make dramas and movies out of ramayana and Mahabharata not wrong at all because in sanatana Dharma we have been given the poetic license the director license to direct but the basic thing that is expected from directors and script writers is they have to listen and read ramayanam first they should not watch some other movie and make a ramayana out of it because that person who has made the earlier movie may have not read the ramayana when you make movies without due consultation and without being pragmatic all you will do
+
+[[9:11]] is ending up making a disaster not a movie so in the ramayana it is very clearly mentioned sitha did not wear walum in the forest she wore silk clothes with proper Zary border you can choose whichever pattern you want why vant desika gets reminded of this he says when he spotted the rajahamsa Rama spotted the rajahamsa the Gate of rajahamsa reminded that of SIA when he saw the rajahamsa it seems he remembered Sia on the day of her abduction kidnapping she wore a silk SAR with hamsa border hamsa was there in her SAR border it seems see generally when somebody is kidnapped or lost even today the police will ask what dress was the person
+
+[[10:00]] wearing so here they askam was there he says even when the gate that that voice comes you know birds have a very very shrill soft voice you call it the chirping of the birds you know there are many many verses in the Tamil language which say that andal used to wake her friends up when she used to hear so there will always be a reference to the birds so Ham's voice was very nectarine so he says so the Gate of aanam the voice of a swan at the same time the motive of the Swan on Sia Zar border now interestingly I sang this verse this rag in which I sang is interestingly called hamsanadam so the Raam is hamsanadam and the hamas's voice was like Sia and the Ham's depiction was
+
+[[11:40]] on Sia's border and the Ham's walk was like that of SIA so Rama was reminded of SAA when he saw the Rajah hamam says vant desika then Rama requests the bird see please please go to Lanka go to Lanka prades tell my beloved Sia that I'm Coming Love tell her not to die tell her that I am not dead tell her that I'm coming if you ow rajahamsa because rajahamsa remember Rajah hamam is generally spotted in man there is a pond which was created by the Manus Shakti of Brahma so it is called manasam so it is even today many people go on a yatra to manasar over in Kash right that is found in the lower part of Tibet so they are all snow clad regions very cold so the bird has been
+
+[[12:42]] living there for many years now it has come to the South so now Rama says you have come to the South maybe you're sweating you can't take the summer so I will take some leaves of the lotus and then
+
+[[13:05]] the D whom you witnessing here is mahalakshmi she is the replica of the PRD Dy of Ki puram there is a saying nagaru Ki amongst the cities it was Ki puram in those days and in kipur the residing and the priding D is D Raja or vaj
+
+[[13:43]] says one of the poets so this is a beautiful large Temple and in this Temple the utsavam which is very Grand celebrated in Grand year happens in the month of me and Ki puram is known for for three seasons summer more summer and most summer so it happens in May which is called the period of AG nakat very hot so when Vadar Raja when mahalakshmi's conort gets out of the temple and returns there is a pad of doing chamar through some herbs here devotees do chamar karum to the Lord but that lord said I will do chamar karum to rajam so he says now comes a question the poet asks why should ramachandra do this Fanning service for a bird see when you are in
+
+[[14:43]] love you won't know whom you are falling at the feet to so he was in love with SAA so when that love reached its Pinnacle whether it was rajahamsa or whoever he would have fell at their feet of them because for him SAA was the objective so this set Rama has to convince the hamsa he has to convince he has told the hamsa that I am reminded of SAA when I look at you but he has to tell the greatness of the hamsa to the hamsa see the hamsa is an Indian bird it is closed to an Indian politician bird you have to keep pring that bird then only that bird will do its job so Rama does the role of a very good citizen he keeps pring that particular politician
+
+[[15:25]] bird but how does he pra more in the next episode dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

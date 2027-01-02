@@ -1,0 +1,45 @@
++++
+title = "Ep 192 Sundara Kandam | This incident of Srirangam is akin to Hanuman's experience! | Ramayana"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=zY56SPnlMOw)
+Duration: 15:21
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:27]] maduram mad Raad
+
+[[1:24]] basar sh n m hanat Hanan who in a way is the nayaka of sundarakandam has been attributed by many aaras in the stanum in the position of a teacher of an achara vant desika the poat the personality of the 13th century states in the allegorical
+
+[[2:25]] playp while describing the greatness of Shri Hanuman vant desika says Hanuman is like a gurun guru he's just like a teacher he's a preceptor true to being a preceptor he guides uh pru Shri sitha at the same time by being a devotee he also uh fulfills the aspirations they have that said Hanuman after having had a glimpse of Rama and now of of Compares
+
+[[3:11]] them he States be it in the terms of character age qualities and even Beauty Rama is an absolute match to Sia and so is Sia a perfect match to Rama t that ramachandra PR it is this janaki might tell to this it is that tra but except in the ice where he says to this Lotus side beautiful light SAA Rama is a match in all these aspects which concludes that SAA and raama were a perfect match in all aspects except the ey glances what is spoken of the eye glances of mat who is mahalakshmi through kanakadhara of adish Shankar bhagavat there were three references given to the ey glances of mahalakshmi which can grant even Andante through the references made by
+
+[[4:27]] kuresa or Kuran in a work called sham we know that Shri mahalakshmi is also the Benchmark for the creation through the references made by his uh prodigal son called as parashar we know in his work Shri gunaratna kosam how all the Davies like rati mati sarasti Sida they all waiting in Q to run to that devote who will be blessed by the eye glances of mahalakshmi we also know from vant desa's reference in shriti that wherever she sees there is prosperity only that said what is so special about the I glances of SAA while Rama's ey glances have been described in Chand through the vakum of shanaka through durak INRI mahabharatam through upanishad through
+
+[[5:28]] many many references that he has eyes as beautiful as a Lotus what makes Sia's eye glances better or more beautiful than that of Rama that's the question to this there is an incident what my aaras have told me which occurred roughly a thousand years back in shanga in Shri rangam the celebration of vun ekadashi is very popular so vun akadashi is one of the large largest festivals in Shri rangam Temple and it is not just that day there are days a set of 10 days before and after it is called in the Tam language means 10 pagal means day ra means night pagal means 10 days in the front 10 days in the back which puts it a set of 20 + 1 121 days which is called
+
+[[6:32]] as so like how we speak about the scriptures in samsam which is a classical language Tamar which is proven to be through inscriptions and evidences one of the world's oldest spoken languages has a set of 4,000 verses hymns called pasurams these 4,000 verses have been sung by Mystic Saints and Poets called the arars so this set of 4,000 verses is called Divya prabandham so to celebrate and commemorate the recitation of these verses sung by The Mystic Saints called the Alvar this ad is celebrate before theun akadashi day think that today's vun ekadashi the previous Day evening the god of sangam shangan Swami sangata Lord Vishnu mahavishnu shriman narayana his utsava D
+
+[[7:29]] the processional Dy is decked with jewelly and he dresses up like moini like a lady he has taken the moini Avatar right he dresses up like a lady so the priests of the temples the bter the Puritas of the temple do a beautiful a marvelous task of adoring the uh Lord with as moini with ornaments that suit or beit a lady so beautiful white cloth with a thin border and then a nice treni A J uh then as that treni comes there is a beautiful parrot made out of beetle leaves given in the hands of the Lord technically the goddess now so this alankaram is called moini alankaram the entire city town of Shri rangam has laps of devotees thronging
+
+[[8:26]] from different quarters of the world to have a glimpse of their fav Lord rangan in moini alankar so thousand years before this is a year it's an annual uh event so thousand years before while this event was celebrated occurred an incident so I spoke about an achara called parashar bhat was an extremely well read person immensely attached to thisam and the Lord but his uh affiliation and affection to the goddess who is ranganayaki the the goddess is called ranganayaki there was well known so every day he would make it a point to visit the sanctum sanctorum of ranganayaki and very rarely he would go to the gagam of ranata so though both
+
+[[9:13]] are mother and father the father felt very bad that my dear son is just seeing my wife who is his mother and not seeing me so it seems he got a bit perturbed why is my son not seeing me he should be coming to my gagam and seeing me as well why is he visiting only his mother so all this he told to the Puritas in their dreams and the dreams whatever was conveyed by the Lord was told by the priest to parashar Bata that the Lord is quite upset with you but parashar BTA was unmoved he said see I like my mother so I go visit my mother it's not that I hate my father he's related to me not as a father he's my mother's husband so he's related to me so I go to his Center
+
+[[9:57]] so the Lord assumed that that parashar bataa was extremely enamored by his mother's Beauty the way she dresses up the way she carries herself so he thought let me also dress up like her one day and check if this man will get attracted to me so on the day of moini alankaram theun ekadashi Eve the day previous to Wun ekadashi the Lord dressed up like moini sat with one L one leg folded the other leg extended holding the parrot in his hand wearing all the jewelry of a woman and he told his priest go call parashar Bata the priest immediately went to parashar Bata and said see the goddess is calling you parashar Bata ran to the manam there he
+
+[[10:38]] saw the goddess seated in all glory he saw her head to toe toe to head he saw he smile the Lord thought I've shaved I've cut my hair really well I've dressed up really well I've put all the jewelry what she Sports what is the problem has he found out that it is not his mother and it his father who dressed up as his mother what went wrong he asked parashar why did you smile at me parashar said see you have dressed up exactly like my mother you look as as beautiful or even better than my mother but there's one place which gave way saying that this is not your mother this is your father the Lord asked what is that the ice the Lord asked what is so
+
+[[11:26]] different in my eyes see my mother's eyes are filled with karuna Rasam compassion for her children whenever I look at her eyes there is only compassion but you dressed up like my mother but you couldn't copy the eyes of my mother your eyes are full of anger who does not follow the shastras that I have laid let him come in front of me I will burn him this is the thought that you have so you may dress up like my mother but your eyes are still like that of my father whereas her eyes are are filled with compassion so this is those eyes that Hanuman says Sia has won over Rama they may look very similar but her eyes are filled with compassion so while mentioning this
+
+[[12:14]] particular incident the commentator States
+
+[[12:37]] even for a second we will get to know how beautiful her eyes are so goind Raja States this then Hanuman wonders he says look at the fate of SIA anuman wonders he says look at the fate of sitha she is the daughter of janaka she is the daughter-in-law of dashara she is the wife of she is the sister-in-law to lakshana despite having so much of prise and Valor around her look at how cruel fate can
+
+[[13:21]] get how sorrowful is fate when Sia has to suffer says um Hanuman think about Sia's State now as Hanuman continues to look at sitha having a Das of sitha all this he's having in his mind he
+
+[[13:53]] says while she has all these worries around her how she will get released from here she still looks very calm Hanuman says when I look at her face there is some calmness just like how the river ganga is unperturbed and is very cool despite the heavy Monsoon and the immense precipitation that she is to see so ganga sees heavy Monsoon and precipitation yes she is undisturbed so is satha with a sorrowful State her face is how thinks Hanuman but to that answer you need to wait for the next episode dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and
+
+[[14:52]] retell the ramayana of valmiki conforming to the ancient commentaries and other Alli literature to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

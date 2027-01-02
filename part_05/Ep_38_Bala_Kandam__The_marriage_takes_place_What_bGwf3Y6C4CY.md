@@ -1,0 +1,47 @@
++++
+title = "Ep 38   Bala Kandam | 'The marriage takes place'  What a joyous moment it was! Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=bGwf3Y6C4CY)
+Duration: 17:51
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra maduram madam Raad
+
+[[1:24]] basar mahadik janaka requested Rama to come to the sabam and gave away his daughter in the P ritual kyam ritual to Rama he said hey Rama you're very handsome extremely beautiful to look at Rama said said yes I am so that is when janaka said don't feel too proud look at my daughter RMA asked what is so special about satha remember Rama she was spotted on Mother Earth as much as gold is spotted in Mother Earth and remember vam says mahalakshmi is gold H so mahalakshmi is my daughter SAA and gold is also found on Mother Earth so she sakshat mahalakshmi so what janaka Maharaja some aaras that time sakshat mahavishnu yes you are shriman narayana
+
+[[2:36]] no doubt Rama but even before the word narana comes shriman which is the presence of Mahal lakmi is invoked where my daughter has to come to add that value to you janak Maharaja you are only talking about her beauty what about the other characteristics like qualities education and so on you're not mentioning about that he she is adapt in all the virtues that a human being must possess she possesses them in completeness they are not half they are complete in her just not look she's very educated too she's tutored under me hey Rama you should know that she respects people around her she knows a ticket but I don't have to invoke those qualities of good education good
+
+[[3:25]] virtues good demeanor of my daughter you know why for a prized position you don't have to keep describing it imagine I have the kinor diamond if there are takers in this world I just have to come and say here H poo J this is kinor I just have to say this is kinor there will be thousands of people who will bit for it but if I have to sell a normal stainless steel box I have to speak for half an hour I have to say this box is very strong very good the steel is found in it it will not rust if you keep food it will stay fresh all this I have to say to sell this 20 rupees worth stainless steel box but for a kohinur diamond I just have to say this is
+
+[[4:13]] kohinur Diamond see if I have to introduce my daughter Rama I have to just say SAA see this is my daughter all the qualities that she invites will come in that one word SAA whereas for you to get sold in this market when they say sell don't don't take it in the real sense so when you have to be sold in the market your qualities have to be described under whom you learned has to be described who is your teacher they have to describe and finally whether they'll be takers or not is a big question mamasa she's my daughter immediately Rama asked what is that qualification saying my daughter I know that she's your daughter why do you have to insist
+
+[[4:56]] mamasa hey Rama please note you must have not studied my history I was extremely into contemplating and deliberating on the Vic thoughts as a king though I have lived like an aristocrat I never had attachments to my possessions probably one day even my achara Yaga to bring forth the greatness in me that I'm not attached to any of the positions created an illusionary fire mayagi in my entire Mya things started getting burnt chariots houses so people who were present in this August assembly including my Minister started running hither and thither stating my Chariot my house my family I remained unmoved my achara asked me why are you remain unmoved why do you remain unmoved
+
+[[5:45]] that time I said my dear achara burning is mitila burning are the positions of mitila but none of them belong to me hey that point in time my achar yag proved to the world that here was a king called janaka who was bere of mamakaram there is no mamakaram in me but that janaka who was bere of mamakaram today is standing in front of you and telling it is my daughter mamasa that means what does that mean janaka rahma asked in a sarcastic mood it seems to janaka said If a person like me who has never used the word Mama mine today says she's my daughter imagine what great way she must have behaved throughout her life today if I have to say she is mine when will
+
+[[6:38]] you own someone when will the parents say he's my son my daughter only when the son or daughter do something good to the society they will feel proud if they are detrimental to the society even if the parents see their son they say I don't know whose son they are so here I am telling mamaa she is my daughter so understand her greatness mamas just because she's my daughter she will not sit and be comfortable in those Laurels s she will be your better half better half what do you mean janaka asked Rama it seems to which janaka Maharaja said see if you walk on the path of Dharma my daughter who's your better half your companion will be happily walking with
+
+[[7:24]] hands in hands with you she will also walk in that path of Dharma righteousness in in case you choose to walk the path of adharma she will not stay with you stating that wherever you go whichever way you go I am a dutiful wife I shall follow you no she will take all measures to correct you bring you back to the path of dhma and then walk with you see whatever thought runs in her will run in you whatever runs in you will run in her she will ensure that the chemistry matches later in sundarakandam ra tells Hanuman about Sia he tells if I am the sun she is my race the race of the sun cannot be separated from the Sun Hanan the same line the same word the
+
+[[8:11]] same example tells to Hanan about R basar see how their thoughts were United accept her hold her hand in such a way in which way should I Goa you are my father-in-law you tell mean which way should I hold hold her hand in that way when maybe in the future due to some reason or the other if she is kidnapped you should not sit back oh SAA is kidnapped I don't know what to do we can't do anything life is full of karma karma will hit back at us okay SAA has gone let me go in search of gaita you should not go if my daughter is kidnapped your life you should feel that your life is missing and you should take all possible steps to bring her back
+
+[[9:01]] that should be your duty don't hold my daughter's hand as if you're holding a toy she is completely your responsibility if something happens to her I will question you so if I hold her hand with that thought what will you do janaka then I shall bless you hold my daughter's hand in that way so as they held their hand this way see I've just tried to summarize the commentary to that schloka that shoka simply means my here's my daughter Ohama hold her hand she will be your better half but this conversation is an imaginary conversation which the Sanskrit commentators have created Ina now she shall follow you like a shadow
+
+[[10:07]] the entire procedure whatever has been mentioned by our pvas to towards a good viam was performed now vedika states by disregarding the other kings they had approached her many times in the pasta became the conort to now it is a it is a procedure in satat Dharma in Hinduism that the weding Patria the invitation is recited it used to be called as a chika viaa or chika so there is a chika wedding invitation generally in our traditional lecture they would recite so I will like to recite for all of viewers you should imagine that you are now Ines you should imagine that there is janaka with his wife with his daughter Sia and mura you should imagine janaka's
+
+[[11:15]] brother kushad with his wife and two daughters Mandi and shti you should imagine that dasar chakra with his wife K sumitra there you should imagine that dasaratha's eight ministers are there you should imagine that dasaratha's religious coun are there you should Imagine That B jaani kasapa all of them are there you should imagine that the citizens of aodha and the citizens of mtila have got together it is a huge Amphitheater complex that is where this particular is
+
+[[12:28]] m for
+
+[[13:24]] sh sh
+
+[[14:27]] whichever ear you are reciting whether it is vikti or Vaya whichever is the name of the year
+
+[[15:07]] now they are describing she walks so beautifully
+
+[[15:55]] mandas Shandra so this is the how the invitation used to be read he comes in this Len age these are his qualities these are his achievements she comes in this Len age these are her qualities these are her achievements here he and she come together this is the coming together of two good friends inat Dharma biam doesn't talk about who is Superior or who is inferior it talks about two equal people come coming together to share their lives together so this is what vivaham is and all the procedures of the vivaham was followed Sia was married to Rama Ura to lakana mandavi to bhata shat dasar with his wives with his citizens with his ministers janaka with
+
+[[16:51]] his wife with his citizens with his ministers all of them were extremely happy in this particular viaha moment but then comes the problem what is the problem next episode dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied lit to receive notifications of the book release kindly register with www.a.org g/ books namaskaram

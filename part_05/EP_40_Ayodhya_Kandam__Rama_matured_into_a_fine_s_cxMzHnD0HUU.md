@@ -1,0 +1,41 @@
++++
+title = "EP 40 Ayodhya Kandam | Rama matured into a fine speaker and reader Heir apparent | Dushyanth Sridhar"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=cxMzHnD0HUU)
+Duration: 17:53
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:26]] ra Madam mad Raad
+
+[[1:24]] basar sh nant mahadik for elevating the jatas from this samsara Sagara from this ocean which is a vicious circle of birth and death paramatma shman narayana chooses to be born as Rama and Krishna in these two avataras incarnations that talk immensely about paramatma gam ratar is the first the work that describes the biography the life history of Sri Rama by valmiki Mahari is Shan shat ramayan in ramayanam valmiki has ensured that he has given a very Vivid description of Rama's life we had the opportunity to understand how dashara chakravarti who had wanted Sons with the intervention of Risha the son of vianda Maharishi performed the ashwamedha
+
+[[2:58]] mahayagya for followed by the Putra as a result of it with the divine intervention we had the payasam which was distributed amongst the principal wipes of dashara namely Kela sumitra and K they received their portion of the pum and in the due course got pregnant after months K delivered Rama who was born in the star of punarvasu we had parata who was born in the star of pushia and lakshman shatr were born to sumitra in the star of Asa these children where an exemplification of sa of Brotherhood fraternity these children grew up with extremely Noble qualities enviable qualities and were the Ardent Disciples of visha Mahari visha imparted in them the
+
+[[4:19]] quintessential knowledge of The Vedas the vedanta as well as skills that were required for them to become very a a chrias rama while he was at the age of 12 vishwamitra Mahari came to the sabam manam of dashara asked for Rama dashara who initially refused rejected this request was later advised by The kaguru visha Who said that Rama has to be sent with vishwamitra and along with Rama lakshana too went to the forest they annihilated tataka subahu drove away maricha and on their sojourn to mitila desham in its outskirts called mitilo pavana gave emancipation shaam to aalia as Rama and lakshana went by the streets of mtila the people were amazed
+
+[[5:26]] at Rama's gate Beauty and demeanor in the sabam mapam of janaka Shiva tanus the bo that was once handled by Lord Shiva was placed for display obtaining vishwam mitra's permission Rama goes to the B and in order to string it lifts it and in the due course the Bro breaks janeka promises to give his his beloved daughter SAA who was also revered as janaki v m bhij aija in marriage to Rama Rama insists that his father dasara should approve of this marriage and asks janeka to send an information note to his father dasar who was immensely pleased with this news arrives with his principal wives ministers and Priests to madham and urges the marriage just not
+
+[[6:39]] between Rama and SAA but with lakshana with Ura bhat shat with the daughters of janaka's brother kushad dhaja called as mandavi and Shakti the marriage happens in grander people had never seen such a Divine marriage in their mere lives and were deeming it a product of their purva sukrit punum that they were able to witness such a grand Celestial marriage while all the couples along with the father were leaving mtila and were on their way to aodha they observe certain nitam and shakam which are contrary to good omen that is when bisha says that parasurama was coming parashurama says Rama should not think that he was a great person a great
+
+[[7:39]] chhatria with the best of Valor until he handled the Vishnu danus the bow of Vishnu that was present with him Rama aely handles it forgives parama for the audacity and the arrogance with which he had come and they all marched towards aodha in the fourth coming years remember Rama was at the age of 12 SAA was at the age of six they were married for 12 years and stayed in aodha happily in this due course Rama matured from a very young prince to a very able administrator though he was not given the official responsibility he was a king in the making so all the qualities and skills that were required for him for him that he had to possess to become the higher
+
+[[8:32]] apparent was being present in him and his father had started training him Rama exhibited qualities that were very Divine in nature and so did sitha how do we know that here are the shlokas which valmiki states
+
+[[9:25]] his bner was not explainable to the mundane people he used to listen to what was good to the years and what was good for his well-being he used to ensure that he used to a transfer such knowledge to the society which was good and pleasing to the years because what is pleasing to the years need not be good to us what is good to us need not be placing to our ears so he ensured that his subjects got the best of it how saiki
+
+[[10:14]] says looked as if mahalakshmi the one who is revered and propitiated by the dasas by the celestials had come all the way from kirabi to aodha and was displaying her qualities see she looked like sakshat mahalakshmi if she is mahalakshmi he is narayana is there a mention that they are narana and Lakshmi elsewhere besides ramay yes Pur ratnam the gem among puranas referred to as Shri Vishnu purana all qued by adish Shankar bhagavat bhagavat ramanuja and mataras in their commentaries to the Brahma Sutra bhagavat Gita upanishads and Vishnu sahastra State these lines
+
+[[11:44]] the Lord chooses to be Diva she is the Davi if he chooses to be born as a human he is the man she is the manushi if he chooses to be born as ra then ra so even par of Vishnu purana concurs with the thought of valmiki of ramayana that Sia is none but mahalakshmi and Rama is none but shriman narayana well there is another shloka that explicitly States it
+
+[[12:31]] now how was Rama as a management traine he was a traine in the making how was he used to speak he was proactive but just because he was proactive it doesn't mean he was aggressive it doesn't mean he was irrelevantly speaking mhi very soft spoken you can't even recognize him is proactive or aggressive because he was so soft he never used to abuse or scold anybody that is very much required for a person of that caliber she so whom did he meet who is the people whom he used to move with people who had gotten experienced and old because of their behavi because of their intense and immense knowledge because of their age Factor be it they were aged people because of the
+
+[[13:53]] number of years that they have lived or people need not be of age but experience high enough to call themselves people of great qualities demeanor next V because of knowledge he used to move with such
+
+[[14:22]] people rahma became one of the best thinkers ideators of those days madhi madhi his speech used to be filled with honey soaked sweet words very pleasing to the ears in fact thyagaraj Swami one of the famed composers in the South Indian classical ktic music he States how Rama was sud sh
+
+[[15:29]] wmik says he was very soft spoken very proactive you don't have to force Rama now speak what is your opinion you don't have to go and ask he would know how to voice his opinion when to voice his opinion speaking PR he used to speak anything in a very pleasing way in fact for those of you who are uh fans or followers of kalidasa's literature you will all be aware in his famed work in shakal we come across two characters who always company shakuntala one was a lady called anasuya and the second was Priam very soft spoken so there it is a noun it is a proper noun that she was called Priam stringam here it is PR it is abstract in nature which means he was
+
+[[16:49]] very soft spoken he was very valorous as well how was he with respect to the other facets of administration valmiki says it in the fourth cominging verses dear astia reader I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024 the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentary and other Allied literature to receive notifications of the book release kindly register with www.a.org g/ books namaskar

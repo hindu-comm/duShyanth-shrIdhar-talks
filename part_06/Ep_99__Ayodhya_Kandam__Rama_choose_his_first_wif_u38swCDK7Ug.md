@@ -1,0 +1,39 @@
++++
+title = "Ep 99 | Ayodhya Kandam | Rama choose his first wife over the second! But why?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=u38swCDK7Ug)
+Duration: 15:22
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:29]] um foreign foreign was one of the covering Personalities in bharatiya Civilization parampara culture his contribution to the society and to the philosophy is immense his thoughts his wavelength in fact some of the strong opinions that he had of The Vedic civilization was furthered by another prolific acharya called vedanta deshika vedanta rishika taking the clue from valmiki's ramayanam especially when Paduka devis were gifted by Rama to bharata takes Q from it and has given a mammoth work called as Paduka sahasranam in this ocean of such pristine bhakti we have been trying to swim we have had an experience of a few verses yet in another verse
+
+[[2:55]] brings forth one important point there is always a debate amongst the scholars with Scholastic achievements when we look into The Vedas their hymns the way they venerate bhagavan paramatma the scholars opined there are many portions where Lord Vishnu narayana is invoked when paramatma is described and many many bhagas it is more about Vishnu which is called as SRI suktam yes yes
+
+[[4:05]] is a very popular sloka so there is one portion that describes mahalakshmi there are a few Ricks found in the yajurveda you just found in the yajur Veda and a few mantras of the third one that together becomes and there is very little about Nila Devi so in comparison to bhagavan bhagavati gets very little so Scholars debate we say sanatana Dharma treats uh the man and the woman equally the female and the female energy equally look there is little for mahalakshmi we cannot go by numbers world is not always a number game then how should we look at it shastram tells wherever narayana is invoked it means he's invoked in unison with Lakshmi there is nobody called as
+
+[[4:57]] brahmachari narayana unmarried narayana sir he was unmarried later he found a lady called mahalakshmi and he married and he became separable from the Lord so wherever he is described she is described wherever she is described he is described in fact amongst the scholars when we begin the lecture don't pardon me if I've said that I'm a part of the scholars I just said that as speakers when we begin our lecture we say shriya Pati bhagavan the Lord is referred to as the husband of maharakshmi he has a name but nobody calls him that name so everybody refers to him as the husband of maharakshmi Shri of pati how will she referred she is called as the consort the spouse
+
+[[6:01]] of Maha Vishnu or narayana so while people refer to her she is referred to as the wife of narayana when he is referred to he is referred to as a husband of mahalakshmi this should be the understanding Even in our mortal couples all his achievements are her achievements all her achievements are his achievements this is how sanatana Dharma use it that is why wherever narayana is described mahalakshmi is described to this is the hidden meaning similarly vedanta extrapolates this to ramayana we say Rama um Rama's feet gave emancipation to ahalya Rama walked with his lotus-like feet in the forest he gave to virada he gave he was witness to the
+
+[[6:58]] Moksha of shabri everything we say he did he did he did his feet did feet did feed it so wherever Rama is invoked Rama's achievements are invoked wherever Rama's lotus-like feet are invoked all those places equally give importance he says
+
+[[7:55]] it also includes this concert Who sitareli and Paduka Devi so without the female energy the male energy cannot survive without maharakshmi narayana is not useful to us both of them this combination the modern word combo is what we all require for our sustenance next vedanta rishika says Rama was earlier married to padukareli his first marriage was to padukarivi because from his childhood later only when he was at the age of 12 Sita was at the age of six he got married to Sita so his first wife is Paduka Devi this is unofficially declared we do not have that in their ration card of ayudya but his first wife is viewed as Paduka Devi next comes Sita
+
+[[8:46]] Devi so his first wife is Mrs Paduka Rama second ishika says on which wife did he have more affection he says the one whom he took first while he decided to go to the forest see while his father or the Indian that you have to go to the forest his mother finally his mother also approved he should go and pack for his Forest so he had to abandon all his jewelry all the silken clothes and then take the basic needs the first thing that he practiced was his padukas so the person whom you give importance first is the first to come in your recall I'm sure a lot of you will be experts in market research there is something called as Tom Factor top of
+
+[[9:37]] the Mind recall so if I say let's say to a child think of an ice cream the child will think of a blueberry ice cream because for that child blueberry is what comes to the Mind as a flavor when he thinks or she thinks of an ice cream similarly if Rama has to go to the forest he did not check if mother would come his wife if his wife Sita would come if his brother lakshmana would come whether he should take the bow and the quiver of arrows whether he should take this word nothing he went and took his padukas first so vedanta rishika says I now know where your affiliation lies so you have so much of love only on your first wife foreign
+
+[[11:19]] we all have this inherent quality if someone says yes to us listens to us we feel very attached to that person imagine that person asks why why should I do it why should I do after you ask me to do it who are you to tell me why should I do this this way only why can't I do it that way did you ask that person when he did it this way we don't like such questions though we may openly say freedom of expression I love when people ask questions when people ask too many questions we may not like in that scenario when someone says sure I will do it okay done we will start loving that person when Rama told Paduka Devi come with me she quietly came he went and told Sita
+
+[[12:05]] don't come to the forest stay here for 14 years ayodhya is very good after 14 years I will come back and let's read a happy life she said why are you leaving me didn't you promise that you will take care of me for 14 years war you are carrying a bow and a quiver of arrows why should I worry about the demons and the wild beasts in the forest why will I not get adjusted to the tubers and the fruits and the roots that are available in the forest why will I not wear simple dressing like a Hermit in the forest why do you think I will not cooperate Rama thought I'm spending so much of energy replying to her questions whereas if I say come she's coming she's not asking
+
+[[12:41]] any question so he had more attachment foreign
+
+[[12:55]] foreign foreign
+
+[[13:48]] imagines a whole world of poetic Beauty in it this is the acharyas and The Poets stick to the certain rules and within the given limit of poetic license are able to do wonders without transgressing or crossing the shastric boundary they are within the shastric boundary and within that they are given the freedom to imagine and express this is shlokas are so beautiful few more sir see whenever you start having sweets you'll get addicted to it you can't stop you just can't stop with one or two well what am I here for the more you ask the more I give next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in
+
+[[14:48]] the year 2024. the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

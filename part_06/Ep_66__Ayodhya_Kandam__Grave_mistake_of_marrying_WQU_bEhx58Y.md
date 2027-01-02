@@ -1,0 +1,43 @@
++++
+title = "Ep 66 | Ayodhya Kandam | \"Grave mistake of marrying you\" roars Seetā!"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=WQU_bEhx58Y)
+Duration: 15:27
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:29]] um foreign foreign
+
+[[1:49]] for that matter any citizen or any member of the family and live there peacefully till he returns after 14 years from the forests Sita insists that she will also come with Rama for every reason cited by Rama that the forest is infested with creepers and Thorns she tells I shall make the path Torn Free for you while he says that there will be wild beasts in the forest she says when I have with you with me why should I worry about the beasts when he says that you have to live with tubers and Fallen fruits she says both of us will consume those Fallen fruits and live happily she in fact suggests that she was told by the brahmanas through her father a
+
+[[2:38]] fortune teller to the mother that she shall be spending a considerable time of her youth in the forest so she was mentally prepared she further tells that shastram says that the lady's husband shall continue being the husband for seven other janmas so this is the pandam the relationship that we have between the both of us why should I not come with you to the forest Rama your definition of swargam is based on Comfort snow for me swargam is where you are narakam is where you aren't so I want swargam so I will be with you Brahma tries telling variety of reasons finally says you have to stay here that is when she picks up and shows the other
+
+[[3:21]] side of hers
+
+[[3:35]] wam who are you people think that you are a very valorous person the great student of vasishta who killed drove away emancipation to ahalya huh and finally people say you lifted shiva's bow and broke that bow go tell them then the bow was a broken one who are you who other than you can do this what have I done you keep praising your sin that I am the student of vashishtha whoever comes you says I passed out of vashishthas University I have tried to be very very different I have set the trend I am I'm married only once I shall be married only once I have monogamous you keep telling all your praises but what happened when you want we have made up your mind
+
+[[4:37]] to leave me alone and go did vashishtha teach you this does being a monogamous person give you the bonus that you can go to the forest and discount your wife from it haha whose daughter do you think I am and I am little girl is called maithili I am that girl from that country whom do you think you're fighting against Rama she continues when my father caught your Lotus like hand and put my palm along with it in during the panigraham ritual he said yamsita look at my daughter you know what he meant by those words my daughter is Flawless blemishless errorless mistakeless she even not tolerate even a single word that you speak abusive of
+
+[[5:50]] foreign he was trying to imply Rama that my daughter Sita will be sad if you are sad she will be happy if you are happy just because you want to need me to in ayodhya and go to the forest do you think you can be happy well I can be sad he said my father said see she's just like her mother mother earth Mother Earth is very patient drama but when you trouble her Beyond a certain extent and she shakes her head that single Tremor or earthquake is enough for the entire Earth all its residents to get extinguished no I am also like my mother puni I'd be very patient I tried justifying why I need to accompany you to the forest but despite this if you force me to stay in
+
+[[6:43]] ayodhya I know how to speak with you Rama my father implied by telling Rama yam Sita you know what he said Sita my name has come because I was found when the bhoomi was plowed the tip of the floor is called tasi so I was called Sita that flow which is used to till the lad nourish the crops get the greens and feed the people can become an ayudham too it can become a weapon and still the all-loving all granting Sita born of the plow don't make me use my tongue as a plow a weapon and who are you trying to fight against Sita the daughter of haha my father is a Karma Yogi later in Krishna Krishna tells them my father Arjuna remember that one of
+
+[[8:03]] the greatest my father is such a great person drama burning maybe its possessions none of it belongs to me that was my father's thought and that great man then he gave away mean marriage to you he said my daughter because my demeanor my behavior my ticket is so good that I can make even janaka say that this is my daughter and you are trying to ridicule that daughter of janaka Kim do you think I will have no other Asylum if you leave me and go why should I listen to you and stay back in ayodhya well my father is a very very rich man he can take care of his daughter I can go back to my father's house remember Rama my father has the entire
+
+[[9:18]] province of mithila under his arms he can protect his subjects so well not a single Asura has attacked it attacked our kingdom very valorous very learned he protects the entire Province along with its subjects of mithila under his arms and you are not able to protect one lady called Sita and you're telling Forest is full of tons Forest is full of bees why can't you protect this one lady my father protects the entire province your name is Rama right you keep telling that vashishtha gave me this name foreign if at all there is one word the first word that speaks of auspiciousness in the word it is Rama people say that the entire world is
+
+[[10:21]] protected by your name Rama they are unaware that the entire world minus one Sita is protected by your name the entire world is protected minus me because you are not able to protect me foreign by obtaining you as the father son-in-law you know what my father has got he is generally accustomed in many bharatiya families parents who have daughters and sons will keep praying that they should get better partners and they will go to an astrologer the astrologer will look at the jatakam or the kundli and say that these are the grahas who are troubling the children and the parents will go do products the temple then we keep doing three round six rounds nine Rounds
+
+[[11:21]] Around our grass but they will be unaware that in a few months from then they will either get a son-in-law or a daughter-in-law in most cases the son-in-law who will be troubling more than the nine grahas so the sun-in-law in the shastram is referred to as dashama graha he is the 10th graha nine grahas are better the tenth graha is the son-in-law by obtaining you as the son-in-law my father has in turn got the dashama graha till Sita Rama jamaat yeah in many of the Agricultural Fields The Paddy fields in our own State and in Nepal haven't you seen that to protect the crops from being damaged by the birds there will be a scarecrow which is
+
+[[12:18]] kept scarecrows are those idols a replicas of humans which are placed on agricultural Fields they are actually Idols they are replicas they are not real human beings but from a distance the birds will not come because they know that there is a person standing they won't cup but this when the birds come these scarecrows can't do anything they are like objects so from a distance it will appear as though a human being is standing only when you go and touch and feel you know this is an idol similarly my father got in me married to a scarecrow from a distance he he thought that you were a man you were a purusha parama purusha later only I
+
+[[12:59]] realized that you are not a purusha you are actually a woman Rama that is why you are afraid to protect me Graham um
+
+[[13:43]] but remember Sita we have to live as Hermits as acetics in the forests you know what was the implied meaning it means we cannot have a physical relationship in the forest we have to live like Tapas Swiss you should be ready for that is fine
+
+[[14:13]] see all this humiliation Rama could have avoided he could have just when Sita said that and coming to the forest you come let us marriage there he was waiting to get he paid for this humiliation they couldn't take a step further somebody had caught their niggs who was it next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[14:55]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

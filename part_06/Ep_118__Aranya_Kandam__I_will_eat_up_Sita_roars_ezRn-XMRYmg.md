@@ -1,0 +1,41 @@
++++
+title = "Ep 118 | Aranya Kandam | 'I will eat up Sita! roars Soorpanakhā!"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=ezRn-XMRYmg)
+Duration: 15:17
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:29]] um foreign foreign
+
+[[1:50]] some people view this character with disgust some people view this character with sympathy some people view this character with anger wasn't she the one innovate for the root cause of most problems some people sympathize with her she was made a Widow by her brother she was humiliated by lakshmana so one character receives a multitude of emotions from hasium to karuna to grow them in whichever be the scenario sure panaka comes and proposes to Rama Rama is reluctant and cites that he is already married and is living with his wife so accepting another lady would not be right and justful but sure being sure she did not heed to the advice or the
+
+[[2:53]] suggestion given by Rama now when she insists that she has to marry Rama that is when Rama says go to my brother who is without a wife I doubt sick it seems like a sentence filled with lies because lakshmana was married and his wife was very much living in ayodhya her name was urmila in that scenario how did Rama utter the anshut he never speaks lies that is when I have told you in poetry there is this license given to the poets to fit words into a certain meter Maybe we may have to adjust the letters in such a way that it fits that particular meter for things that are very well known for things which are very well established for things which are very obvious
+
+[[4:07]] there is no reason for a person to utter only that particular sentence and give you an example sure panaka had grown up with her brothers and vivishana all three of them were students of their grandfather and father pulasthya and vishravas so they had come in the lineage of brahmadas and they were moreover acquainted with The Vedic teachings because they were taught The Vedas by their ancestors they had also married their respective spouses in The Vedic way in a Vedic ceremony when a brahmachary undergoes this transition to grasthashram which they call in the north of India which they call in the south of India or in sanskritam is Multiplied for example there is a set
+
+[[5:13]] of three strands three threads that denotesari another set of three strands will be given to a grastha so a brahmacari will be sporting a set of three strands whereas a grastha will be sporting two sets of three strands each six overall so that gives an indication to the person standing opposite that this person is married so lakshmana was having the set of two strands which is three plus three six who has grown up with her brothers was well acquainted of this particular rule given by the maharashis and she would have known that lakshmana who was pointed out by Rama was married so this was a well established fact so Rama had to convey this that his
+
+[[6:07]] brother is available now in that scenario valmiki uses this poetic license to say because that has to fit that shlokam so it means there is no wife to him he does not have a wife right that is not the truth but the truth is also that he's married which is known to shoot so how do we do come to a consensus that is when the commentator says the one without a wife here means
+
+[[6:58]] the one who doesn't have a wife the one who doesn't have the wife along with him you're able to understand when I say along with him it means that she exists she is living she is living elsewhere and not here so that is what Rama had said so none of the commentators or even the critics of ramayana go and point out that Rama had uttered the anshuk or falsu because even critiques and criticisms in those days came from people who were very well Adept in the language it was not done by any person who goes to Google reads four or five pages of ramayana and then critiques it you need it to be well educated to even critique a mammoth work like ramayana so he says
+
+[[7:49]] which means which means he doesn't have the wife alone you may go to him could Rama have avoided this he could have but he suggested go to my brother now lakshmana was involved was very busy he had to cook he had to sweep he had to mop he had to wash the clothes he had to collect the fuel required for quick cooking because Sita and Rama were having a very Resort like life in the forest very peaceful all the work 24 cross 7 365 days a year for 14 years was performed by lakshmana so lakshmana didn't have time to engage with such people like surpanaka on meaningless conversations so the moment she approaches lakshmana who was in fact very fair Rama was dark lakshmana was
+
+[[8:40]] fair so the moment she approaches lakshmana she narrates or tells the same proposal what she had told to Rama that you are extremely handsome and the best among men women you are the best among men we both can marry so lakshmana was very very busy he didn't have even the luxury what Rama had to sit and listen to all her dialogues so he said one particular thing which was very relevant he said I am this man's sleep I am the da Saha I am completely dependent on him he has kept me for his house own work if you marry me you may have to do half the share of the household work that I am doing chassis
+
+[[9:37]] so you may have to do the work because I am dependent on him was extremely dejected he said what is this I go proposed to that man that man says no sense need to this man this man says I am a slave I'm dependent on the other man he cannot marry me what is happening who could be the real cause forcing these two very young men to not even accept my proposal and not even think about it that is when while this commotion was happening outside the Hermitage Sita was a bit disturbed she thought something is happening outside and she came out the moment sure panakha sees the Rays of the Sun between the leaves of the tall trees touching sita's golden body hiranya
+
+[[10:31]] varnam harini she now understands that this lady this lady's presence this ladies Association is what is keeping Rama away from her so then she was before Rama I shall kill this lady right in front of your eyes and let's see which reason is stopping you from reaching me
+
+[[11:08]] she also suggests that she belongs to a clan that used to eat even human fish later in sundara when ravana threatens Sita he says if you do not heed to my words of marrying me I will eat you up for my breakfast he says this so eating human flesh was common in a certain section of the society in those days at least during the ramayana times she says foreign
+
+[[11:57]] now she starts her running at lightning speed towards Sita Rama is shocked Sita is frightened lakshmala is looking for them looking to the scenario that is when Rama says foreign
+
+[[12:30]] audacity she says right in front of us that she will eat Sita it is high time that we act on her you have to imagine the scenario seated outside the ashram israma behind Rama near the door is Sita who's standing to check what the situation is to the other end is lakshmana from lakshmana towards Rama and Sita is a running surpanaka at a lightning speed Rama then advices lakshwana that we shouldn't spare her and now lakshmana has to exceed a short panaka's speed to stop her he does that in a super lightning speed catches hold of her takes the arrow and Sharps off her nose in the tip of her nose and her ears with this word says the shlokam is
+
+[[13:52]] Blood starts oozing said what is this is it right for people who say that they are going to live like Hermits to punish another person cause such blood path humiliate a woman is it right later it is said in ramayanam you will all know for sure this lady goes and complains to her brothers who were living in janathana how could she have complained because her nose was damaged how could she even speak her ears were damaged how could she hear is that possible sir next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[14:45]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

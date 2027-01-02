@@ -1,0 +1,39 @@
++++
+title = "Ep 110 | Aranya Kandam | Were Brāmhanas consuming meat in the past? Myth or truth?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=N1z-0uCP2XE)
+Duration: 14:21
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:24]] um foreign foreign
+
+[[1:52]] talks about the circumstances that led to Rama's birth did Rama's birth Rama's childhood Boyhood his marriage to the unparalleled Sita Devi that stay in ayodhya later their sojourn to the forest during their Exile they are meeting up with later the receiving the blessings of maharishis such as valmiki in this list Rama comes across one of the greatest Sages maharishis whom we all Revere in saratana Dharma his name is agastya Maharishi his wife is nopa mudra interestingly Sita Devi in her verses where she invokes married women whom she looked up to in sundara condom she invokes agastya's wife lopa mudra agastya was of course a Maharishi with
+
+[[3:20]] High austerities effulgence and much more but he was one of the shortest maharishis known in saratana Dharma why the reasons could be different but what goes beyond this or probably that we need to understand from Aditya is this teacher of a person the height of a person the personality overall personality the weight height does not determine the greatness of an individual Dharma is very clear about that was very short but even today in Kali Yuga in 2023 both I am talking and you are listening that is the greatness of that Maharishi that said is said to have lived in the northern part of India and as one of the puranas say that during Shiva and parvati's marriage
+
+[[4:33]] in Himalaya where all the tigletaries had arrived it seems that the north part of India had to bear in the brunt or the burden of so many people so to balance it out it is said that mahadeva sent agastya Maharishi to the south of India and others thalapurana tells which is found in the middle part of bharataresham was growing so to stop the ninja paravatam from growing you may ask how can a mountain grow and why should he stop the mountain from growing simple today our climatic conditions are largely the effect of our Coast the land and the mountains so mountain ranges determine the impact of precipitation heat cold in the land region
+
+[[5:46]] so probably to arrest the growth of vindhya parvatam agastya Maharishi was sent and during this journey to the south of India his thalapurana is described in brief in srimadramayanam that is when we come across a vatapi and invala two demons who had this unique habit of killing and tearing open the bodies the tummies of maharishis and consuming their flesh human flesh they were doing it to many other maharishis in the past and they wanted to test the same technique with agastya Maharishi agastya who was cognizant that the fleshball served to him where that of human of that of vatapi he is said to have brought an end to this tyranny to this Mal practice
+
+[[6:50]] to this barbaric practice practiced by ilwala and vatapi the shloka goes thus is
+
+[[7:12]] so that is when he was served and agastya
+
+[[7:28]] it has been consumed whatever you have given me have graciously accepted it thereby he had to fight now I had asked a question at the end of the previous episode where brahmanas in the past during the times of our varitihasas especially ramayana and srimahabharata were they consuming flesh meat yes at one point in time were consuming flesh there is no denial about it I'm sure some of you will be started I'm sure some of you will be shell shocked sir brahmanas how can they have the question is not how can they have but is it possible for a person to eat flesh yes very much possible where Brahm had asked the community of brahmanas where they consuming flesh
+
+[[8:25]] undoubtedly they were consuming is there evidence to it there is overwhelming evidence in our itihasas and puranas of a hair one trying to even during his times of feminine wrote running to the house of a chandala and consuming the Flesh of a dog all this is found in our puranas but how should we construe it or probably how should we interpret it for those of you who are asthikas in sanatana Dharma please remember this is a Timeless civilization we don't know when it began we believe it is timeless because there is no one particular start date but one thing we can tell is the civilization though it has maintained its philosophical tenets intact
+
+[[9:23]] practices and beliefs have always undergone amends at different points in time we are not a rigid civilization rigid religion it has undergone many changes at various points in time so brahmanas were consuming flesh but later some research Scholars opined at this particular incident where agastya consumed the flesh balls of vatapi and then said was a Pioneer Indian utterizing the community because he was very well respected in the among the series in the brahmanas he advised the community from now on the profession which we have chosen which is to learn The Vedas the vedanta understand internalize and teach that to shisha this particular profession
+
+[[10:20]] doesn't demand us to consume fish because flesh will give you more energy we don't need so much of energy one second agastya also failed upanishad says for continuous remembrance of paramatma what you consume is very important what you consume what goes in as input is very important so especially for the brahmanas who have to keep their emotions slow know how to control their anger less than so on such high calorie food that food which presumably adds to the rajoguna and the tamoguna is not good for health so later it is said that from the times of others this practice was condemned especially consumption of the flesh meat by the brahmanas was condemned and further on
+
+[[11:21]] the rishis further tightened the food routine of brahmana stating that even certain vegetables need to be avoided all these rules were stressed so today if one section of the brahmana community follows such satwik food it is to the credit of the rishis much later and Aditya but prior to that brahmanas were consuming but does that mean that the other communities can consume or we are encouraging them to have non-vegetarian food or do we say that there are extremely good advantages or benefits there may be some scientific benefits nobody is in denial of it but non-vegetarian food consumption by the other communities except the brahmanas
+
+[[12:12]] is not condemned it is not ridiculed but it is suggested requested the try practice or practice vegetarianism as much as possible that is why many asthikas who are non-vegetarians in India too in bharata resham do not consume non-vegetarian food every day especially on days of amavasya on days of very strict so food habits what goes into your plate what goes into my plate cannot be forced or determined by anybody but suggestions or requests can always be accepted and they can be mulled whether they are good or not and then we can Implement yes brahmanas were consuming then later they did not consume so this doubt should go away so this myth if at all it was a
+
+[[13:05]] myth that brahmanas have always been eternally vegetarian said myth has been busted well that is on one side more Mahatma has to be added to agasti Maharishi I did say that he arrested the growth of India parvatam the mountain range he also blessed Rama later he gifted Rama something he spoke very highly of Sita did all this really happen next episode I am happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[13:49]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

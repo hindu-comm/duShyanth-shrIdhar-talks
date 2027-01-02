@@ -1,0 +1,43 @@
++++
+title = "Ep 63 | Ayodhya Kandam | \"I will kill Dasharatha, Kaikeyi and Bharata\" roars Lakshmana!"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=iIfFJPvo4E4)
+Duration: 15:49
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:29]] um foreign foreign goes to the Temple of jagannatha who is today known as to obtain the permission from his mother kaushalia kaushalya upon understanding that her son has been asked to go to the forest laments over her Fortune she also recommends that she will be with Rama throughout the journey in the forest and she does not want to have any more bad times where the king is not even according her a due respect Rama first tries to convince is very important following the words of one's father is very very important then he cites certain precedents to him agreeing to his father's words like kandu who slaughtered a cow even at the risk of obtaining gohatia
+
+[[2:47]] dosham because his father commanded him to do so he also substantiates Act of beheading his own mother renuka because his father jamad Agni commanded him to do so he then substantiates it further with his own kula's experience and sisters of his the sixty thousand Sons going in search of the sacrificial horse and going on a continuous expedition to search for the horse because their father Sagara asked them to do so so all these examples were given of following father's words from the lives of brahmanas and the own kulam to tell that what Rama was doing was what not very unnatural or extraordinary or he was not carving A New Path that is when Rama tells
+
+[[3:49]] his mother I am not doing something which is unnatural or something which is new I am just following what path our fathers and forefathers have laid mother but you told me in the due course that you shall accompany me to the forest live in the same tubers and fruits what I live with Mata you have gotten old first of all be cognizant of your age I am young I can go in the forest it may take a few days weeks months for me to adjust idle you are already old and father has also gotten old if you remember that shlokam from raghuvamsham he has got an old there are many tablets whichever medical practitioner has prescribed one for hypertension one for cholesterol one for
+
+[[4:53]] sugar I'm sure father will forget taking all those medicines he needs your assistance you have to guide him so if you are coming away who will take care of our old father so he says he refers to dashara as Dharma Raja so dasharatha was a name that came much later upon understanding is valid to write his Chariot possibly in all the directions and fight very bravely with the enemies standing opposite the name must have come much later but his original name was Dharma Raja
+
+[[5:56]] don't talk like any ordinary movement you are my mother you are such a learned lady you have such great maturity I've been preaching about you to all my friends Mata and today you are saying you will come with me you mean the father don't do that as he advised his mother knew when her son speaks it will be only Dharma so we cannot keep arguing with ramite is a very futile effort he knows Dharma shastram and the tip of his fingers so she kept quiet while this conversation between kaushalia and Rama was happening lakshmana was eavesdropping how did because that morning Rama left upon sumantra's command to dasharathas antaf puram and from the shadatas antappapuram
+
+[[6:45]] to ranganatha's Temple where kaushalya was seated so there was a movement of a to B B to C would never be separated from Rama even for a second probably lakshmana was bathing by the time he came out and dressed up all decked up he went to ramasanthapuram Sita must have informed her brother-in-law that Rama has just now lived by the time Rama had gone to dasharathas antaf puram spoken to kaikai and received the command and he left there lakshmana should have arrived there and checked where Rama is the rakshaka would have said just now he left to ranganatha's Temple so lakshmana should have followed Rama and by the time he reached ranganatha's Temple he
+
+[[7:29]] would have eavesdropped he would have overheard the conversation between kaushalia Anderson Rama so as Rama gave all these examples substantiated dasharata's command and him following the father's command he turned back he saw lakshmana lakshmana said
+
+[[8:02]] he says whoever supports that bharata Rama listen to me whoever supports that bharata I shall kill him or I shall kill all of them Rama is now wanting to keep peace in the kingdom and this man is ready for a fight he goes on further lakshmana goes on further now just see the Fallout of hero worship he has not asked his mother to ask for any of these bones but when bharata is not there in such evens happen the first Target in line is why he should have been more mature but this is the side effect or the ill effect of hero worship now he goes on further the Tamil poet come and says that let us say that there is some very good food prasadam kept to be fed to the
+
+[[9:18]] lion plain is the king of the forests just because you don't find a lion will you give that away to a dog you know what is this simile hinting at lakshmana was trying to tell Rama this ayodhya is meant for a lion like you and not for a dog who is bharata again these brothers have grown up together showered so much of Love they have such good understanding of each other but look at the side effect of hero worship he says foreign
+
+[[10:15]] so it is this kingdom is meant for you Rama you are the lion this Cinema Sanam is for a simham like you not for the dog who is bharata every dialogue he uttered the commentator says lakshmana started assuming his original swarupa what was his original like how the Thousand hooded areasa in Anger would his lakshmana state was like that lakshmana further continues to tell Rama I shall kill this dasharatha first he said bharata is like a dog then he said if bharata stands in the way on you becoming the king I shall kill bharata no he says I will kill dashara I shall kill dashara Thai doesn't stop there I will kill kaity also so he was there on a murder spree if anybody comes
+
+[[11:24]] in front of me beat my father the sharatha beat my brother bharata beat my brother bharata's Mother kill all of them honey
+
+[[11:42]] these old people I will kill he said now Rama said lakshmana first could listen to what I say I know your devotion you are extremely devoted towards me I know how much of love you have for me but at this point in time where there are so many political changes happening I was to become the higher apparent then I've been told to go to the forest bharata is not their father is upset my mother is crying should you add to that agony when there is so much of uncertainty around shouldn't you be my pillar of support rather you are telling him I will kill bharata and my mother says I will Fast unto death what can me as a single Rama do to handle so many people lakshmana you have
+
+[[12:36]] to tell me you keep telling me that you love yes you have so much of affection on me shouldn't a person who's affectionate be considerate towards other person's worries why do you have to trouble me along with my mother my mother says she will Fast unto death she says she will come to the forest you are saying you will kill is this right my dear brother lakshmana um
+
+[[13:11]] don't give more worry to me if at all he becomes the king he is very competent to rule ayodhya it is not that I am the only competent one sitting here he is very competent yeah
+
+[[13:45]] above all of this whether I have to go to the forest where bharata has to be become the king all this is secondary lakshmana lakshmana know that father dasharathas command Supreme foreign
+
+[[14:24]] but Guru is also known as father the word the meaning for the word guru is teacher as well as father because father is a very important teacher to the child so Rama advises lakshmana lakshmana father's command is to be protected bharata is very competent don't add to the agony what my mother is giving to me by telling that he will kill dashara which is not right listen to me be patient this is what rama't is lakshmana but who listens to good advice will lakshmana listen we have to see that in the next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[15:17]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskaram

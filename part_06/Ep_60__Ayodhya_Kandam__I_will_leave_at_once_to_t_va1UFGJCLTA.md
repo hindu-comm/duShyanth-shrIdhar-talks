@@ -1,0 +1,45 @@
++++
+title = "Ep 60 | Ayodhya Kandam | 'I will leave at once to the forests' - An obedient Rama!"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=va1UFGJCLTA)
+Duration: 17:13
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:29]] um foreign foreign was something very special for a reason because our acharyas our researchers have tried to decode this beautiful conversation that Rama had with Sita as mentioned Rama the Avatar of paramatma said a simple son to a person called dasharatha my name is Rama too but in on certain occasions he showcases his paramatma qualities even without his knowledge even without his knowledge may be an oxymoron because how can paramatma be doing things without his knowledge what we mean to say is paramatma can himself not control the gunas that he exhibits so that is why he when sumantra says that your father is summoning you to his antaf puram he looks at Sita
+
+[[2:40]] expecting the grace of mahalakshmi to fall on him he then continues the conversation stating that my father and my mother must be discussing about my coronation telling that there is something Brewing about my conversation which I coronation which I must go and listen to then he continues stating that this daughter of my mother is very clever she will be thinking only good for me so let me go there so he leaves as he leaves in his Chariot too dasharata's Palace the people on the streets were all decked up because early in the morning they all got got up and they were ready to witness the coronation of Rama so they when they saw Rama going to the
+
+[[3:27]] father's anthapuram they thought it is a normal shatriya procedure to go to the father's Mahal get his permission and then along with the father walk to the Sabha mantapam to get himself coronated so while Rama went to The Chariot they spoke Peter that is
+
+[[4:06]] bless you this is what the citizens said then there is a beautiful verse in ramayana look at valmikist verse he says yes
+
+[[4:32]] he who had never who had not seen Rama or the one who was not seen by Rama so there are two things so I see Rama and Rama sees me there is a two-way process of these two process both don't have to suffice that particular rule so dasharatha has seen Rama Rama has seen the so A to B B to a DOT but it is not possible that all the citizens of ayodhya would have been seen by Rama but there is possibility better probability and possibility that many of them would have seen Rama so during the times of Rama there were two important things one the people looking at drama and Rama casting his Mercy Laden glances on his subjects so there is a saying which valmiki says
+
+[[5:33]] imagine there was a person living during the times of Rama and he has not seen Rama nor has Rama seen him that person would be ridiculed in the world it seems to just say that that person is very unfortunate yes so it was known during Rama's time that either Rama will bless his citizens but the citizens will get to see Rama so then citizens were talking of such statements well Rama was mounting his Chariot and going towards dasharatas Mahal Palace so it seems some of them said we have now seen Rama we don't even need Moksha we don't even need to go to vaikum
+
+[[6:37]] Palace Rama got down from The Chariot went up the steps ascended the steps and went into the moment he got into the anthapuram he fell at the feet of dasharatha and Mata sat with
+
+[[7:10]] along with his father he performed introduce yourself when you look at elderly people but how was the king looking for a change dasharatha looked like the one which has been eclipsed like the sun which has been eclipsed he comes in the Surya Kula so imagine the sun is undergoing an eclipse so the Sheen and the Splendor of the sun will be taken similarly was dashada looking also how was he looking light a sage who has uttered alike so it was expected in those days that maharishes will not lie now he looked like a Maharishi who laid on the all-glowing sun which has been eclipsed fall suit like like the LIE the Rishi who has lied he looked like
+
+[[8:16]] that then he said how are you my dear rap look at the way she acts how are you my dear Rama the King was worried whether you will be coming or not absolutely that you have come Rama said how will I not come Mata my father is everything he means everything to me if he says drink poison I will drink now look at his statement he says
+
+[[8:54]] don't worry Mata whatever my father wants I will surely ensure that it is fulfiti Rama will never loves double speak if I have promised I will keep up my promise our job is so easy Rama himself says he will fulfill the bones fine ramay just sought two Soulful Bones from your father can I tell you yes Mata please tell what is wrong in this Rama I just said Rama has spent so much time in Iota why can't he go to dandakar in him for 14 years it will be a very good change for him this is all I said Rama is there anything wrong in this you know what Rama said Mata don't you find anything good in me huh don't you find anything good in me you have equal Authority as my father
+
+[[10:14]] Mata you should have just written in one slip and sent I would have gone see it was Rama they were fortunate to have Rama Rama immediatric he said you could have written and sin I would have gone to Forest from there itself why did you call me here I would have obeyed you from there itself they were extremely lucky of not having Krishna as their son Krishna would have brought them dragged them to the court krishna's way was very different and Rama was very idealistic he said don't you have any Authority on me Mata I would have got the new number yet Mata there is nothing greater in this world than obeying my father and you my mother
+
+[[11:42]] he did not even think twice we would have said just give me 24 hours time I will go think about it and then get back to you shortly like the customer care service we would have said he said no no I will go immediately and start to the forest now itself he did not say you have to abandon your I will go to the forest foreign
+
+[[12:48]] so he was ready to abandon his post and was ready to go to the forests there was no change in his face see even if he has uttered those words from the inner of fist heart from the bottomless of his heart as a normal human being he could have expressed his displeasure you'd say yes to so many things but your heart doesn't say yes so it will be visible on your face these generally say face is the index of mind so when Rama got out of the anthapuram he went into dantapuram he promised to accomplish what his parents wanted and got out of the anthapuram so they so The Poets were waiting to check what Rama's face would look like they were surprised when Rama went into
+
+[[13:34]] the antaf puram his face was like a Lotus that had blossomed okay like a blossom the Lotus his face was very pretty fresh beautiful so after promising what his parents wanted he came out of tanthapuram right how was his face it was like a Lotus which had blossomed then there is a difference see if the Lotus is blossomed at 5 45 am in the morning you look at that Lotus at about four o'clock in the evening it will be Blossom it will be Lotus may not be that Fresh So when Rama went into ramtapuram it was 4 pm Lotus when he came out of the anthapuram it was like 5 45 AM Lotus all the more Fresh So the Tamil poet kamba news is beautiful uh
+
+[[14:22]] description he says when he got out of the antaf puram was not like 4 pm notice it was like 5 45 AM Lotus and then he thinks no no no Rama's face is not even like the 5 45 A.M notice it is fresher than 5 45 AM Lotus so this is what he says
+
+[[15:01]] it was fresher than the 5 45 AM Lotus now what is Rama try to establish here he is trying to practice what he will be preaching later later in Krishna avataram he tells that person has reached that philosophical understanding he the one who knows how to see Victory and loss on the same pleat who knows to see succumb happiness and dukkam sorrow in the same plate see if it's happiness we all jump if it's sorrow we all get dejected normal human tendency right but Krishna says a good human being a philosophical human being will see the equality between the two correct this was preached by Krishna later in the who practiced this Brahma practice
+
+[[15:58]] this when he was told he'll become the king he said okay when he was told that he will not become the king you have to go to the forest he said okay so he accepted Victory and defeat on the same plate so Rama's reaction was the perfect example of how bhagavad-gita should be understood internalized and exemplified I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[16:41]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

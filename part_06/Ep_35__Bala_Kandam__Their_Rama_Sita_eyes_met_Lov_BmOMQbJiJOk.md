@@ -1,0 +1,49 @@
++++
+title = "Ep 35 | Bala Kandam | Their (Rama & Sita) eyes met! Love at first sight?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=BmOMQbJiJOk)
+Duration: 17:40
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:01]] foreign foreign foreign
+
+[[1:57]] so this has been put together in a churnika a passage by vedanta for States
+
+[[2:16]] so she was given emancipation the moment sees Rama and lakshmana he inquires who these two warriors were that is when vishwa Mitra says that these two men these two young men Rama and nakshmana who are a combination of good looks they have eyes like the Petals of a Lotus Flower they have the good looks of Ashwini kumara they also have um they have the right age as well as they are people who can fight well they have the sword in the Scabbard with them they have the right kind of dhanuhu dhanush which is the bow and the Arrows with them they also have that courage equivalent to the celestials with them so good looks and courage besides that
+
+[[3:04]] what are the qualifications that they possess they are the sons of the great famous King dasharatha what are the other qualifications they have been raised and nurtured by vashishta who will teach them good character so after having told this he also mentions that Rama was instrumental in giving sharp of emotional to ahalya Sange was brought together with her husband by parashurama parashurama was instrumental in bringing the two together but how was that incident that incident was because his father said parashurama beheaded his mother later he seeks a bone from his father that she he should bring renuka back to life and then brings renuka back
+
+[[3:56]] to jamad Agni so this was not uh it was a prize chittam so one Rama called as Jay Rama Jamal brought the mother and father together but that was paraised them but here is D Rama the sharatharama who did anugraham to ahalya and Gautama by bringing them together so this is where at this Junction only shatananda mentions a life history of vishwamit rank tells Rama as to how great vishwamitra is but I have already narrated that to you so you cut and paste that narration here now as Rama enters mithila from the outskirts he reaches mithila pradesham so he walks by the streets where there are shops then he goes by the residential areas so as
+
+[[4:41]] he enters the Tamil poet says that the flag was fluttering high in the sky he doesn't stop there so the flag was fluttering as if to tell Rama Rama please come inside your best life partner your better half is waiting for you come marry her and take her to ayodhya you should know that Flags don't speak they are insincient in nature but in poetry The Poets will make even the chairs in sofa stop and the flags sing so Oliva and right says the flag was telling Rama come inside your better half is waiting for you this is one way second in valmiki is we don't have any incident in balatandam where Rama and Sita met prior to the marriage build their marriage they had never met
+
+[[5:40]] it was a simple assisted or arranged marriage but our trans Creations don't leave it just like that read the Tamil poet beat tulsidas ji in Ram charitamanas they go one extra mile and describe how the both of them met before The Marriage took place so let us go through these two versions one when Rama walked into uh um mithila there was a little low hanging balcony and Sita was playing with her friends so one of the flower balls with which they were playing went very close to the low hanging balcony so the friends asked Sita to go and pick that ball up so with the jingling sound of her anklets she comes running so to Rama who was passing
+
+[[6:33]] by that street he heard the jingling sound increase so he wanted to check who runs in such a beautiful rhythmic fashion so he put his head high and yet who that lady could be on the other hand this was a less habited Street nobody would pass by that street so Sita had an intuition that somebody was walking by that street and trying to look at her so she immediately put her head down to check who that person could be as she looked down as Rama looked up their eyes met my ear so he says he saw her too so this eye gestures is very important you may be wondering sir that Tamil poet has described those eyes met what is the implication of that remember
+
+[[7:41]] Maharishi is very important in our Vedic civilization he has given us many code of conduct so he has given the rules in one of the rules he says let us say it is an arranged or an assisted marriage where the girl the boy the girl's family the boys family they meet up then the girl tries to understand the boy the boy tries to understand their girl probably the chemistry works now everything is worked the families like each other but finally now they will check if they're in the list their horoscopes their jata comes match has certain places where they don't match now comes a big million dollar question everything ends works the girl likes the boy the boy likes the girl the
+
+[[8:27]] girl's family likes the boy the boy's family likes the girl the girl's family and the boys family like each other every permutation and combination works except then what should we do Maharishi says in that scenario bring the boy and the girl together and bring a person as the judge who has the ability to understand eye communication eye gestures without making them talk check if their eyes can communicate with each other in case the eyes can communicate then in this case do not worry if even if the horoscopes don't match so when kamban the tower poet says that Rama and sita's eyes met it means they had become an iedian desirable couple through their eye connection
+
+[[9:18]] itself so there was no need to look into their jatakam this is one meaning here describes how when Sita along with her friends was walking into an upavanam to a temple in a garden to a temple Rama along with his brother lakshmana was walking into the same Garden so for the first time Rama and Sita are meeting that is where uh Rama couldn't take his eyes off Sita this is a beautiful passage in ramacharita's
+
+[[10:18]] so he couldn't take his eyes off her she was so captivating so good how was she when she looked at Rama Lord
+
+[[10:43]] she couldn't speak and she ordered her eyes don't wink because it is an involuntary action we keep winking right she ordered her eyes don't drink because she told her eyes oh my dear eyes in your existence in my material body all these years you have captured the best portrait best photograph now yo scene Rama the best of all men now imagine you have captured him and the eyelids wink which means closes and opens by the time you close and open I am worried if that portrait will disappear from my eyes so my eyes I command you don't think she said says tulsidas these are all such beautiful descriptions of our Indian Vedic literature so
+
+[[11:41]] janaka makes it his responsibility and duty to tell vishwamitra and the two boys Rama and lakshmana see Sita was obtained by me through ayegiant that I performed called that is when vishwamitra looks at Rama and says see she is also because he was also born as a result of Putra kamishti upon understanding that dasharata had wanted Sons a few years later janaka also felt that I should follow the footsteps of dashara and I too should perform towards the end of Guru says you are an agriculture depending Nation so for you farmers are to be respected and given the most importance so you should go and plow the field that small initial Act of growing will bestow
+
+[[12:35]] auspiciousness on you so after the history again goes to the fields and starts blowing as he plows a certain distance the end of that blue Hull that particular end gets caught in a string which is attached to a casket a small casket in which there is a little girl whose face is like that of a blossom Lotus whose eyes are like the blossom Lotus whose hands are as pinkish as the Petals of the lotus whose feet are half tender and soft as the Lotus petals so he imagines that this child is a god-given gift and she was born as a result of the tip of the probe touching that casket the tip of a blow is referred to as ta C since she was born as a result of tar C
+
+[[13:26]] touching her name was Sita the reverse of tasi so Sita was born and janaka says the moment she was born everything auspicious happened I started getting more enlightened in our Vedic teachings everything auspicious happened to tell you the truth vishwamitra as a result of her presence mahalakshmi's presence I was later blessed with a biological daughter of my own called urmila so urmila is born to me but it is only sita's presence and her discovery that bestowed auspiciousness on me so my first daughter is Sita second is
+
+[[14:16]] so this is how I got Sita States foreign
+
+[[15:13]] who are his concerts SRI that is mahalakshmi 3 who's Guma Devi who is the third one there are two chairs here out of the two chakaram which is used means and the other chair is Nila Devi so SRI is Sri Devi mahalakshmi who or free is indicates
+
+[[16:06]] so these are the three Devi SRI Devi bhu Devi Nila Devi so all are the concerts of the Lord stationed in Sri vaikum along with the Lord so whenever the Lord chooses to be born on this Earth in any form she becomes the concert Vishnu puranam confirms this is
+
+[[16:44]] Sita but sir agreed but there is another vachanam which states she is the daughter of Mother Earth how do we reconcine this that we have to see in the next episode I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024. [[17:09]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

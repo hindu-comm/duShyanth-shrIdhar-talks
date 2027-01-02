@@ -1,0 +1,49 @@
++++
+title = "Ep 41 | Ayodhya Kandam | A strand of white hair speaks to Dasharatha! What was the secret?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=o8Lj5IaboSk)
+Duration: 17:44
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:01]] foreign foreign foreign was trained to be the higher apparent and in this due course he matured into a very fine a very enviable eloquent speaker his accessibility to the subjects of ayodhya was immense besides being an eloquent speaker he also started learning the nuances of financial management we need to understand that today in the current day bharata our country we have split functions for instance if I want Justice if I want to fight a case legally then there is judicial there are various magistrate quotes there are high courts there is a supreme court there are civil courts consumer courts and so on all this deals with cases in the legal area
+
+[[2:52]] so there is judiciary that ensures that it will lend its years to my requests and shall pronounce a judgment that is judiciary then we have something called as the defense where in the air they fight as Air Force on the land terrorists really they fight as the Army in the waters they are the naming so Air Force Army Navy so there is a trishulam there is a three-fold approach to defense so the they protect the borders the land borders on the west and the Eastern Frontiers in the South they got the coast so there is a coastline that is being protected by the army people there are borders protected by the army people so the defense takes care of protecting the
+
+[[3:45]] country third is the executive functions for example what loss to bring in how the laws should be passed how the laws should be executed how the laws have to be protected how the laws have to be ensured that the people follow it so there is another part which the central government the state government does it so if your people listening from various countries I'm sure you'll be having a system such as this in the ancient India all these three were vested only on the king the king had to protect his borders the king had to listen to the people's cases and give judgments the king had to take care of enacting loss and ensuring that there is welfare schemes for all
+
+[[4:37]] his people so be it Administration law in order be it protection of the country in the subjects or Judiciary everything was vested on the king so the king had to be super powerful extremely eloquent very well read so all these qualities have to be imbibed in the king even before he became the king so was Rama given all these qualities foreign
+
+[[5:33]] in fact there is a beautiful place where Narada Maharishi inquires yudhisthira later this is trita what we are dealing with but Narada English where he inquires he asksira I heard you're a good King do you spend half quarter or 3 4 of the income that you get on your subject so there is a percentage how much do you spend foreign
+
+[[6:15]] similarly we have in srimadrama Adam also Rama learning the nuances of financial management so he learned to be a good speaker a very good administrator and he was a very good protector too the shloka says sorry
+
+[[6:46]] so he grew into such a valorous person such a strength lead person that even the gods started fearing him he's become so powerful is what they all thought with such qualities that were present in Rama one day it is said beautifully by Carlita assigned raghuvamsham
+
+[[7:22]] one day he wanted to comb that himself so he went and stood in front of the mirror in the mirror he looked to himself and while he was looking at him intensely in the mirror Canada says there was one white hair strand that came in a curly fashion close to the ear to tell dasharatha a secret you may have a valid question sir can hair speak they cannot speak but in poetry you may have to use such examples to prove your point to say that dasharata had made a decision the question is when did he make the decision why did he make the decision to answer this question why Karlin dasai ensures that he induces his thought into that white strand of hair
+
+[[8:21]] so he says
+
+[[8:39]] qualities character it seems that white hair strand came and told Dash it came to the ear passage that hairstyle give away this Kingdom is suggestion very valid because he had doubts on after understanding that this was the thought that was lingering in his mind told to himself
+
+[[9:48]] he says it is just not my white strand of hair that Mrs Rama should be the higher apparent even I wish even I am waiting for that opportune moment when I can coronate my son beloved Son Rama as the higher apparent the Assembly of his ministers and the Communists there he goes and says
+
+[[10:33]] he goes and tells people see I have become White I have become so pale because by ruining I have not been able to concentrate on my subjects I've become very anemic pain I've gotten old just not me look at the white umbrella atop me either it could mean umbrella itself that it has been worn out or he could tell that his hair had become like an umbrella white umbrella panduras then he says I have ruled this Kingdom for thousands obvious but he doesn't say what number of thousands but many sources still then dasharatha ruled for 60 000 years now you may be wondering sir how can one person rule for 60 000 years leave alone ruling you can't even cross hundred how
+
+[[11:31]] are you talking about 60 000 years some traditional Scholars will defend the statement stating no in creta yugam the lifespan was longer so it is not 100 what you assume in kaliugam is it is 60 000. let me be a bit nonsensical to see so remember what achievements dasharatha had in one year of his regime a normal and average thinking King could achieve that only if there a set of thousand years were to be given to him a normal King an ordinary King let's assume that I am that King I can achieve what dasharatha has achieved in one year of his regime if they give me thousand years so it will take so many years to achieve or match the achievements of dasharata which
+
+[[12:24]] literally means that no other King around could even think of achieving what dasharata had achieved be constructing Lakes Wills Pawns lean good ways for people to walk ensuring that the nature and the Animals the Flora and the fauna is protected how education is patronized how people were allowed to get educated all these facilities that uh the sharatha had created for his subjects was intense so it was of the opinion that an ordinary King may take thousand years so dasharatha ruled for 60 such years which means it matched the 60 000 years of a normal King so this is what we have to assume so dashadata he was born educated married then he had a daughter gave away
+
+[[13:14]] his daughter in adoption later after many years he desired for Sons then through Putra kamishti and then nashwa Madam he desired sons and he got Sons now all this he would have been at least 78 80 years now so in those 80 years 60 years he ruled very well so at that point in time he thought it is high time that I give away this Kingdom to my son Rama because he is now imbibed very good qualities needed for a higher apparent and I shall retire to the forest retiring to the forest kalidasa mentions in raghuvamsham true to my ancestors even I have to leave to the forests so when he said this he also told his subjects see I can tell you
+
+[[14:01]] I have got an old I wish to make Rama the higher apparent but trust me he will rule much better than me
+
+[[14:20]] no he says please give your consent the sharatha asks his subjects for their consent he says just because I say I like my son grama to become the higher apparent just because I see he has the qualities you don't have to necessarily agree you can choose to disagree but think about it you give me your opinion frankly asks the subjects of ayodhya what their thoughts were if Rama had to be made the higher apparent the irony is till about the britishers came we were a large set of princely states there will be everyone here um uh there will be a king of jodhpur by Sur King there will be many kings and it was a long procedure many many years this was being carried out that
+
+[[15:22]] time the big criticism was if a king is ruling and his son or daughter they become the higher apparent isn't this celebrating Dynasty this is not democracy this was the Q in Korean those days so after many many millenniums of this dynasty based rule we shifted to democracy of the People by the people for the people so you and I vote and the votes decide who the local person is that local person who could be an MLA or an MP finally in his legislature Alex a person who can truth be the chief minister or the Prime Minister this is our democracy system But the irony is why did we shift to democracy we failed that in the larger society whoever be the person in
+
+[[16:11]] material of religion gender caste Creed language orientation could become the Chief administrator so how should it matter to us people elect that person could become and we came to democracy because we opposed dynasties telling that a person who is in a position if his son or daughter comes to power then it is Dynasty there is no meritocracy in it but here the sharatha though it seems to us as if it is Dynasty asks his subjects for their Frank Opinion if Rama was eligible to be the higher apparent let us see what people have to offer and I was talking about the irony that irony Factor also we shall see it henceforth dear I'm happy to be authoring a two-part
+
+[[17:04]] book on the ramayana in English the first part is slated for release in the year 2024. the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

@@ -1,0 +1,23 @@
++++
+title = "\"If presenting Ancient Bharatiya knowledge is RIGHT-ification, so be it\" -  @thenewindianxpress"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=WxrxOgQChrE)
+Duration: 5:14
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] namaskaram to the August Gathering with respect to the Indian education system um one what we are as of now so we largely people who are seated in this Auditorium are recipients of the current day Indian education system so uh the session says paradigm shift so when I look at the Indian education system that is quite desirable where we look into the past there are three quick parameters which I feel will matter a lot when infused into the current Indian education system one is an integrated approach to understanding and disseminating knowledge for example in the due course of singing poetry Arya bhatta just says 62 832 divided by Twenty Thousand which
+
+[[0:56]] is 3.14 which is the pi value use it in constructing an altar so in the due course of speaking about agnihotra he just spells out pi value 13th century just in the course of describing the holy sandals of the Lord solves the Euler's problem just in a fluke when kaushalya has to send Rama on an exile for a 14 years to the forest she says use this ring made of Santana karani which is a herb so she talks botany there when Hanuman has to bring four different herbs though it's not the binomial nomenclature of calling it a chlorophytum borivalianum four different herbs are mentioned with the names so there's botany and when the Sato is being constructed the salt water
+
+[[1:49]] crocodiles which are very specific to the Bay of bengala mentioned so the point I'm trying to make is as poetry flows science and maths naturally flow today Wordsworth and miles to go before I sleep is reserved for 12 to 1 session in the schools after lunch and a Pythagoras Theorem is mentioned for nine to ten because what gives you food is 9 to 10 and not 12 to 1 is what is largely believed so people often ask me after having undergone engineering at pilani how did you turn into a philosopher I say that's what made me a philosopher so engineering is what makes a few philosophers it may make a lot of them in the future too so that's one that's
+
+[[2:30]] the integrated approach second very quickly is The Logical approach when Hanuman hasn't seen Sita he hasn't seen a profile pic her profile is locked he's in seeing how she looks he goes to uh Lanka and spots her that time uh valmiki says through logical reasoning he got to know this is Sita a lot of things are deployed where her missing pallu and her sari matches the Border matches everything all of that happens so logical reasoning which is tarkashastram was integral to the Indian education system that was desired in the past so if we have to infuse that into the current date will be a lot more beneficial and the last part um with respect to the Indian education
+
+[[3:13]] system that is desirable that should undergo a paradigm shift is the guru shishya relationship so whenever we look into the scriptures of the past of this land we speak of vashishtha Rama vishwamitra Rama valmiki and lava Kusa drona and Arjuna Arjuna and Krishna sandipani and Krishna so there is always a beautiful relationship a symbiotic relationship an organic relationship that has been existed and that has been revered in the past so these are the three approaches which I feel to your question of the Indian education system that is desirable and to the topic which says paradigm shift right now um you know he has mentioned the ramayana the the puranas if I'm not
+
+[[3:57]] mistaken do you think your classify them as history or myth he what's your prescription for the leftifying Indian education and I don't give me the Sanskrit things because I don't understand but seriously I mean how what is your prescription to delectify Indian education I'm saying deleftify I can't think of a better word okay so to de-lectify the answer is not to rectify it but to present one side of the knowledge system in that we have bequeathed which has never been presented in the past that's what he was telling so it's very very important that we present both sides very good and I'm sure people are at least in the higher education system
+
+[[4:46]] people are judicious enough to take the essence the quintessence of it and decide for themselves so the right way to de-leftify is to present knowledge as is which which is too theoretical and Too Perfect to look at there may be some amount of ratifying also but I feel that writifying should be given a chance that leftifying has happened for decades absolutely absolutely absolutely

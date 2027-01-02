@@ -1,0 +1,43 @@
++++
+title = "Ep 70 | Ayodhya Kandam | Seetā wore silk clothes and sported jewelry during the exile. Did you know?"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=EXTA4efde6k)
+Duration: 16:01
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:29]] um foreign foreign after having parted away with his wealth Rama lakshmana and Sita reach the antaf puram of dasharata as they saw their mothers basharata they went and sought Their Blessings that is when Rama says
+
+[[2:33]] my dear father we have come to seek your blessings and permission before we leave to dandakaranyam is even reluctant to open his mouth he was even not wanting to see them he couldn't face them rushes forward and she says see I have kept some nice hermit dress for you ramaph preserved them from you very well maintained where this discard all your gold jewelry where this is
+
+[[3:20]] so you are going to the forest there will be many yogis Tapas sweets Hermits there you should not go dazzling in your jewelry you should wear the hermit stress and good status fairness rent the similar dress was handed over to Sita katham it is she took that garment mint made from the barks of the trees that had a very saffronous peachish color because that will go well with the forest even during the autumnal season so she started draping herself with those bark like clothes very tough very rigid unlike the Silicon clothes that she's used to so as she was trying to wear them she couldn't those clothes were not standing well in her body
+
+[[4:23]] they were getting loose and they would fall so she was struggling to tie herself up with a hermit's dress so she was just murmuring I don't know how these Forest women tie all these dresses this particular dress how do they die
+
+[[5:01]] she was just murmuring Rama upon seeing her struggling with her dress ran towards her to help her tie that dress how did Rama know see all these boys had undergone gurukulavasam under vashishka so they were used to wearing the hermit stress before it was not new to them just that it was meant for a short period that now he has to support it for 14 years so he wanted to help his wife out so he goes running
+
+[[5:47]] I'll help you now this is what ramayana says our movie director Syrian directors have been so bent upon this interpretation that in the forest during the Exile when they showcase Sita whoever be that actress they will give her one saffron like dress and she will be sporting that this is not true yes initially the dress given by like how she gave it to Rama and lakshmana now to see that was hermit like dress so it was similar to the colors of the tree the barks of the tree the dried leaves of the tree so it was orangish peaches slightly yellow reddish in color so this is the whole color palette of that dress but Sita tried to wear the dress Rama
+
+[[6:40]] tried to help her with that dress that is when in ramayana be very careful dasharatha Now commands he says my son was asked to go to the forest my son Rama was asked to consume the Fallen fruits the tubers and the roots in the forest my son was asked to languish in the forest I agreed my daughter-in-law was never a part of this deal save my daughter-in-law from all these atrocities she is the daughter of janaka Maharaja as a king I had promised my friend janaka that she will be my daughter-in-law and I will treat her like my daughter I will not want my daughter-in-law to suffer in the forest if she has chosen to go with Rama that's her choice but
+
+[[7:32]] she should not be put into such agritis of wearing the hermit stress she is not entitled to do so lakshmana I command you for the 14 years whatever dress whatever jewelry is required by your sister-in-law Sita you have to carry all of them to the forest she should not be sporting the serpenters the shloka is very important in ramayanam because this is very important in our Gayatri ramayanam when we pull those shlokas that denote the letters of ramayanam which is Gayatri mantram together this shloka is important so here clearly the Sharita states that Sita should not wear her Midas she has to sport whatever sarees she want you can take textiles for that matter
+
+[[8:24]] whether it is patola pythony benaresi brocade kanchipuram silkarni silk Dara so
+
+[[8:44]] whichever textile you want you can assume but it was said that whatever she prefers she has to wear and they should be matching jewelry also just not dress matching jewelry whether it is ethnic jewelry gold jewelry silver jewelry terracotta whether it is stone jewelry whether it is Temple jewelry whether it is antique whether it is precious stones whatever jewelry she wants lakshmana you have to carry lakshmana disagreed with dasharatha in almost all situations except this one he said my father is making sense for the first time let me carry all these jewelry and dress for Sita why is this important again I'm mentioning this point this is found in
+
+[[9:28]] Rama and initially she tried wearing the acidic dress she struggled Rama tried to help but dasharata commands that the Boon is was sought only for my son my daughter law should not suffer because in sanatana Dharma we believe that women should dress up the way they want we do not have the command to tell them do this do that so here see the loved Jewelery and good dress because of she should not suffer so she must wear all kinds of dress that is why when Sita was kidnapped abducted by ravana she was wearing a silk saree silk cloth with the border of Hamsa the bird hamsa how do we know in vedanta's poem called hamsa sandisham he says so he mentions of the hamsa Motif found
+
+[[10:31]] on the border of Sita sari while she was abducted because when somebody is kidnapped when you have to present the complaint to the police you'll have to tell what dress they were wearing so Sita was wearing this particular dress how was this matched Sita tore apart of her palu and tied a jewelry and threw it upon the monkeys of kishkinta so Ram cloth and the same piece of cloth Hanuman verifies in Lanka where he says the same sorry we were thrown to so this must be Sita so this Sita more silk robes with good borders good jewelry is found you may say no sir this jewelry she didn't wear it all she did not wear jewelry then she spotted the jewelry given by anasuya
+
+[[11:22]] Devi in the end of ayodhya kandam yes ornaments as gifts to Sita but they were in addition to the existing jewelry sitar the best of clothes while she was in the forest now you may ask sir if she Sports good sport jewelry and dress who is going to look at her in the forest see first of all to dress up what that person should do it for himself or herself then for the others so Sita supported there is no doubt why are in the directors showcasing Sita sporting sin clothes and jewelry in Rama and in the forest because either they don't read the original or they don't listen to the people who talk about the original or they don't trust the
+
+[[12:10]] original they want to just they want to logically say if Rama Sita must have also won her mid race if Sita was abducted will Rama make him conducive enough to get kidnapped too so all these kind of irrelevant logic will not help us understand ramayana while Mickey says that Sita too supported jewelry and proper dress now Dasha
+
+[[12:48]] now I will be dead in a few minutes from now take a by killing me by making me dead by seeing me dead by seeing Rama lakshmana Sita suffer in the forest by seeing your son bharata suffer by doing so many things what are you going to achieve thinking you tell me if you have some great achievement because of all these people suffering so this question put forth by dasharatha to kaikei has been envisioned by a Tamil poet the Tamil Alva the Mystic Saint who says yeah foreign
+
+[[14:26]] his mother sumitra he says I am leaving to the forest what do you think so this was just a customary call here decided to go to the forest what do you think so is my decision right what is your thought about this now if at all there is one woman probably at par with Sita or mistake me even greater than Sita in srimadramayanam philosophically it is none but sumitradeeni she is the epitome of philosophical understanding in srimadramayanam we will check in the next episode what sumitra has to tell to her son lakshmana dear I'm happy to be authoring a two-part book on the ramayana in English the first part is slated for release in the year 2024.
+
+[[15:29]] the book aims to recreate and retell the ramayana of valmiki conforming to the ancient commentaries and other Allied literature to receive notifications of the book release kindly register with www.deshikadaya.org books namaskar

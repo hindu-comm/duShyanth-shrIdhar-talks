@@ -1,0 +1,23 @@
++++
+title = "\"To live in peace is everyone's duty. Not just that of Hindus\" #placesofworshipact @cnnnews18"
++++
+
+Source: [YouTube (duShyanth-shrIdhar-talks)](https://www.youtube.com/watch?v=kKm1JMEoBcg)
+Duration: 4:22
+Caption track: `en` (auto)
+
+## Transcript
+
+[[0:00]] um Anand I heard the views of my co-panelists with all attention um they were very uh thought provoking as well now quickly quickly points uh one our discussion whatever we are having on this channel is not to meant to instill fear on anybody because the current day Muslim the current Day Christian the current day any religion person is not responsible for what has happened in the past that said on the other side a few counter questions uh which I do face in a lot of debates is uh they often ask why can't you okay you believe this is the place this disputed place is what you used to worship before which is not yours now why can't you
+
+[[0:37]] worship the same Idol elsewhere this is one counter that I question that I face see there is a kshetram called panchasarakshatram in Tamil Nadu on the banks of kaveri called tirucherry so it is that the Lord chose for the devotee that particular place now the moment you give me two acres of land in nungambakkam in Chennai or in Vile parle and say bring that saranathan here this does not say that okay he can be shifted to Mumbai so that place becomes very important second another question that I face is you they often ask in sanatana Dharma in Hinduism you state that God is formless as well besides form there is a formless way of worship personally if you're going to
+
+[[1:25]] propitiate God in a formless fashion why can't you do it anywhere say I would like to remind people of a very very Ancient Temple at least 1700 years old Temple it's called near pudukkottai in Tamil Nadu yes so if you go to any Shiva Temple you will expect you to see a lingam there but imagine you have the gram there the sanctum sanctorum and there's no Idol so it's the formless form that is being worshiped there even to worship the formless form you need a temple so be it the formed way of worship or the formless form you need a particular Temple to worship so the kshetra becomes important uh just a few words in the last is 10 seconds more Anand sure what
+
+[[2:07]] I feel is all these confusions and everything with respect to the ACT and everything is coming because one section of the Muslims or the Christians they all agree that things have happened very bad in the past and they are not the people who oppose any of these things there are a handful of people like like they're there in every religion they feel uh that we need to venerate those people propitiate those people who have committed those acts for example if Barber has done that particular act any genuine Muslim who follows the rules of or the words of Allah will say he has done a bad thing we should give back this place to him simple but when they
+
+[[2:46]] start doing a tipu jayanti when they start they actually uh Brew they try to dig over or rubbing salt over the wound that is when the debate comes whether we have to take back all the mosques which is wrong so just just at least give away two two of those temples let's say mathura and Kashi you see when you exhibit those two extra steps of generosity or magnanimity on and I'm sure people who adhere to sanatana Dharma which is like at least 75 to 80 percent of the country they will be more than generous enough to say that let's bring an act to state that we are not going to dig any more into the past so those two steps are required you know I
+
+[[3:24]] feel it's not always no no but I'll tell you what submissive shouldn't the magnanimity my counter is I respect what you're saying and a lot of people would say all right just you know one you take one step and I'll take two steps but the fact of the matter is the magnanimity should have come from those people who would have said that oh historical wrong has been done to you and we do not identify with it if this is your place no we've got no business doing prayer there they'll get it no no no not just that I'm saying that it there there Islam itself prohibits you from offering prayer that prayer will not be accepted so why should I offer prayer at that
+
+[[3:58]] place I and rather than locking that place up you go and offer prayer where you always offered prayer and historically that's relevant that's how you talk about Sama bhabha that's how you talk about living together in harmony it's not that like said that these peace is at the cost of one section of society that this exercise at the Hindu cause then that's that's an imbalance then you are not being balanced in your approach
